@@ -12,7 +12,7 @@ tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-seri
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.24.9/babel.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
 <style>
 /* ============================================================
@@ -326,7 +326,7 @@ svg text { user-select: none; }
 </head>
 <body>
 <div id="root" class="min-h-screen"></div>
-<script id="app-data">
+<script id="app-data" type="text/babel" data-presets="react">
 const DATA={subjects:[],diagrams:[],roadmap:[]};
 /*__DATA_SUBJECTS__*/
 DATA.subjects.push({

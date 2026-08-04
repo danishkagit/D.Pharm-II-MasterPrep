@@ -12,7 +12,7 @@ tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-seri
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.24.9/babel.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
 <style>
 /* ============================================================
@@ -326,10 +326,7 @@ svg text { user-select: none; }
 </head>
 <body>
 <div id="root" class="min-h-screen"></div>
-<script type="text/babel" data-presets="react">
-const {useState,useEffect,useMemo,useRef}=React;
-
-/* ============ DATA (filled by modules) ============ */
+<script id="app-data" type="text/babel" data-presets="react">
 const DATA={subjects:[],diagrams:[],roadmap:[]};
 /*__DATA_SUBJECTS__*/
 DATA.subjects.push({
@@ -7170,7 +7167,11 @@ DATA.roadmap.push({week:4,label:"Week 4",theme:"Grand Revision + Mock Tests",col
 {d:30,dater:"Day 30",type:"revision",focus:"Board Day 2",items:["Final confidence pass","Done! Now relax and celebrate"]}
 ]});
 /*__DATA_ROADMAP__*/
+</script>
+<script type="text/babel" data-presets="react">
+const {useState,useEffect,useMemo,useRef}=React;
 
+/* ============ DATA (filled by modules) ============ */
 /* ============ persistence ============ */
 const LS="dpharm-prep-v1";
 const loadAll=()=>{try{return JSON.parse(localStorage.getItem(LS))||{};}catch(e){return {};}};
@@ -8058,6 +8059,7 @@ function App(){
   );
 }
 ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+
 </script>
 </body>
 </html>
