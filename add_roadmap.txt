@@ -1,0 +1,65 @@
+DATA.roadmap.push({week:1,label:"Week 1",theme:"Foundations - Pharmacology + Biochemistry",color:"from-sky-600 to-indigo-600",subs:["Pharmacology","Biochemistry"],days:[
+{d:1,dater:"Day 1",type:"new",focus:"General Pharmacology",items:["Routes of administration & ADME","Bioavailability, half-life, drug interactions","Dose-response & receptor theory"],links:[
+{label:"👉 Routes & ADME",s:"pharmacology",q:"pha52"},{label:"👉 Bioavailability",s:"pharmacology",q:"pha53"},{label:"👉 Half-life",s:"pharmacology",q:"pha54"},{label:"👉 Interactions",s:"pharmacology",q:"pha55"},{label:"👉 Receptors",s:"pharmacology",q:"pha73"}]},
+{d:2,dater:"Day 2",type:"new",focus:"Autonomic Pharmacology",items:["Cholinergic drugs & anticholinesterases","Sympathomimetics & adrenaline","Atropine & OP-poisoning antidote"],links:[
+{label:"👉 Cholinergic basics",s:"pharmacology",q:"pha1"},{label:"👉 Anticholinesterases",s:"pharmacology",q:"pha56"},{label:"👉 Sympathomimetics",s:"pharmacology",q:"pha57"},{label:"👉 Atropine",s:"pharmacology",q:"pha3"}]},
+{d:3,dater:"Day 3",type:"new",focus:"CNS Drugs",items:["Sedative-hypnotics, BZDs, antipsychotics","Antiepileptics & Parkinson drugs","Opioids & anaesthetics"],links:[
+{label:"👉 BZDs & sedatives",s:"pharmacology",q:"pha9"},{label:"👉 Antiepileptics",s:"pharmacology",q:"pha10"},{label:"👉 Parkinson",s:"pharmacology",q:"pha58"},{label:"👉 Opioids",s:"pharmacology",q:"pha60"}]},
+{d:4,dater:"Day 4",type:"new",focus:"CVS & Renal",items:["Antihypertensives, ACEi & CCBs","Antianginals & nitrates","Diuretics & digoxin"],links:[
+{label:"👉 Antihypertensives",s:"pharmacology",q:"pha17"},{label:"👉 ACEi/CCB",s:"pharmacology",q:"pha62"},{label:"👉 Nitrates",s:"pharmacology",q:"pha63"},{label:"👉 Diuretics",s:"pharmacology",q:"pha64"}]},
+{d:5,dater:"Day 5",type:"new",focus:"Endocrine + GI & Respiratory",items:["Insulin & oral antidiabetics","Corticosteroids & thyroid drugs","Antiulcers, laxatives, asthma drugs"],links:[
+{label:"👉 Insulin",s:"pharmacology",q:"pha65"},{label:"👉 Oral antidiabetics",s:"pharmacology",q:"pha66"},{label:"👉 PPIs/antiulcer",s:"pharmacology",q:"pha70"},{label:"👉 Asthma drugs",s:"pharmacology",q:"pha71"}]},
+{d:6,dater:"Day 6",type:"new",focus:"Chemotherapy + Biochemistry Core",items:["Antibiotics, antimalarials, anti-TB","Glycolysis, TCA & urea cycle","Enzymes & vitamins"],links:[
+{label:"👉 Antimalarials",s:"pharmacology",q:"pha67"},{label:"👉 Anti-TB",s:"pharmacology",q:"pha68"},{label:"👉 Glycolysis/TCA",s:"biochemistry",q:"bio7"},{label:"👉 Urea cycle",s:"biochemistry",q:"bio8"}]},
+{d:7,dater:"Day 7",type:"revision",focus:"Week 1 Revision",items:["Flip all Week-1 flashcards","Quiz Blitz: pharmacology + biochem","Mark weak spots for Week 4"],links:[
+{label:"👉 Glycolysis flow",s:"biochemistry",q:"bio1"},{label:"👉 Enzymes",s:"biochemistry",q:"bio2"},{label:"👉 Beta-oxidation",s:"biochemistry",q:"bio9"}]}
+]});
+DATA.roadmap.push({week:2,label:"Week 2",theme:"Therapeutics + Law & Ethics",color:"from-emerald-600 to-teal-600",subs:["Pharmacotherapeutics","Law & Ethics"],days:[
+{d:8,dater:"Day 8",type:"new",focus:"Therapeutics - Cardiovascular",items:["HTN stepwise therapy & monitoring","CHF management & digoxin role","Angina vs MI"],links:[
+{label:"👉 HTN therapy",s:"pharma_therapeutics",q:"the35"},{label:"👉 CHF + digoxin",s:"pharma_therapeutics",q:"the36"},{label:"👉 Angina/MI",s:"pharma_therapeutics",q:"the1"},{label:"👉 Dyslipidemia",s:"pharma_therapeutics",q:"the2"}]},
+{d:9,dater:"Day 9",type:"new",focus:"Therapeutics - Endocrine",items:["Diabetes management & DKA","Thyroid disorders & antithyroids"],links:[
+{label:"👉 Diabetes/DKA",s:"pharma_therapeutics",q:"the37"},{label:"👉 Thyroid",s:"pharma_therapeutics",q:"the8"},{label:"👉 Antidiabetic care",s:"pharma_therapeutics",q:"the9"}]},
+{d:10,dater:"Day 10",type:"new",focus:"Therapeutics - Respiratory",items:["Asthma stepwise vs COPD","PEFR monitoring & inhaler devices"],links:[
+{label:"👉 Asthma/COPD",s:"pharma_therapeutics",q:"the38"},{label:"👉 PEFR",s:"pharma_therapeutics",q:"the16"},{label:"👉 STG care",s:"pharma_therapeutics",q:"the15"}]},
+{d:11,dater:"Day 11",type:"new",focus:"Therapeutics - Infectious Diseases",items:["TB regimen, DOTS & ADRs","Malaria, HIV/ART & UTI","RUM, EML & STGs"],links:[
+{label:"👉 TB therapy",s:"pharma_therapeutics",q:"the41"},{label:"👉 Malaria/HIV/UTI",s:"pharma_therapeutics",q:"the42"},{label:"👉 RUM & EML",s:"pharma_therapeutics",q:"the34"},{label:"👉 Anaemia",s:"pharma_therapeutics",q:"the43"}]},
+{d:12,dater:"Day 12",type:"new",focus:"Therapeutics - GI + CNS",items:["Peptic ulcer & GERD therapy","Epilepsy, Parkinson & depression treatment"],links:[
+{label:"👉 Ulcer/GERD",s:"pharma_therapeutics",q:"the40"},{label:"👉 CNS drug treatment",s:"pharma_therapeutics",q:"the39"}]},
+{d:13,dater:"Day 13",type:"new",focus:"Law - Pharmacy Act + D&C Act",items:["PCI, State Council, registration","D&C Act definitions: misbranded/adulterated/spurious","Drug Inspector, DTAB, schedules"],links:[
+{label:"👉 Pharmacist definition",s:"law_ethics",q:"law23"},{label:"👉 PCI functions",s:"law_ethics",q:"law24"},{label:"👉 Misbranded/Spurious",s:"law_ethics",q:"law26"},{label:"👉 Drug Inspector",s:"law_ethics",q:"law27"},{label:"👉 Schedules",s:"law_ethics",q:"law33"}]},
+{d:14,dater:"Day 14",type:"revision",focus:"Week 2 Revision",items:["Law memory hooks & schedules drill","Practice 5-mark therapeutics answers aloud","Flashcards: RUM, CHF, TB, DKA"],links:[
+{label:"👉 NDPS Act",s:"law_ethics",q:"law29"},{label:"👉 DMR Act",s:"law_ethics",q:"law30"},{label:"👉 Code of ethics",s:"law_ethics",q:"law32"}]}
+]});
+DATA.roadmap.push({week:3,label:"Week 3",theme:"Community + Hospital Pharmacy",color:"from-amber-600 to-orange-600",subs:["Community Pharmacy","Hospital Pharmacy"],days:[
+{d:15,dater:"Day 15",type:"new",focus:"Community - Prescription Handling",items:["Parts of a prescription & legality","Dispensing steps & medication errors","Latin abbreviations & ancillary supplies"],links:[
+{label:"👉 Parts of Rx",s:"community_pharmacy",q:"com7"},{label:"👉 Errors & labelling",s:"community_pharmacy",q:"com8"},{label:"👉 Latin abbrevs",s:"community_pharmacy",q:"com13"}]},
+{d:16,dater:"Day 16",type:"new",focus:"Community - Counselling & OTC",items:["Patient counselling steps & communication","OTC drugs & responsible self-medication","Minor ailments: diarrhoea, fever, cold"],links:[
+{label:"👉 Counselling",s:"community_pharmacy",q:"com9"},{label:"👉 OTC & self-medication",s:"community_pharmacy",q:"com10"},{label:"👉 Minor ailments",s:"community_pharmacy",q:"com14"}]},
+{d:17,dater:"Day 17",type:"new",focus:"Community - Inventory & Services",items:["ABC, VED & FSN analysis","Community services, health education","Drug store layout & licences"],links:[
+{label:"👉 VED analysis",s:"community_pharmacy",q:"com12"},{label:"👉 Health education",s:"community_pharmacy",q:"com11"},{label:"👉 Drug store layout",s:"community_pharmacy",q:"com15"}]},
+{d:18,dater:"Day 18",type:"new",focus:"Hospital - Organisation & Distribution",items:["Hospital pharmacy layout & functions","Drug distribution methods (unit-dose etc.)","Registers & records"],links:[
+{label:"👉 Distribution methods",s:"hospital_pharmacy",q:"hosp7"},{label:"👉 Pharmacy layout",s:"hospital_pharmacy",q:"hosp14"},{label:"👉 Registers",s:"hospital_pharmacy",q:"hosp2"}]},
+{d:19,dater:"Day 19",type:"new",focus:"Hospital - PTC, Clinical Pharmacy & ADR",items:["Pharmacy & Therapeutics Committee","Clinical pharmacist role, TDM, ADR reporting"],links:[
+{label:"👉 PTC",s:"hospital_pharmacy",q:"hosp8"},{label:"👉 ADR reporting",s:"hospital_pharmacy",q:"hosp21"},{label:"👉 ICU/NICU role",s:"hospital_pharmacy",q:"hosp9"}]},
+{d:20,dater:"Day 20",type:"new",focus:"Hospital - Sterile Compounding",items:["Aseptic technique & LAF hoods","IV admixtures, compatibility & TPN","Biomedical waste disposal"],links:[
+{label:"👉 Aseptic compounding",s:"hospital_pharmacy",q:"hosp11"},{label:"👉 TPN & compatibility",s:"hospital_pharmacy",q:"hosp12"},{label:"👉 BMW disposal",s:"hospital_pharmacy",q:"hosp16"}]},
+{d:21,dater:"Day 21",type:"revision",focus:"Special Units + Mixed Drill",items:["ICU/ICCU/NICU & oncology roles","Narcotics custody & ABC/VED quiz","50 mixed MCQs across 6 subjects"],links:[
+{label:"👉 Narcotics rules",s:"hospital_pharmacy",q:"hosp15"},{label:"👉 NICU/oncology",s:"hospital_pharmacy",q:"hosp10"},{label:"👉 ABC analysis",s:"hospital_pharmacy",q:"hosp13"}]}
+]});
+DATA.roadmap.push({week:4,label:"Week 4",theme:"Grand Revision + Mock Tests",color:"from-rose-600 to-pink-600",subs:["All 6 subjects"],days:[
+{d:22,dater:"Day 22",type:"revision",focus:"Pharmacology Sprint",items:["ANS, CNS, CVS quick recap","Chemotherapy + endocrine scan"],links:[
+{label:"👉 ANS",s:"pharmacology",q:"pha56"},{label:"👉 CVS",s:"pharmacology",q:"pha62"},{label:"👉 Chemotherapy",s:"pharmacology",q:"pha67"}]},
+{d:23,dater:"Day 23",type:"revision",focus:"Therapeutics Sprint",items:["STGs, essential medicines, RUM","ADRs, interactions, anaemia"],links:[
+{label:"👉 RUM/EML/STG",s:"pharma_therapeutics",q:"the34"},{label:"👉 Anaemia",s:"pharma_therapeutics",q:"the43"}]},
+{d:24,dater:"Day 24",type:"revision",focus:"Law Sprint",items:["Acts, rules & schedule ladder","DMR Act, NDPS & ethics"],links:[
+{label:"👉 Schedules",s:"law_ethics",q:"law33"},{label:"👉 Ethics",s:"law_ethics",q:"law32"},{label:"👉 DTAB/DCC",s:"law_ethics",q:"law34"}]},
+{d:25,dater:"Day 25",type:"revision",focus:"Biochem + Clinical + Community/Hospital",items:["Glycolysis, lipids, LFTs, urine analysis","Community + hospital quick scan"],links:[
+{label:"👉 LFT/jaundice",s:"biochemistry",q:"bio11"},{label:"👉 Urine/RFT",s:"biochemistry",q:"bio12"},{label:"👉 Prescription flow",s:"community_pharmacy",q:"com7"}]},
+{d:26,dater:"Day 26",type:"revision",focus:"Mock Paper A",items:["80-mark full simulation","Timed attempt under exam conditions"],links:[
+{label:"👉 Diagrams re-walk",s:"hospital_pharmacy",q:"hosp11"}]},
+{d:27,dater:"Day 27",type:"revision",focus:"Mock Paper B",items:["Full simulation round 2","Review every wrong answer"],links:[
+{label:"👉 Quiz Blitz review",s:"pharmacology",q:"pha52"}]},
+{d:28,dater:"Day 28",type:"revision",focus:"Day Before",items:["Flashcards + mnemonics only","Pack admit card & stationery, sleep early"]},
+{d:29,dater:"Day 29",type:"revision",focus:"Board Day 1",items:["Cram key diagrams & schedules","Stay calm, manage time in the 80-mark paper"]},
+{d:30,dater:"Day 30",type:"revision",focus:"Board Day 2",items:["Final confidence pass","Done! Now relax and celebrate"]}
+]});

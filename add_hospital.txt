@@ -1,0 +1,308 @@
+/* ============ ADDED: Hospital Pharmacy (ER-2020 likely Qs) ============ */
+(function(){
+var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+S('hospital_pharmacy').chapters=["Organisation & Drug Distribution","Pharmacy & Therapeutics Committee","Sterile & Aseptic Compounding","Parenteral & I.V. Admixtures","Hosp. Services & Special Units","Narcotics & Controlled Substances","Budget & Inventory Control"];
+S('hospital_pharmacy').questions.push(
+{id:"hosp7",subj:"Hospital Pharmacy",chapter:"Organisation & Drug Distribution",marks:5,tags:["drug distribution","ward stock","unit dose"],
+q:"Describe the various methods of drug distribution in a hospital (individual prescription, floor stock, unit dose, combined).",
+noob:`Hospitals move drugs to patients in different ways: prescriptions one by one from the pharmacy, bulk supplies kept on wards, or precise unit-dose packets made for each patient. Each balances safety, speed and cost.`,
+mnemonic:`Individual Rx = safest for the patient; Floor stock = fastest for emergencies; Unit-dose = safest & most accurate; Combined = most practical for big hospitals.`,
+a:`## Methods of drug distribution in hospital
+### 1. Individual prescription method (Outpatient/ward)
+- Physician writes Rx → pharmacist reviews, prepares, labels & dispenses directly to patient/ward nurse
+- Pros: individual attention, fewer errors; Cons: time-consuming, more staff
+### 2. Floor stock (Ward stock) method
+- Pharmacy supplies a standard list of drugs to each ward in bulk (stored in ward cupboard)
+- Nurse takes what is needed for the patient; used for common drugs & emergencies (resuscitation tray)
+- Pros: rapid availability, fewer prescriptions for routine items; Cons: high inventory, pilferage, expiry risk, less pharmacist control
+### 3. Unit-dose dispensing system (UDS)
+- Drugs are prepared, packed and labelled individually (single dose) by the pharmacy, e.g., "one tablet per pack" for each patient dose time
+- Usually combined with a computerised patient medication profile
+- Pros: highest accuracy, minimal medication errors, better infection control (not touched by ward staff), exact dose documentation
+- Cons: requires more manpower, space, machines (unit-dose packaging) and cost
+### 4. Combination / modified floor stock system
+- Most common in Indian hospitals - mix of individual prescriptions (for narcotics, IV drugs, expensive/critical drugs) + floor stock (common & emergency items)
+- Balance of speed, safety and workload
+### 5. Other systems
+- Satelite pharmacy (pharmacy counters within wards/units - ICU, OPD, OT)
+- Centralized vs decentralized distribution
+- I.V. admixture services from the central pharmacy
+## Points to remember
+- Narcotics & controlled drugs: always individual order + register + double-lock (never floor stock)
+- Charged vs free hospital pharmacy services; drug charts & medication orders reviewed by pharmacist`},
+{id:"hosp8",subj:"Hospital Pharmacy",chapter:"Pharmacy & Therapeutics Committee",marks:3,tags:["ptc","drug formulary"],
+q:"Describe the objectives, composition and functions of the Pharmacy and Therapeutics Committee (PTC).",
+noob:`PTC is the hospital's drug policy parliament - doctors and pharmacists together decide which drugs the hospital keeps, how they're used safely, and how to stop antibiotic misuse.`,
+mnemonic:`PTC = Formulary + Drug policies + Adverse drug reaction (ADR) monitoring + Education + Cost control.`,
+a:`## Pharmacy & Therapeutics Committee (PTC)
+### Objectives
+- To ensure rational, safe and cost-effective drug therapy in the hospital
+- To formulate and update the Hospital Drug Formulary
+- To monitor drug use, ADRs, drug interactions and medication errors
+- To advise on procurement, storage and dispensing policies
+### Composition (typical)
+- Chairman: Medical Superintendent / Chief of Medical Staff (a clinician)
+- Members: Representatives from major departments (medicine, surgery, paediatrics, gynaecology, anaesthesia)
+- Pharmacist (Director/Chief Pharmacist) - acts as Secretary
+- Nursing representative; Microbiologist (for antibiotics policy); other specialists (pathology, radiology as needed)
+- Meetings: quarterly (at least 4/year)
+### Functions
+1. Selection of drugs for the formulary (safe, effective, cost-effective; avoid duplication)
+2. Formulation of policies: new drug introduction, drug use review (DUR), antibiotic policy, narcotic & controlled drug rules
+3. Adverse Drug Reaction (ADR) monitoring & reporting programme
+4. Review of medication errors & suggest corrective steps
+5. Drug information services & education/training of doctors, nurses, pharmacists
+6. Control of drug costs & inventory (tenders, generic prescribing)
+7. Evaluation of new drugs/equipment and promotional material
+8. Standard treatment guidelines & restricted drug lists
+## Importance
+- Bridges medical & pharmaceutical staff; cornerstone of rational drug therapy and hospital accreditation (NABH)`},
+{id:"hosp9",subj:"Hospital Pharmacy",chapter:"Hosp. Services & Special Units",marks:5,tags:["icu","iccu","nephrology","dialysis"],
+q:"Describe the role of the hospital pharmacist in ICU, ICCU and Nephrology (dialysis) units.",
+noob:`In the ICU/ICCU and dialysis units, patients are critical and every drug is high-risk - the pharmacist sits with the team checking doses, dilutions, compatibility and kidney-adjusted drugs.`,
+mnemonic:`ICU pharmacist = Dose + Dilution + Drug compatibility + Interaction + Renal adjustment + Emergency stock.`,
+a:`## Role of pharmacist in ICU (Intensive Care Unit)
+1. Medication review & reconciliation - verify each order for dose, indication, interaction
+2. Prepare & check high-alert drugs (vasopressors, inotropes, sedatives, insulin)
+3. IV compatibility & stability checks (Y-site compatibility, dilution, infusion rates)
+4. Pharmacokinetic monitoring - aminoglycosides, vancomycin (peak/trough), digoxin, phenytoin
+5. Provide emergency drugs & antidotes (crash cart / resuscitation trolley)
+6. Monitor for ADRs, nephrotoxicity, hepatotoxicity; TPN (total parenteral nutrition) preparation & monitoring
+7. Participate in rounds - advise antibiotic selection (de-escalation), sedation weaning
+8. Drug information to ICU team; educate nursing on drug administration
+## Role of pharmacist in ICCU (Intensive Coronary Care Unit)
+1. Manage emergency cardiac drug kits: Nitroglycerin, Adrenaline, Amiodarone, Lignocaine, Atropine, Fibrinolytics (tPA/Streptokinase), Heparin/Enoxaparin, Antiplatelets (aspirin, clopidogrel)
+2. IV drug preparation: thrombolytics, nitroglycerin infusion (amber light-protected, non-PVC), antiarrhythmics
+3. Monitor anticoagulation (PT/INR, APTT), digoxin levels & toxicity, electrolyte balance (K+, Mg++)
+4. Drug interaction checks: statins + fibrates, warfarin + amiodarone
+5. Assist in thrombolysis protocols & reperfusion documentation
+6. Cardiac patient counselling (post-MI drug compliance - aspirin, statins, ACEi, beta blockers)
+## Role of pharmacist in Nephrology / Dialysis unit
+1. Dose adjustment in renal failure (CrCl-based dosing for antibiotics, digoxin, metformin - avoid)
+2. Drug removal by dialysis - supplement doses after haemodialysis as needed (e.g., aminoglycosides)
+3. Monitor nephrotoxic drugs (NSAIDs, aminoglycosides, contrast, ACEi in renal artery stenosis)
+4. Manage anaemia of CKD - erythropoietin, IV iron; mineral bone disease - calcium, phosphate binders, vitamin D
+5. Peritoneal dialysis solutions & supplies management
+6. Fluid/electrolyte balance monitoring (K+, phosphorus, bicarbonate)
+7. Patient education: phosphate-binder timing with meals, fluid restriction, drug timing around dialysis`},
+{id:"hosp10",subj:"Hospital Pharmacy",chapter:"Hosp. Services & Special Units",marks:3,tags:["nicu","cancer","drug administration"],
+q:"Write a note on the role of the hospital pharmacist in NICU and Cancer (chemotherapy) wards.",
+noob:`Newborns get micro-doses of medicine measured in tiny fractions, and chemo drugs need a hazmat-suit level of care. The pharmacist is the guard against both types of disaster.`,
+mnemonic:`NICU = micro-doses + dilutions + TPN. Cancer = cytotoxic handling + dose by BSA + waste disposal + emesis control.`,
+a:`## Role of pharmacist in NICU (Neonatal Intensive Care Unit)
+1. Micro-dosing & preparation of paediatric dilutions (tiny volumes, e.g., 0.1 mg/kg) with accuracy checks
+2. Preparation of TPN for preterm infants (aseptic, with correct calcium/phosphorus ratio)
+3. Monitor drug elimination in prematurity - immature liver/kidney; dose adjustment & extended intervals
+4. Avoid toxic excipients (benzyl alcohol, propylene glycol) in neonates
+5. Breastfeeding considerations; vitamin K & prophylactic eye ointment (erythromycin/tetracycline)
+6. Drug information & compatibility for the neonatology team; prepare emergency resuscitative drugs (adrenaline, dextrose)
+7. Monitoring therapeutic drugs: aminoglycosides, vancomycin, caffeine (apnoea of prematurity), digoxin
+## Role of pharmacist in Cancer (Chemotherapy/Oncology) ward
+1. Preparation of cytotoxic drugs in a dedicated cytotoxic safety cabinet (biological safety cabinet Class II) with gloves/gown/eye protection
+2. Dose calculation by Body Surface Area (BSA) & renal/hepatic function; verify against protocols
+3. Handle, label and transport hazardous drugs safely; proper segregation & disposal of cytotoxic waste (yellow/red bags, incineration)
+4. Monitor side effects: myelosuppression (CBC), nephrotoxicity (cisplatin - hydration), cardiotoxicity (doxorubicin - cumulative dose limit), peripheral neuropathy
+5. Supportive therapy: antiemetics (ondansetron, aprepitant), growth factors (G-CSF), hydration & electrolytes, antibiotics for febrile neutropenia
+6. Drug interactions (with CYP inhibitors - azoles), oral chemo compliance counselling
+7. Maintain spill kit & spill protocol; staff training on safe handling
+## Common thread
+- Safety first: correct patient, correct dose, correct route, aseptic technique, waste segregation`},
+{id:"hosp11",subj:"Hospital Pharmacy",chapter:"Parenteral & I.V. Admixtures",marks:5,tags:["laminar flow","sterile compounding","aseptic"],
+q:"Describe aseptic technique, laminar airflow hoods and the steps of sterile compounding of parenterals.",
+noob:`Sterile compounding is like a surgeon's ritual - everything in a clean-air box, hands washed and gloved, vials wiped with alcohol, and nothing touched without thought. One wrong touch can inject germs.`,
+mnemonic:`Asepsis = Clean room + Laminar hood + Hand wash + Alcohol wipes + Sterile supplies + No talking over open vials.`,
+a:`## Aseptic technique
+- Definition: Practices and procedures that prevent microbial contamination during preparation of sterile products (injections, IV admixtures, eye drops, irrigation)
+- Elements:
+  1. Hand hygiene, sterile gloves & gown, mask & hair cover
+  2. Cleaning & disinfection of working surfaces (70% alcohol)
+  3. Use of sterile containers, syringes, needles and diluents
+  4. Minimal talking/movement over critical areas (critical zone = 6-inch radius around opening)
+  5. Swabbing vial stoppers/ampoule necks with alcohol swab before puncture
+  6. Do not touch critical sites (needle shaft, vial opening); discard if sterility doubtful
+## Laminar airflow hood (LAF)
+- A unidirectional flow cabinet that supplies HEPA-filtered air in parallel streams to the work zone
+- Principle: airborne particles are swept away from the critical area by the uniform airflow; prevents contamination
+- Types:
+  1. Horizontal flow hood: filtered air blows horizontally toward operator - for non-hazardous compounding
+  2. Vertical flow (Biological Safety Cabinet - BSC Class II): filtered air flows downward, with containment - for hazardous/cytotoxic drugs (protects product + operator + environment)
+- Working rules:
+  - Place objects 6-12 inches inside hood, never block the HEPA filter
+  - Clean with 70% alcohol before & after; run blower 15-30 min before use
+  - No traffic/large objects in front of hood; work in the critical zone
+## Sterile compounding steps (IV admixture example)
+1. Verify prescription/order: drug, dose, diluent, route, compatibility
+2. Assemble supplies: vial/ampoule, diluent, syringes, needles, alcohol swabs, label
+3. Hand wash, don sterile gloves & mask; clean hood & all items with alcohol
+4. Reconstitute (if powder): draw diluent, inject into vial, rotate until dissolved (check clarity)
+5. Calculate & measure the dose accurately into the final container (minibag/syringe)
+6. Check for particulates, air bubbles, colour change; inspect for leaks
+7. Label: patient name, drug, dose, diluent, batch, expiry, date-time, initials, storage & use-by time
+8. Final check by second person; transport in clean covered tray
+9. Document in the admixture register
+## Other controls
+- Clean room classification (ISO 5/Class 100 critical zone), monitoring particle counts & microbial sampling, gowning protocol, environment validation`},
+{id:"hosp12",subj:"Hospital Pharmacy",chapter:"Parenteral & I.V. Admixtures",marks:3,tags:["tpn","iv compatibility"],
+q:"Write a short note on Total Parenteral Nutrition (TPN) and IV drug compatibility/stability.",
+noob:`TPN is a full meal in a bag for patients who can't eat - amino acids, dextrose, fats, electrolytes and vitamins mixed aseptically. Compatibility checks stop drugs from fighting (precipitating) when mixed together.`,
+mnemonic:`TPN = dextrose + amino acids + lipids + electrolytes + vitamins + trace elements. Compatibility: check precipitation, colour, pH, light, container.`,
+a:`## Total Parenteral Nutrition (TPN)
+- Definition: Complete intravenous nutrition providing all nutrients (calories, proteins, fats, electrolytes, vitamins, trace elements) for patients unable to take oral/enteral feeds
+- Indications: short bowel syndrome, severe Crohn's, prolonged ileus, major burns, bowel obstruction, malabsorption
+- Components:
+  1. Dextrose (carbohydrate - main calorie source)
+  2. Amino acids (protein source, 8-15%)
+  3. Lipid emulsion (Intralipid - essential fatty acids, calories)
+  4. Electrolytes (Na, K, Ca, Mg, chloride, phosphate)
+  5. Vitamins & trace elements (zinc, copper, manganese, selenium)
+  6. Additives: insulin, H2-blockers (as prescribed)
+- Preparation: strict aseptic technique, usually in LAF hood; final bag checked for precipitate
+- Monitoring: blood glucose, electrolytes, LFTs, triglycerides, weight, infection (catheter sepsis)
+- Complications: catheter-related infection, hyperglycaemia, refeeding syndrome, electrolyte imbalance, hyperlipidaemia, thrombophlebitis
+## IV drug compatibility & stability
+### Compatibility
+- Physical compatibility: no precipitation, colour change, gas formation, turbidity when drugs mixed in same container/line
+- Chemical compatibility: no drug degradation/inactivation when combined
+- Examples of incompatibility:
+  1. Calcium + phosphate (forms precipitate - in TPN control order of mixing)
+  2. Ampicillin + dextrose (degrades; give with saline)
+  3. Phenytoin + dextrose (precipitates; use saline & filter)
+  4. Heparin + many drugs; insulin + other additives; ceftriaxone + calcium (dangerous)
+  5. Acidic drugs (many antibiotics) + alkaline drugs (aminophylline, sodium bicarbonate) - incompatible
+### Stability
+- Time a drug remains physically & chemically stable under specified conditions (diluent, temperature, light, container)
+- Examples: many penicillins & cephalosporins stable 24 h refrigerated; nitroprusside light-sensitive (wrap amber); nitroglycerin adsorbs to PVC bags
+- Rule: when in doubt, DO NOT mix - use separate lines; follow manufacturer's stability data`},
+{id:"hosp13",subj:"Hospital Pharmacy",chapter:"Budget & Inventory Control",marks:3,tags:["abc analysis","inventory"],
+q:"Write a short note on ABC analysis of drug inventory in hospitals.",
+noob:`ABC analysis sorts your stock by money value: a few "A" drugs eat most of the budget, so they get tight control; lots of cheap "C" drugs need only simple checks.`,
+mnemonic:`ABC = A (10% items, 70% value, tight control) → B (20% items, 20% value) → C (70% items, 10% value).`,
+a:`## ABC analysis (Always Better Control / Pareto)
+- Inventory control technique classifying items by annual consumption value (cost × quantity used)
+- Steps:
+  1. List all drugs with unit cost & annual consumption
+  2. Calculate annual usage value for each (price × units)
+  3. Arrange in descending order of value
+  4. Classify into A, B, C by cumulative % of value/items
+- Classification (approximate):
+  - A items: ~10-15% of items, ~70-75% of total annual value - high-cost drugs (e.g., anti-cancer, IV antibiotics, thrombolytics)
+  - B items: ~20-25% of items, ~20-25% of value - moderate (oral antibiotics, antihypertensives)
+  - C items: ~60-70% of items, ~10% of value - low-cost, high-volume (aspirin, paracetamol, ORS, syrups)
+## Control policies
+- A items: strict control - frequent ordering (small lots, weekly/monthly), tight stock levels, close supervision, competitive tender, monitor wastage/expiry (they carry max budget risk)
+- B items: moderate control - periodic review (monthly), reorder point systems
+- C items: simple control - large safety stock, annual/two yearly ordering, bulk purchase discounts (low value so overstocking is cheap)
+## Benefits
+- Focuses management attention on costly items; reduces inventory cost & capital blocked; minimises stockouts of critical A items; guides tendering & procurement; complements VED (Vital-Essential-Desirable) and FSN (Fast-Slow-Nonmoving) analysis for complete control
+## Note
+- A item does not mean clinically vital - VED analysis adds clinical priority; a VED + ABC matrix gives best stock policy`},
+{id:"hosp14",subj:"Hospital Pharmacy",chapter:"Organisation & Drug Distribution",marks:3,tags:["hospital pharmacy","organisation"],
+q:"Describe the layout and physical facilities required for a hospital pharmacy.",
+noob:`A hospital pharmacy is zoned like a small factory - a patient-facing dispensing counter, a clean compounding area, cool storage for vaccines, a secure safe for narcotics, and an office for records and information.`,
+mnemonic:`Layout = Dispensing + Storage (racks/fridge) + Compounding (aseptic) + Narcotic safe + Office/records + Information corner.`,
+a:`## Layout & facilities of a hospital pharmacy
+### 1. Location & design
+- Ground/first floor, centrally located, accessible to OPD, wards & casualty; smooth traffic flow; adequate lighting & ventilation; smooth, washable flooring
+### 2. Dispensing area
+- Outpatient dispensing counter with sufficient working space
+- Compounding/bench area for extemporaneous preparations
+- Adequate shelving, cabinets (glass for poisons/alcohol), drawers, sink with running water
+### 3. Storage areas
+- Drug racks/shelves with proper labelling & first-in-first-out (FIFO) stock rotation
+- Cold storage: refrigerator/fridge for vaccines, sera, insulin (2-8°C), freezer for frozen items; temperature log maintained
+- Separate storage for: inflammable/volatile liquids (fire-safe cabinet), poisons (separate, labelled), narcotics (locked cabinet - double lock), large-volume parenterals, surgical supplies
+### 4. Aseptic/sterile compounding room
+- Separate clean room with laminar airflow hood (horizontal for non-hazardous; Class II BSC for cytotoxics)
+- Anti-static, washable surfaces, air locks, positive pressure, HEPA filtration
+### 5. Administrative area
+- Office for the pharmacist-in-charge; records & registers (buying, dispensing, narcotics, ADR)
+- Drug information centre (reference books, journals, computer with internet)
+### 6. Special facilities
+- I.V. admixture service area, TPN preparation area
+- Waste segregation area (bio-medical waste bins - yellow/red/white/blue as per BMW rules)
+- Staff amenities: rest room, toilet, washroom
+### 7. Other considerations
+- Space for receiving & unpacking goods; trolleys for transport
+- Pest control & cleanliness schedule; fire extinguishers & first aid
+- Display of licences & price list (as per Drug Price Control Order)`},
+{id:"hosp15",subj:"Hospital Pharmacy",chapter:"Narcotics & Controlled Substances",marks:3,tags:["narcotics","controlled drugs","stocking"],
+q:"Write the rules for storage and dispensing of narcotics and controlled drugs in a hospital.",
+noob:`Narcotics are kept like gold - a locked cupboard, a register with every movement written down, orders only from authorised doctors, and leftover doses destroyed in front of witnesses.`,
+mnemonic:`Narcotics = double-lock + register (name, qty, prescriber, patient, date) + authorised prescribers + witnessed destruction + regular audit.`,
+a:`## Storage of narcotics/controlled drugs in hospital
+1. Separate locked cupboard/drawer - preferably double-locked (two keys held by different staff), in the main pharmacy & wards (if needed)
+2. Store separately from ordinary stock; marked clearly as controlled drugs
+3. Limit ward stock - only small working supplies; main stock under pharmacist-in-charge
+4. Registers (Sch H/X, NDPS format): date, name & dose of drug, quantity received, dispensed, balance on hand, patient name, prescriber's name & registration number
+5. Annual/periodic physical count reconciled with register; any discrepancy reported
+6. Only authorised persons (pharmacist + authorised nurses/doctors) have access; keys not shared freely
+7. Temperature-controlled storage as per drug requirements
+## Dispensing rules
+1. Valid prescription only - from Registered Medical Practitioner (RMP); for narcotics, special prescription format/order book where applicable
+2. Check prescriber authorisation (some hospitals maintain a list of doctors permitted to prescribe narcotics)
+3. Verify dose & indication; confirm with prescriber for unusually high doses
+4. Dispense the exact quantity; document batch & expiry; attach proper label (Schedule X warning)
+5. Never give by telephone/verbal order for narcotics (except emergency with later written confirmation)
+6. Record in narcotic register at the time of issue; the patient/carer signs
+7. Leftover/returned doses - returned to pharmacy & recorded; destroyed by a committee (2+ witnesses) with record
+## Controlled substance schedule
+- Schedule H drugs (most antibiotics etc.): need prescription + register
+- Schedule X drugs (buprenorphine, ketamine, etc.): special order, separate register, locked storage, stricter penalty for breach
+- NDPS Act 1985 applies to true narcotics (morphine, codeine, fentanyl) - licences, records, strict custody
+## Precautions
+- Never leave narcotics unattended; report theft immediately
+- Audit trail: requisition → issue → administration → balance; periodic surprise checks`},
+{id:"hosp16",subj:"Hospital Pharmacy",chapter:"Sterile & Aseptic Compounding",marks:3,tags:["biomedical waste","waste disposal"],
+q:"Write a note on the handling and disposal of biomedical waste (BMW) in hospitals.",
+noob:`Hospital waste is sorted by colour-coded bins - yellow for infected, red for plastics, blue for glass, white for sharps - so that dangerous waste goes for safe treatment instead of into the environment.`,
+mnemonic:`BMW colours: Yellow = infectious/body waste, Red = recyclable plastic, Blue = glass, White (translucent) = sharps/needles.`,
+a:`## Biomedical Waste (Management & Handling) Rules - India
+- Applies to hospitals, clinics, pharmacies, labs generating biomedical waste
+- Object: safe segregation, collection, transport, treatment and disposal to protect staff, public and environment
+## Colour-coded segregation (as per rules)
+1. YELLOW bag: human anatomical waste, blood/body fluids, soiled dressings, contaminated linen, microbial cultures, expired/outdated medicines
+   - Treatment: incineration/deep burial/plasma pyrolysis
+2. RED bag/container: recyclable contaminated plastic (IV sets, tubing, syringes [without needles], gloves, bottles)
+   - Treatment: shredding + autoclaving/microwaving + recycling
+3. WHITE (translucent) puncture-proof container: sharps - needles, scalpels, blades, broken glass ampoules
+   - Treatment: disinfection + shredding/mutilation (avoid reuse)
+4. BLUE container: broken/contaminated glass, metallic body implants
+   - Treatment: autoclaving + crushing + disposal in sharps pit
+## Handling & transport
+- Segregation at source immediately (never mix); bags filled only 3/4; sealed & labelled
+- Use colour-coded, non-puncture containers & trolleys; separate internal transport route
+- No manual sorting of waste; trained staff with PPE
+- Storage in designated waste room (limited time, cold storage if needed)
+- Transport by authorised agency with manifest records (to common treatment facility / TSDF)
+## Treatment options
+- Incineration (yellow); autoclaving/microwaving; chemical disinfection; shredding; deep burial (rural); recycling of plastics (after treatment)
+- Effluents & air emission standards monitored
+## Duties of pharmacy/hospital
+- Maintain waste register; annual report to State Pollution Control Board; train staff; display waste segregation charts
+- Healthcare worker needle-stick prevention: NEVER recap needles, use safety boxes
+## Non-biomedical waste
+- Kitchen & general waste (black) goes to municipal system separately`}
+);
+S('hospital_pharmacy').quiz.push(
+{q:"Safest drug distribution method for accuracy:",opts:["Floor stock","Unit-dose dispensing","Bulk ward stock","Duty nurse system"],correct:1,explain:"Unit-dose system prepares single patient-specific doses → fewest medication errors."},
+{q:"Which method is quickest for emergency drugs on wards?",opts:["Individual prescription","Floor/ward stock","Central admixture","Mail order"],correct:1,explain:"Floor stock keeps emergency drugs instantly available on the ward."},
+{q:"PTC is chaired by:",opts:["Chief Pharmacist","Medical Superintendent / Chief of Medical Staff","Nursing superintendent","Drug Inspector"],correct:1,explain:"A senior clinician (Medical Superintendent) chairs the PTC; pharmacist acts as secretary."},
+{q:"Chemotherapy drugs should be prepared in:",opts:["Open bench","Horizontal LAF hood","Class II vertical BSC","Store room"],correct:2,explain:"Cytotoxic drugs need a Class II biological safety cabinet (vertical flow) to protect product, operator and environment."},
+{q:"Incompatible IV pair that precipitates:",opts:["Saline + glucose","Calcium + phosphate","NaCl + KCl","Dextrose + water"],correct:1,explain:"Calcium and phosphate form an insoluble precipitate (critical in TPN mixing)."},
+{q:"ABC analysis is based on:",opts:["Alphabetical order of drugs","Annual consumption value","Shelf life","Generic name"],correct:1,explain:"Items are ranked by annual usage value (cost × quantity) into A/B/C classes."},
+{q:"A items in ABC analysis receive:",opts:["No control","Tight control & frequent ordering","Yearly ordering only","Only expiry check"],correct:1,explain:"High-value A items get strict control - frequent orders, tight stocks, close monitoring."},
+{q:"BMW yellow bag waste is treated by:",opts:["Recycling","Incineration","Landfill","Sewage"],correct:1,explain:"Yellow bag (infectious/anatomical waste) is incinerated or deep-buried."},
+{q:"Narcotics in hospital are stored:",opts:["With ordinary stock","In a double-locked cupboard with register","In OPD counter","Open shelf"],correct:1,explain:"Controlled drugs are kept double-locked with a movement register and authorised access."},
+{q:"Sharps (needles) are disposed in:",opts:["Yellow bag","White puncture-proof container","Red bag","Black bag"],correct:1,explain:"Sharps go in white/translucent puncture-proof containers to prevent needle-stick injuries."}
+);
+S('hospital_pharmacy').flashcards.push(
+{front:"Drug distribution methods",back:"Individual Rx (safest per patient) → Floor stock (fast, ward) → **Unit-dose** (most accurate) → Combined (practical)."},
+{front:"PTC one-liner",back:"Hospital drug parliament: **formulary + drug policies + ADR monitoring + education + cost control**; chaired by Medical Superintendent."},
+{front:"LAF hood types",back:"**Horizontal** = non-hazardous compounding; **Class II vertical (BSC)** = cytotoxics (protects product + operator)."},
+{front:"Aseptic core rules",back:"Hand wash + sterile gloves + **alcohol-wipe everything** + work in critical zone + don't talk over open vials + 6-inch rule."},
+{front:"TPN ingredients",back:"Dextrose + amino acids + lipids + electrolytes + vitamins + trace elements (mixed aseptically)."},
+{front:"ABC analysis",back:"**A** 10% items/70% value - tight control; **B** 20/20 - moderate; **C** 70/10 - simple bulk control."},
+{front:"Narcotic custody",back:"**Double-lock + register** (patient, prescriber, qty, balance) + authorised prescribers + witnessed destruction + audit."},
+{front:"BMW colours",back:"**Yellow** = infectious (incinerate), **Red** = recyclable plastic, **Blue** = glass, **White** = sharps (puncture-proof)."}
+);
+})();

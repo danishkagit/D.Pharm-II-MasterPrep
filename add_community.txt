@@ -1,0 +1,316 @@
+/* ============ ADDED: Community Pharmacy (ER-2020 likely Qs) ============ */
+(function(){
+var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+S('community_pharmacy').chapters=["Prescription Handling","Patient Counselling","OTC & Self-medication","Communication & Health Education","Inventory & Community Services"];
+S('community_pharmacy').questions.push(
+{id:"com7",subj:"Community Pharmacy",chapter:"Prescription Handling",marks:5,tags:["prescription","legality","parts"],
+q:"Write the parts of a prescription, their legality, and the steps a community pharmacist should follow when receiving it.",
+noob:`A prescription is a doctor's legal order - check it carefully, read the abbreviations, and never hesitate to call the doctor when something looks wrong. The pharmacist's signature makes you responsible for what you dispense.`,
+mnemonic:`Parts = Date, Patient info, Superscription (Rx), Inscription (drug), Subscription (directions), Signatura (how to take), Renewal info, Prescriber signature.`,
+a:`## Parts of a prescription
+1. Date - when written
+2. Patient information - name, age, sex, weight (address in some cases)
+3. Superscription - the symbol "Rx" (Latin "recipe" = take thou)
+4. Inscription - the body: names & quantities/strengths of drugs
+5. Subscription - directions to the pharmacist (form: tablet, syrup; quantity; how to compound)
+6. Signatura (Sig) - directions for the patient: dose, frequency, route, duration (e.g., "1 tab TDS after food")
+7. Renewal information - number of refills, and for narcotics "not to be renewed"
+8. Prescriber's signature/name, registration number & qualification
+9. Additional: hospital/clinic letterhead, diagnosis (sometimes), age & weight essential for paediatric dosing
+## Legality of a prescription
+- Must be written & signed by a Registered Medical Practitioner (RMP)
+- A prescription is a legal document: the pharmacist dispenses under the prescriber's authority
+- Drugs under Schedule H/X require a valid prescription (name & reg. no. of prescriber)
+- Controlled/narcotic prescriptions: special conditions (validity, no refills without authorisation, retained records)
+- A pharmacist is not bound to dispense if the prescription is forged, altered, unclear or suspicious
+## Steps for the community pharmacist on receiving a prescription
+1. Receive & greet the patient; check the prescription is complete (date, patient, prescriber signature)
+2. Read carefully: drug name, dose, dosage form, frequency, duration; check for abbreviations & legibility
+3. Verify dose is appropriate (age, weight, condition) - if doubtful, contact the prescriber (do not guess)
+4. Check for interactions (drug-drug, drug-food), contraindications, allergies (ask patient)
+5. Check availability of the drug & expiry of stock; select the product (generic/brand as per policy)
+6. Prepare/compound accurately (correct calculations, clean technique)
+7. Re-read label before final; affix dispensing label: patient name, drug, dose, instructions, storage, expiry, pharmacy name, date
+8. Counselling: how & when to take, side effects, storage, what to do if missed
+9. Record in prescription register; file/retain the prescription (esp. narcotics & Schedule X)
+10. Final check with another pharmacist if possible; hand over with care`},
+{id:"com8",subj:"Community Pharmacy",chapter:"Prescription Handling",marks:5,tags:["medication errors","drug interactions","label"],
+q:"Describe medication errors, their causes and prevention in community pharmacy. Explain drug interactions and the required label information.",
+noob:`A medicine mix-up can be a life event - so double-check, ask for allergies, and label every pack with the essentials. Medication errors are preventable with discipline; drug interactions are avoided by asking the right questions.`,
+mnemonic:`Error prevention: Right patient, drug, dose, route, time + read twice + ask allergies. Label: patient, drug, dose, directions, storage, expiry, pharmacy.`,
+a:`## Medication errors
+- Definition: Any preventable event that may cause or lead to inappropriate medication use or patient harm while the medication is in the control of the health professional
+### Common types in community pharmacy
+1. Wrong drug (look-alike/sound-alike names - e.g., glibenclamide/glimepiride)
+2. Wrong dose (decimal errors: 0.5 vs 5; "U" for units)
+3. Wrong patient (two patients with same name)
+4. Wrong route/formulation; wrong strength (mg vs g)
+5. Incorrect labelling; missing expiry check
+6. Dispensing without prescription (schedule H drugs)
+7. Dispensing error (drug not taken from correct shelf)
+### Causes
+- Look-alike & sound-alike (LASA) packaging, illegible handwriting, abbreviations, interruptions & distractions, fatigue, workload, poor lighting, similar containers, inadequate checking
+### Prevention
+1. Read the prescription twice; repeat the drug name before selecting
+2. Keep LASA drugs apart with warnings; use tall-man letters (e.g., glibenclamide vs glimepiride)
+3. Double-check dose calculations & decimal points (use leading zero 0.5, avoid trailing zero 5.0)
+4. Ask about allergies & other medicines (OTC, herbals)
+5. Counselling + final check by second person; confirm patient identity (name & address)
+6. Never dispense by guesswork - call the prescriber when in doubt
+7. Record & analyse errors (error reporting, no-blame culture); staff training
+## Drug interactions
+- Drug-drug: one drug alters effect of another (e.g., warfarin + aspirin = bleeding; statin + macrolide = myopathy; rifampicin reduces oral contraceptives)
+- Drug-food: grapefruit juice inhibits CYP3A4 (increases statin/CCB levels); milk reduces tetracycline absorption; tyramine + MAOI = hypertensive crisis
+- Drug-disease: NSAIDs worsen peptic ulcer; beta blockers worsen asthma; metformin caution in renal failure
+- Drug-herbal: St. John's Wort reduces many drug levels
+- Pharmacist role: check new prescriptions against existing therapy, ask patient about OTC & herbal use, counsel on timing & food
+## Label information (community dispensing)
+- Pharmacy name & address; date of dispensing
+- Patient name; drug name & strength
+- Dose, frequency, route & duration of administration
+- Special instructions (e.g., "after food", "shake well", "complete the course")
+- Storage conditions; expiry date (when product repackaged); quantity dispensed
+- Warning labels (e.g., "may cause drowsiness - avoid driving", "not for children")
+- Prescriber name; pharmacist initials
+## Good dispensing practice summary
+- The 5 Rights: right patient, right drug, right dose, right route, right time - plus right documentation & right to information`},
+{id:"com9",subj:"Community Pharmacy",chapter:"Patient Counselling",marks:5,tags:["counselling","nonverbal","questions"],
+q:"Describe patient counselling in community pharmacy - types, steps, verbal and non-verbal communication.",
+noob:`Counselling is the art of making the patient actually use the medicine correctly - in plain words, at eye level, and confirming they understood. Smile, sit forward, and never judge.`,
+mnemonic:`Counselling = Greet → Assess (questions) → Inform (drug, dose, side effects) → Demonstrate (inhaler) → Verify understanding → Follow up.`,
+a:`## Patient counselling - Definition
+- A dialogue between pharmacist and patient/caregiver to provide information, advice and support about the medicine, so the patient uses it correctly and safely (improves adherence & outcomes)
+## Types
+1. Initial counselling (at dispensing): first-time prescriptions - explain purpose, dose, how to take, storage, side effects
+2. Refill/adherence counselling: reinforcement, addressing missed doses, monitoring symptoms
+3. Specialised counselling: inhaler technique, insulin injection, warfarin/anticoagulation, diabetes education, hypertension & lifestyle
+## Steps (structured approach - Indian model/WHO)
+1. Prepare: review prescription & patient record; ensure privacy
+2. Open the dialogue: greet by name, ask what they know & what they need
+3. Assess: patient's understanding, literacy, allergies, other medicines, ability to pay, adherence
+4. Provide information (in simple, non-medical language):
+   - Drug name & purpose
+   - Dose, frequency, route, duration
+   - How to take (with/without food) & missed-dose plan
+   - Common side effects & when to report serious ones
+   - Storage; expiry
+5. Demonstrate if needed (inhaler, eye drops, insulin pen) - ask patient to show back
+6. Verify understanding: ask the patient to repeat key instructions
+7. Close & follow up: invite questions, note for next visit; document
+## Verbal communication
+- Clear, simple, slow speech; avoid jargon; use everyday words
+- Positive, warm tone; repeat important points; use open questions ("How will you take this?")
+- Confirm understanding (teach-back); give written information with verbal explanation
+- Avoid judgemental or alarming language; respect the patient's language
+## Non-verbal communication
+- Eye contact (respectful, cultural), facial expression (smile), posture (lean forward, open), nodding
+- Personal space & touch only with consent; gestures
+- Active listening: attention, not interrupting, paraphrasing
+- Appearance: neat white coat/name badge builds trust; quiet, clean counselling area
+- Barriers: noise, crowd, lack of privacy, language, age, disability (vision/hearing) - adapt accordingly
+## Outcomes
+- Better adherence, fewer errors, early ADR detection, patient satisfaction, reduced hospitalisation`},
+{id:"com10",subj:"Community Pharmacy",chapter:"OTC & Self-medication",marks:3,tags:["otc","self medication"],
+q:"Explain OTC drugs and the pharmacist's role in self-medication and responsible use.",
+noob:`OTC = medicines a patient can buy without a prescription - the pharmacist is the safety net who asks questions and prevents misuse, especially of cough syrups, painkillers and antacids.`,
+mnemonic:`OTC checks = What symptoms? How long? Who is the patient? Any other meds? Any allergy? → if in doubt, refer to doctor.`,
+a:`## OTC (Over-The-Counter) drugs
+- Definition: Drugs that can be sold to the public without a prescription, in licensed pharmacies/drug stores (and some schedules are "OTC-like" in India: e.g., simple analgesics, antacids, laxatives, cough mixtures, vitamins, ORS)
+- India does not have a formal OTC schedule; in practice any drug not restricted to prescription (not in Schedule G/H/X) may be sold without a prescription, subject to labelling & retail licence
+## Characteristics of ideal OTC
+- Safe with wide margin; low abuse potential; low incidence of ADRs; easy self-use; no doctor monitoring needed for minor ailments
+## Common OTC categories
+1. Analgesics/antipyretics: paracetamol, ibuprofen
+2. Antacids & anti-reflux: antacids, H2 blockers (low dose)
+3. Cough & cold: expectorants, decongestants, antihistamines
+4. Laxatives; anti-diarrhoeals; oral rehydration salts
+5. Vitamins, minerals & supplements; topical antiseptics & skin creams
+## Pharmacist's role in self-medication (responsible OTC use)
+1. Triage: ask symptoms, onset, duration, severity, affected person (age/pregnancy), prior treatments
+2. Recommend appropriate product, dose & duration; advise when to see a doctor (red flags)
+3. Check contraindications & interactions (ask about other drugs & allergies); caution against misuse (e.g., codeine-containing cough syrups - dependence; antacids masking ulcer)
+4. Counselling on correct use, side effects & storage; advise against polypharmacy
+5. Referral: refer to physician if symptoms persist >3-5 days, red flags (blood, severe pain, high fever in child), chronic disease, pregnancy, elderly, or need for prescription drug
+6. Record & follow up; discourage indiscriminate self-medication of antibiotics (AMR risk)
+## Dangers of self-medication
+- Wrong diagnosis, masking serious disease, drug interactions, overdose (paracetamol - hepatotoxicity), antibiotic resistance, dependence (codeine, sedatives), birth defects (self-medication in pregnancy)`},
+{id:"com11",subj:"Community Pharmacy",chapter:"Communication & Health Education",marks:3,tags:["health education","communication"],
+q:"Describe the role of the community pharmacist in health education and promotion.",
+noob:`The pharmacist is the neighbourhood health teacher - spreading knowledge about hygiene, vaccination, nutrition and safe medicine use through talks, posters and everyday conversations.`,
+mnemonic:`Health education = Awareness (diseases/drugs) + Prevention (hygiene, vaccines) + Healthy lifestyle + Rational use + Screening & referral.`,
+a:`## Health education & promotion - pharmacist's role
+### 1. Drug-related education
+- Rational use of medicines: right drug, dose, duration; complete antibiotic courses; avoid self-medication & drug abuse
+- Storage of medicines; reading labels & expiry; safe disposal of unused drugs
+### 2. Disease prevention & screening
+- Vaccination awareness (immunisation schedule - infant & adult; flu, COVID, HPV)
+- Screening camps: BP, blood sugar, cholesterol; early detection of hypertension, diabetes, TB symptoms
+- Antenatal/childcare education (iron-folate, hygiene)
+### 3. Lifestyle & nutrition education
+- Balanced diet, exercise, weight control, tobacco/alcohol cessation, stress management
+- Hygiene & sanitation: hand washing, safe water, sanitation to prevent diarrhoea, dengue, malaria
+### 4. Special campaigns
+- World Health Day, World AIDS Day (HIV awareness), TB day, anti-smoking day, antibiotic awareness week
+- Posters, leaflets, health talks in the pharmacy waiting area, school/community programmes
+### 5. Personal interaction
+- One-to-one counselling during dispensing; answer queries on OTC & minor ailments
+- Refer people to doctors for symptoms needing care
+### 6. Rational Drug Use & community safety
+- Report counterfeit/substandard drugs to authorities
+- Advise families on poison safety & first aid (home poisoning prevention - childproof storage)
+## Communication skills needed
+- Empathy, active listening, simple local language, cultural sensitivity, trust-building (confidentiality)
+- Follow-up: check adherence and outcome on refills
+## Outcome
+- Better community health awareness, reduced self-medication harm, improved adherence, early disease detection, lower disease burden`},
+{id:"com12",subj:"Community Pharmacy",chapter:"Inventory & Community Services",marks:3,tags:["VED","inventory","first aid"],
+q:"Write a short note on VED analysis of drug inventory and the pharmacy services in a community setting.",
+noob:`VED sorts medicines by clinical importance: Vital drugs save lives and must never run out, Essential ones are always needed, and Desirable ones can be missed for a while. Together with ABC it gives perfect stock control.`,
+mnemonic:`VED = Vital (never out of stock) → Essential (regular) → Desirable (optional). Combine with ABC for best control.`,
+a:`## VED analysis
+- Classification of stock by clinical significance/criticality:
+  1. V (Vital): life-saving drugs - absence causes severe harm/death; MUST always be in stock (e.g., adrenaline, atropine, insulin, digoxin, nitroprusside, emergency antidotes)
+  2. E (Essential): important for common diseases - absence causes significant discomfort; stock well (e.g., paracetamol, amoxicillin, antihypertensives, ORS)
+  3. D (Desirable): minor/less urgent items - can be out of stock temporarily without serious harm (e.g., vitamins, tonics, cosmetics, some supplements)
+## Uses
+- Combined ABC × VED matrix gives priority stock policy:
+  - A-V (costly + vital): topmost control, always available, careful tender
+  - C-D (cheap + desirable): simple control, bulk purchase
+  - Stockouts only allowed (by policy) for D items; V items get safety stock & emergency sourcing
+- Helps manage limited budget while safeguarding patient care
+## Community pharmacy services
+1. Dispensing & prescription services (accurate, counselled)
+2. OTC advice & self-medication support
+3. Health screening: BP, blood glucose, cholesterol, BMI
+4. Immunisation services (as permitted) & health education
+5. Drug information to the public; medication reviews for elderly/polypharmacy
+6. Chronic disease management support (diabetes, hypertension, asthma - adherence & monitoring)
+7. First aid supplies & minor ailment treatment
+8. Health camps & community outreach; home delivery (regulated)
+9. Maintain records & patient profiles; confidentiality
+## First aid & emergency support
+- Maintain first aid box (bandages, antiseptic, ORS, analgesics)
+- Emergency contact info; poison information (refer to poison centre)
+- CPR & first aid awareness for staff`},
+{id:"com13",subj:"Community Pharmacy",chapter:"Prescription Handling",marks:3,tags:["ancillary","pill counters","packaging"],
+q:"Write the common Latin abbreviations used in prescriptions and the ancillary supplies used for dispensing.",
+noob:`Latin abbreviations are the doctor's shorthand: bd = twice daily, tds = three times daily, od = once daily, qid = four times daily, prn = as needed. Ancillary items (cups, spoons, pill boxes) help the patient take them correctly.`,
+mnemonic:`od=once, bd=twice, tds=thrice, qid=four times, hs=at bedtime, ac=before food, pc=after food, prn=as required, stat=immediately, sig=label.`,
+a:`## Common Latin abbreviations
+| Abbreviation | Latin | Meaning |
+|---|---|---|
+| od / om | omni die / omni mane | once daily / every morning |
+| bd / bid | bis die | twice a day |
+| tds / tid | ter die | three times a day |
+| qid / qds | quater in die | four times a day |
+| hs | hora somni | at bedtime |
+| ac | ante cibum | before food |
+| pc | post cibum | after food |
+| prn | pro re nata | as and when required |
+| stat | statim | immediately |
+| sos | si opus sit | if necessary |
+| po | per os | by mouth |
+| im / iv / sc | - | intramuscular / intravenous / subcutaneous |
+| Q4h / Q6h | - | every 4 / 6 hours |
+| Sig / S | signa | write on label |
+| No. / N | - | number of units |
+| ad | ad | up to (ad lib = freely) |
+| aq | aqua | water |
+| ft | fiat | make (ft solut = make solution) |
+## Ancillary supplies used in dispensing
+1. Medicine measure: measuring cup/spoon with markings (for syrups/suspensions)
+2. Dropper (for drops - eye/ear/nose), dropper bottles
+3. Pill counter/tray & spatula (counting tablets safely, avoid touch)
+4. Mortar & pestle / ointment slab & spatula (extemporaneous compounding)
+5. Weighing balance & weights (precision compounding)
+6. Ointment jars/pots, screw-cap bottles, dropper bottles, collapsible tubes
+7. Child-resistant & tamper-evident containers (for safety)
+8. Powder papers / capsules (for divided powders)
+9. Dispensing labels, warning labels (amber poison labels, "shake well", "refrigerate")
+10. Cotton wool, adhesives, scissors, seal caps, foil
+11. Refrigerator thermometers (cold-chain products)
+12. Water bath / heating source for making solutions/ointments (as required)
+13. Prescription file/register, patient record cards
+14. First aid box; fire extinguisher
+## Good practice
+- Use clean, calibrated devices; never reuse dirty measures; store supplies in hygienic, dust-free drawers`},
+{id:"com14",subj:"Community Pharmacy",chapter:"OTC & Self-medication",marks:3,tags:["otc","diarrhoea","fever","common ailments"],
+q:"How does a community pharmacist manage minor ailments like diarrhoea, fever, cough and cold (OTC advice)?",
+noob:`For minor troubles the pharmacist offers simple, safe fixes: rehydration for loose motions, paracetamol + fluids for fever, and cough relief with clear danger signs to refer. Know when the small stuff is not small.`,
+mnemonic:`Diarrhoea: ORS first. Fever: paracetamol + fluids. Cough: type-based (dry→cough suppressant, wet→expectorant). Red flags → refer to doctor.`,
+a:`## Diarrhoea
+- Advice: prevent dehydration - ORS after every loose stool; continue normal feeding (light diet)
+- OTC: ORS, Loperamide (avoid in children <2 years, blood/mucus, fever - may be infective), zinc supplements (children - reduces duration)
+- Red flags → refer: blood/mucus in stool, high fever, >3-5 days, severe dehydration (sunken eyes, low urine), infant <6 months, cholera-like watery stools (refer immediately)
+- Hygiene: hand washing, safe water & food; counsel on contagious spread
+## Fever
+- Simple viral fever in adults: Paracetamol 500-650 mg every 6-8 h (max 4 g/day); fluids & rest
+- Children: paracetamol by weight (10-15 mg/kg/dose); ibuprofen (above 6 months); avoid aspirin in children (Reye's syndrome)
+- Counsel: monitor temperature, hydration, watch for danger signs
+- Red flags → refer: fever >3 days, very high fever with rash/stiff neck, seizures, confusion, breathing difficulty, fever in infant <3 months, dengue-suspected (severe body ache, bleeding)
+## Cough & cold
+- Type of cough: dry (unproductive) → cough suppressant (dextromethorphan); productive → expectorant (guaiphenesin)/mucolytic (bromhexine, ambroxol)
+- Cold: antihistamines (chlorpheniramine) + decongestant (pseudoephedrine, phenylephrine - caution in hypertension); steam inhalation, warm fluids, saline nasal drops (children)
+- Avoid codeine-containing cough syrups in children; avoid in children <2 years without doctor
+- Red flags → refer: cough >2-3 weeks, blood in sputum, high fever, difficulty breathing, chest pain, wheeze, hoarseness of voice, weight loss (suspect TB)
+## General counselling
+- Complete the medicine course (antibiotics only on prescription - do not sell OTC)
+- Store medicines correctly; keep out of reach of children
+- Review other medicines to avoid interactions; consider pregnancy/elderly/chronic disease - refer as needed`},
+{id:"com15",subj:"Community Pharmacy",chapter:"Inventory & Community Services",marks:3,tags:["drug store","layout","community pharmacy"],
+q:"Describe the layout and organisation of a community pharmacy (drug store).",
+noob:`A good drug store is friendly and logical: a clear counter, organised shelves by category, a fridge for cold items, a private counselling corner, and clean storage - so patients find help and medicines find their place.`,
+mnemonic:`Layout = Entrance & counter → display & shelves (categorised) → cold storage → counselling corner → dispensary/records → separate poison/narcotic area.`,
+a:`## Layout of a community pharmacy
+### 1. Entrance & display area
+- Clean, well-lit shopfront; name board & licence (registration) displayed
+- Prescription drop counter / OTC display (self-selection section for safe OTC)
+- Walkable aisles; avoid clutter; price list displayed (DPCO)
+### 2. Dispensing counter / dispensary
+- Separate counter for receiving prescriptions & dispensing; sufficient bench space
+- Sink with running water; compounding area (spatula, weights, mortar-pestle)
+- Adequate working height; privacy partition for counselling (avoid revealing patient info)
+### 3. Storage & shelving
+- Arranged by category (analgesics, antibiotics, cough & cold, dermatological, etc.)
+- Strict alphabetical/label-based arrangement; FIFO rotation; avoid look-alike confusion
+- Refrigerator (2-8°C) with thermometer for vaccines, insulin, sera, antibiotics (suspensions)
+- Separate section: poisons & hazardous items (locked, labelled); narcotics & Schedule X (double-locked)
+- Inflammables away from heat/sunlight; glassware & bottled items on lower shelves
+### 4. Counselling corner
+- Quiet, private area with seating; patient profile records; health education materials (leaflets, posters, BP monitor)
+### 5. Administrative & records area
+- Registers: prescription, purchase/sales, narcotic, cold-chain, ADR, cash
+- Licence documents (Drug Licence, Shops & Establishment, GST); reference books (IP, Drug Formulary)
+- Computer with billing & inventory software (many modern stores)
+### 6. Ancillary facilities
+- First aid kit; waste segregation bins (BMW for expired/contaminated drugs)
+- Toilet/rest for staff; back room for bulk storage & receiving goods
+### 7. Staff
+- Registered pharmacist (must be present during working hours - licence condition), trained assistants
+- Display pharmacist's name & registration; staff hygiene (white coat)
+## Legal requirements
+- Retail drug licence (Schedule N equipment), premises registration, drugs sold only as per licence conditions; expired drugs segregated & disposed of by rules`}
+);
+S('community_pharmacy').quiz.push(
+{q:"The 'Rx' symbol in a prescription is the:",opts:["Inscription","Superscription","Subscription","Signatura"],correct:1,explain:"Rx (recipe = take thou) is the superscription; inscription is the drug names/quantities."},
+{q:"A drug meant 'three times a day' is written:",opts:["od","bd","tds","hs"],correct:2,explain:"tds/tid = ter die sumendus = three times daily."},
+{q:"Which is a look-alike/sound-alike drug pair to watch?",opts:["Paracetamol/ibuprofen","Glibenclamide/glimepiride","Aspirin/ORS","Metformin/insulin"],correct:1,explain:"Glibenclamide and glimepiride look/sound alike - a classic dispensing error risk."},
+{q:"First-line for simple diarrhoea counselling:",opts:["Loperamide only","ORS + fluids","Antibiotics","Stopping all food"],correct:1,explain:"ORS prevents dehydration - the main danger - and loperamide is avoided in suspected infection/children."},
+{q:"Milky drink that reduces tetracycline absorption:",opts:["Water","Milk (calcium)","Orange juice","Tea"],correct:1,explain:"Calcium in milk chelates tetracyclines → reduced absorption (take on empty stomach)."},
+{q:"The 5 Rights of dispensing are:",opts:["Price, pack, product, place, patient","Right patient, drug, dose, route, time","Right, left, up, down, forward","None of these"],correct:1,explain:"Right patient, right drug, right dose, right route, right time (+ documentation)."},
+{q:"In VED analysis, 'V' drugs must:",opts:["Be stored in fridge","Never be out of stock","Be sold only on Sunday","Be replaced monthly"],correct:1,explain:"Vital drugs (adrenaline, insulin, digoxin) must always be available."},
+{q:"A community pharmacist should refer a cough that:",opts:["Lasts 2 days","Is dry","Lasts >2-3 weeks with blood","Comes at night"],correct:2,explain:"Persistent cough with blood/weight loss/fever suggests TB - refer promptly."},
+{q:"Aspirin is avoided in children because of:",opts:["Cost","Reye's syndrome risk","Taste","Low efficacy"],correct:1,explain:"Aspirin in children with viral illness can cause Reye's syndrome - use paracetamol."},
+{q:"Best counselling technique to confirm understanding:",opts:["Handing a leaflet","Teach-back (patient repeats)","Talking faster","Waving goodbye"],correct:1,explain:"Teach-back - ask the patient to repeat the instructions - confirms they understood."}
+);
+S('community_pharmacy').flashcards.push(
+{front:"Prescription parts order",back:"Date → patient → **Rx (superscription)** → **inscription** (drug+strength) → **subscription** (directions to pharmacist) → **signatura** (patient directions) → prescriber signature."},
+{front:"5 Rights of dispensing",back:"Right **patient, drug, dose, route, time** (+ documentation & information)."},
+{front:"Latin abbrevs quick",back:"od=once, bd=twice, tds=thrice, qid=4x, hs=bedtime, ac=before food, pc=after food, prn=as needed, stat=now."},
+{front:"Nonverbal counselling",back:"**Eye contact + smile + open posture + active listening + private space** = trust. Barriers: noise, language, disability."},
+{front:"OTC red flags to refer",back:"Fever >3 days, blood/mucus stools, cough >2-3 weeks, breathing difficulty, confusion, infant <3 months, pregnancy, chronic disease."},
+{front:"VED stock classes",back:"**Vital** = never stockout (adrenaline, insulin, digoxin); **Essential** = always needed; **Desirable** = can be missed (vitamins)."},
+{front:"Drug interaction watch-outs",back:"Warfarin+aspirin=bleeding, **milk+tetracycline=reduced absorption**, grapefruit+statins, rifampicin+OCPs, MAOI+tyramine."},
+{front:"Ancillary dispensing items",back:"Measuring cup, droppers, **pill counter, spatula, balance & weights**, ointment slab, labels, fridge thermometer, poison labels."}
+);
+})();

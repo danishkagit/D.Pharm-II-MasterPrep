@@ -1,0 +1,74 @@
+DATA.diagrams.push({id:"d3",icon:"💧",title:"Nephron - Diuretic Sites",sub:"Where each diuretic acts",zones:[
+{name:"PCT - Carbonic Anhydrase Inhibitors",desc:"Acetazolamide blocks HCO3 reabsorption at the proximal tubule - weak diuretic, causes metabolic acidosis."},
+{name:"Thick ascending limb - Loop diuretics",desc:"Furosemide/Bumetanide block Na-K-2Cl cotransporter - most powerful diuresis, hypokalaemia + ototoxicity."},
+{name:"Early DCT - Thiazides",desc:"Hydrochlorothiazide blocks Na-Cl cotransporter - moderate diuresis, causes hypokalaemia, hyperuricaemia, hyperglycaemia."},
+{name:"Late DCT/Collecting - K-sparing",desc:"Spironolactone (aldosterone antagonist) & Amiloride - weak diuresis, save K+, risk of hyperkalaemia."},
+{name:"Collecting duct - ADH",desc:"Vasopressin/Desmopressin promote water reabsorption; osmotic agents (mannitol) act at PCT & loop by osmotic force."}
+],render:(z)=>(
+<div className="relative h-80 w-full">
+<div className="absolute inset-x-0 top-2 text-center text-xs font-bold text-cyan-300">↓ Blood flows: Glomerulus → PCT → Loop → DCT → Collecting duct</div>
+<div className="absolute left-1/2 -translate-x-1/2 top-8 w-24 h-7 border-2 border-cyan-400/60 bg-slate-800/80 rounded-lg text-center text-[11px] font-bold text-cyan-200">Glomerulus</div>
+{[[0,"PCT · Acetazolamide",16,"cyan"],[1,"Loop · Furosemide",32,"sky"],[2,"DCT · Thiazide",48,"emerald"],[3,"K-sparing · Spironolactone",64,"amber"],[4,"CD · ADH/Mannitol",80,"violet"]].map((s,i)=>(
+<div key={i} data-zone={i} className={`absolute left-1/2 -translate-x-1/2 border-2 rounded-xl px-3 py-1.5 text-center text-xs font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200 scale-105":"border-"+s[3]+"-500/40 bg-slate-800/80 text-slate-100 hover:border-"+s[3]+"-300"}`} style={{top:s[2]+"%"}}>{s[1]}</div>))}
+{[[16,28],[28,44],[44,60],[60,76]].map((p,i)=>(<div key={"a"+i} className="absolute left-1/2 w-0.5 h-5 bg-emerald-500/40" style={{top:p[0]+"%",transform:"translateX(-50%)"}}/>))}
+</div>)});
+DATA.diagrams.push({id:"d4",icon:"⚖️",title:"D&C Act - Drug Schedule Ladder",sub:"Severity of control from top to bottom",zones:[
+{name:"Schedule X - Controlled",desc:"Most strict: psychotropics/narcotics (buprenorphine, ketamine). Separate register, special order, locked cupboard, Rx only."},
+{name:"Schedule H / H1 - Rx only",desc:"Antibiotics, sedatives, antihypertensives. Sold only on RMP prescription with register; H1 needs additional photo-id records."},
+{name:"Schedule G - Caution label",desc:"Anti-diabetics, antithyroid. Label: 'Caution - dangerous to take except under medical supervision'."},
+{name:"Schedule P - Expiry printing",desc:"Drugs with mandatory mfg & expiry dates on label (antibiotics, insulin, vaccines)."},
+{name:"Schedule N - Retail equipment",desc:"Minimum shop equipment for a drug store licence: refrigerator, balance & weights, reference books, dispensing area."}
+],render:(z)=>(
+<div className="relative h-72 w-full">
+{[[0,"Schedule X - locked & strictest",6,"rose"],[1,"Schedule H / H1 - prescription only",26,"amber"],[2,"Schedule G - 'Caution' label",46,"sky"],[3,"Schedule P - expiry date printing",66,"emerald"],[4,"Schedule N - shop equipment",86,"slate"]].map((s,i)=>(
+<div key={i} data-zone={i} className={`absolute left-1/2 -translate-x-1/2 w-72 border-2 rounded-xl px-3 py-2 text-center text-sm font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200 scale-105":"border-"+s[3]+"-500/40 bg-slate-800/80 text-slate-100 hover:border-"+s[3]+"-300"}`} style={{top:s[2]+"%"}}>{s[1]}</div>))}
+{[[6,22],[26,42],[46,62],[66,82]].map((p,i)=>(<div key={"a"+i} className="absolute left-1/2 w-0.5 h-4 bg-emerald-500/40" style={{top:p[0]+"%",transform:"translateX(-50%)"}}/>))}
+</div>)});
+DATA.diagrams.push({id:"d5",icon:"🔥",title:"Beta-Oxidation Cycle",sub:"Fat burning in the mitochondria",zones:[
+{name:"Activation & Import",desc:"Fatty acid → Acyl-CoA (cytosol, needs ATP), then Carnitine shuttle imports it into the mitochondrial matrix."},
+{name:"Step 1 - Oxidation",desc:"Acyl-CoA dehydrogenase removes 2H → produces FADH2 (1st energy carrier)."},
+{name:"Step 2 - Hydration",desc:"Enoyl-CoA hydratase adds water to the double bond."},
+{name:"Step 3 - Oxidation",desc:"3-hydroxyacyl-CoA dehydrogenase produces NADH (2nd energy carrier)."},
+{name:"Step 4 - Thiolysis",desc:"Thiolase cleaves off 2-carbon acetyl-CoA; the shorter chain re-enters the cycle."},
+{name:"Acetyl-CoA fate",desc:"Acetyl-CoA joins the TCA cycle; excess (starvation/DKA) is converted to ketone bodies in the liver."}
+],render:(z)=>(
+<div className="relative h-72 w-full">
+{[[0,"Fatty acid → Acyl-CoA",4,"amber"],[1,"Oxidation → FADH2",22,"emerald"],[2,"Hydration (+H2O)",40,"sky"],[3,"Oxidation → NADH",58,"violet"],[4,"Thiolysis → Acetyl-CoA",76,"rose"],[5,"TCA / Ketone bodies",92,"slate"]].map((s,i)=>(
+<div key={i} data-zone={i} className={`absolute left-1/2 -translate-x-1/2 border-2 rounded-xl px-3 py-1.5 text-center text-xs font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200 scale-105":"border-"+s[3]+"-500/40 bg-slate-800/80 text-slate-100 hover:border-"+s[3]+"-300"}`} style={{top:s[2]+"%"}}>{s[1]}</div>))}
+{[[4,20],[20,38],[38,56],[56,74],[74,90]].map((p,i)=>(<div key={"a"+i} className="absolute left-1/2 w-0.5 h-4 bg-emerald-500/40" style={{top:p[0]+"%",transform:"translateX(-50%)"}}/>))}
+</div>)});
+DATA.diagrams.push({id:"d6",icon:"💊",title:"Antibiotic Spectrum",sub:"Coverage across the antibiotic classes",zones:[
+{name:"Cell wall inhibitors",desc:"Penicillins (streptococci, staph), Cephalosporins (1st-4th gen), Carbapenems, Vancomycin (MRSA). Bactericidal."},
+{name:"Protein synthesis inhibitors (30S)",desc:"Aminoglycosides (gentamicin - gram -ve), Tetracyclines (broad), Bacteriostatic (except aminoglycosides)."},
+{name:"Protein synthesis inhibitors (50S)",desc:"Macrolides (erythromycin - respiratory), Clindamycin, Linezolid (MRSA/VRE), Chloramphenicol."},
+{name:"DNA/RNA synthesis inhibitors",desc:"Fluoroquinolones (ciprofloxacin - gram -ve), Metronidazole (anaerobes/protozoa), Rifampicin (TB)."},
+{name:"Metabolic antagonists",desc:"Sulfonamides & Trimethoprim (UTI), Cotrimoxazole (PCP), Dapsone (leprosy)."}
+],render:(z)=>(
+<div className="relative h-72 w-full">
+{[[0,"Cell wall · Bactericidal",6,"sky"],[1,"30S ribosome · protein synthesis",26,"emerald"],[2,"50S ribosome · protein synthesis",46,"amber"],[3,"DNA / RNA synthesis",66,"violet"],[4,"Folate antagonists",86,"rose"]].map((s,i)=>(
+<div key={i} data-zone={i} className={`absolute left-1/2 -translate-x-1/2 w-80 border-2 rounded-xl px-3 py-2 text-center text-sm font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200 scale-105":"border-"+s[3]+"-500/40 bg-slate-800/80 text-slate-100 hover:border-"+s[3]+"-300"}`} style={{top:s[2]+"%"}}>{s[1]}</div>))}
+</div>)});
+DATA.diagrams.push({id:"d7",icon:"📋",title:"Prescription → Dispensing Flow",sub:"From the doctor's pen to the patient's hand",zones:[
+{name:"Receive & read",desc:"Greet the patient, take the Rx, verify it is complete (date, patient, prescriber signature & registration)."},
+{name:"Verify & check",desc:"Check drug, dose, frequency vs age/weight; screen for interactions, allergies, contraindications."},
+{name:"Prepare",desc:"Select the correct medicine & batch, check expiry, count/measure accurately, prepare label."},
+{name:"Label & record",desc:"Affix dispensing label (patient, drug, dose, instructions, storage, expiry) and enter in the prescription register."},
+{name:"Counsel & hand over",desc:"Explain how to take, side effects, storage; use teach-back; hand the medicine with care and document."}
+],render:(z)=>(
+<div className="relative h-72 w-full">
+{[[0,"1 · Receive & read",8,"sky"],[1,"2 · Verify & check",28,"emerald"],[2,"3 · Prepare (select, count, label)",48,"amber"],[3,"4 · Record in register",68,"violet"],[4,"5 · Counsel & hand over",88,"rose"]].map((s,i)=>(
+<div key={i} data-zone={i} className={`absolute left-1/2 -translate-x-1/2 border-2 rounded-xl px-3 py-2 text-center text-sm font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200 scale-105":"border-"+s[3]+"-500/40 bg-slate-800/80 text-slate-100 hover:border-"+s[3]+"-300"}`} style={{top:s[2]+"%"}}>{s[1]}</div>))}
+{[[8,24],[28,44],[48,64],[68,84]].map((p,i)=>(<div key={"a"+i} className="absolute left-1/2 w-0.5 h-4 bg-emerald-500/40" style={{top:p[0]+"%",transform:"translateX(-50%)"}}/>))}
+</div>)});
+DATA.diagrams.push({id:"d8",icon:"🧪",title:"Sterile Compounding Flow",sub:"Making safe IV admixtures",zones:[
+{name:"Clean room & LAF hood",desc:"HEPA-filtered laminar airflow (horizontal for non-hazardous, Class II BSC for cytotoxics) + gowning & hand hygiene."},
+{name:"Verify the order",desc:"Check drug, dose, diluent, route, compatibility & stability before starting."},
+{name:"Prepare aseptically",desc:"Alcohol-wipe vial stoppers & ampoule necks, reconstitute powder, measure exact dose into the minibag."},
+{name:"Inspect & label",desc:"Check for particles, colour change, leaks; label: patient, drug, dose, diluent, expiry, date-time, initials."},
+{name:"Second check & issue",desc:"Independent double-check, transport in a clean covered tray, document in the admixture register."}
+],render:(z)=>(
+<div className="relative h-72 w-full">
+{[[0,"Clean room + LAF hood",6,"sky"],[1,"Verify order",26,"emerald"],[2,"Aseptic preparation",46,"amber"],[3,"Inspect + label",66,"violet"],[4,"Check + issue",86,"rose"]].map((s,i)=>(
+<div key={i} data-zone={i} className={`absolute left-1/2 -translate-x-1/2 border-2 rounded-xl px-3 py-2 text-center text-sm font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200 scale-105":"border-"+s[3]+"-500/40 bg-slate-800/80 text-slate-100 hover:border-"+s[3]+"-300"}`} style={{top:s[2]+"%"}}>{s[1]}</div>))}
+{[[6,22],[26,42],[46,62],[66,82]].map((p,i)=>(<div key={"a"+i} className="absolute left-1/2 w-0.5 h-4 bg-emerald-500/40" style={{top:p[0]+"%",transform:"translateX(-50%)"}}/>))}
+</div>)});

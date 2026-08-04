@@ -1,0 +1,550 @@
+/* ============ ADDED: Pharmacology (ER-2020 likely Qs) ============ */
+(function(){
+var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+S('pharmacology').chapters=["General Pharmacology","ANS","CNS","CVS","Renal","Endocrine","Chemotherapy","GI & Respiratory","Autacoids & NSAIDs"];
+S('pharmacology').questions.push(
+{id:"pha52",subj:"Pharmacology",chapter:"General Pharmacology",marks:5,tags:["routes","ADME"],
+q:"Classify routes of drug administration. Discuss the advantages and disadvantages of parenteral routes.",
+noob:`Drugs enter the body through many doors: mouth (oral), under the tongue, through skin, via lungs or directly into blood. Fastest delivery = intravenous; most convenient = oral.`,
+mnemonic:`Enteral (GI) routes: Oral, Buccal, Sublingual, Rectal. Parenteral (bypass GI): IV, IM, SC, ID.`,
+a:`## Routes of Administration
+## Enteral (GI tract)
+1. Oral (PO) - most convenient, safe, economical; first-pass metabolism, slow onset, cannot give unabsorbable/unstable drugs
+2. Sublingual - bypasses first-pass, rapid (NTG, Isosorbide)
+3. Buccal - mucosa of cheek (longer action)
+4. Rectal - useful in vomiting/unconscious, partly bypasses liver (suppositories)
+## Parenteral (injections - bypass GI)
+1. Intravenous (IV) - 100% bioavailability, immediate onset, emergencies; risk of embolism, infection, requires sterile
+2. Intramuscular (IM) - depot effect for oily/poorly soluble drugs, faster than SC
+3. Subcutaneous (SC) - insulin, heparin; slow absorption, may cause irritation
+4. Intradermal (ID) - BCG, sensitivity tests (small volume)
+## Other routes
+- Inhalation (salbutamol, anaesthetics) - rapid, localised
+- Transdermal (nitroglycerine patch, fentanyl) - prolonged steady delivery
+- Topical (creams, ointments) - local effect
+## Advantages of parenteral
+- Rapid onset, 100% bioavailability, no first-pass metabolism
+- Suitable for unconscious/emetic patients, unabsorbable drugs, exact dosing
+## Disadvantages of parenteral
+- Painful, requires trained personnel & asepsis, expensive, risk of infection/embolism, less patient compliance`},
+{id:"pha53",subj:"Pharmacology",chapter:"General Pharmacology",marks:5,tags:["bioavailability","pharmacokinetics"],
+q:"Define bioavailability and bioequivalence. Describe the factors affecting bioavailability of a drug.",
+noob:`Bioavailability = how much of the drug actually reaches the blood after you swallow it (vs. injected). It is the drug's "delivery score" - the fraction that really counts.`,
+mnemonic:`Bioavailability = Fraction reaching systemic circulation intact. Factors: Pharmaceutical, Physiological, Pathological, Food.`,
+a:`## Definitions
+- Bioavailability (F): Fraction of administered dose that reaches the systemic circulation unchanged (IV = 100%).
+- Bioequivalence: Two formulations giving comparable bioavailability (similar Cmax, Tmax, AUC) → interchangeable.
+- AUC = Area under plasma concentration-time curve (measure of exposure).
+## Factors affecting bioavailability
+## Pharmaceutical factors
+1. Particle size / crystal form (micronisation increases absorption)
+2. Salt form, polymorphism, hydration state
+3. Excipients, disintegration & dissolution rate
+4. Tablet hardness, enteric coating, sustained release
+## Physiological factors
+1. Gastric emptying and intestinal motility
+2. GI pH, first-pass hepatic metabolism (liver extraction)
+3. GI blood flow, gut wall metabolism
+4. Food (alters rate), drug interactions
+5. Disease states (malabsorption, liver cirrhosis, achlorhydria)
+6. Age, sex, genetics (polymorphisms)
+## First-pass effect
+- Drugs like propranolol, lidocaine, nitroglycerin have low oral bioavailability due to hepatic extraction`},
+{id:"pha54",subj:"Pharmacology",chapter:"General Pharmacology",marks:3,tags:["half-life"],
+q:"Define plasma half-life of a drug. Write its clinical significance.",
+noob:`Half-life = time taken for the plasma drug level to drop to half its value. It decides how often you dose: short t1/2 = frequent dosing, long t1/2 = once daily.`,
+mnemonic:`After 5 half-lives ≈ 97% of drug is eliminated → steady state. Dosing interval ≈ 1 half-life.`,
+a:`## Definition
+- Plasma half-life (t1/2): time required for plasma concentration of a drug to fall to 50% of its current value.
+## Clinical significance
+1. Determines dosing interval (usually every 1 half-life)
+2. Predicts time to reach steady state (about 5 half-lives)
+3. Predicts time to eliminate drug after stopping (5 half-lives ≈ 97% gone)
+4. Guides loading dose (1-2 × maintenance)
+5. Indicates accumulation on repeated dosing (drugs with long t1/2 like digoxin accumulate)
+6. Renal/hepatic disease prolongs t1/2 → dose adjustment
+7. Basis of sustained-release formulations`},
+{id:"pha55",subj:"Pharmacology",chapter:"General Pharmacology",marks:3,tags:["interactions","adr"],
+q:"What are drug interactions? Give examples of synergism, antagonism and drug-food interactions.",
+noob:`Two drugs meeting in the body can fight, help, or multiply each other's power. Always check before adding a medicine - some combos double the risk instead of the benefit.`,
+mnemonic:`Synergism (1+1=3), Antagonism (1+1=0), Additive (1+1=2).`,
+a:`## Definition
+- Drug interaction: modification of effect of one drug by another drug (or food, or disease) given concurrently.
+## Types
+1. Synergism: combined effect > sum (e.g., Sulfamethoxazole + Trimethoprim = Cotrimoxazole; L-DOPA + Carbidopa; ACE inhibitor + diuretic in HTN)
+2. Additive: combined effect = sum (e.g., two antihypertensives)
+3. Antagonism: one reduces effect of other (e.g., Naloxone vs morphine; Flumazenil vs benzodiazepines; Histamine blockers)
+## Mechanisms
+- Pharmacokinetic: altered absorption (antacids ↓ tetracycline), metabolism (CYP induction: rifampicin ↓ oral contraceptives; CYP inhibition: erythromycin ↑ theophylline), excretion (probeneid ↓ penicillin excretion)
+- Pharmacodynamic: receptor-level (agonist-antagonist)
+## Drug-food interactions
+- Grapefruit juice inhibits CYP3A4 → ↑ statins, calcium-channel blockers
+- Milk/antacids ↓ tetracycline & fluoroquinolone absorption (Ca2+ chelation)
+- Tyramine + MAO inhibitors → hypertensive crisis (cheese reaction)`},
+{id:"pha56",subj:"Pharmacology",chapter:"ANS",marks:5,tags:["cholinergic","anticholinesterase"],
+q:"Classify anticholinesterase drugs. Describe the mechanism of action and uses of physostigmine with the treatment of organophosphate poisoning.",
+noob:`Anticholinesterases are the "brake release" for the parasympathetic switch - they stop the enzyme that normally destroys acetylcholine, so the parasympathetic system revs up. They are the antidote for myasthenia and the poison in organophosphate insecticides (and the cure for that poison too).`,
+mnemonic:`OP poisoning antidote: A-A (Atropine + 2-PAM). Physostigmine crosses BBB; Neostigmine does not.`,
+a:`## Anticholinesterases - Classification
+1. Reversible: Physostigmine (tertiary, crosses BBB), Neostigmine (quaternary, peripheral), Pyridostigmine, Edrophonium, Donepezil
+2. Irreversible: Organophosphates (Malathion, Parathion, Diazinon), Carbamates (carbaryl)
+## Mechanism
+- Inhibit acetylcholinesterase enzyme → acetylcholine accumulates at cholinergic (muscarinic + nicotinic) junctions → exaggerated parasympathetic effects
+## Pharmacological actions (Cholinergic crisis)
+- Miosis, bradycardia, salivation, lacrimation, bronchospasm, sweating, diarrhoea, fasciculations
+## Uses
+1. Myasthenia gravis (Neostigmine, Pyridostigmine)
+2. Post-operative and neurogenic ileus/atony of bladder
+3. Glaucoma (Physostigmine eye drops, Pilocarpine alternative)
+4. Atropine poisoning (Physostigmine)
+5. Alzheimer's disease (Donepezil, Rivastigmine)
+6. Antidote in curare poisoning
+## Organophosphate poisoning - treatment
+1. Decontamination (remove clothes, wash skin)
+2. Atropine IV (repeated, until dry mouth/mydriasis) - blocks muscarinic effects
+3. Pralidoxime (2-PAM) - reactivates cholinesterase (give EARLY, before "aging")
+4. Diazepam for convulsions
+5. Supportive: oxygen, ventilation, fluids`},
+{id:"pha57",subj:"Pharmacology",chapter:"ANS",marks:5,tags:["adrenergic","sympathomimetics"],
+q:"Classify sympathomimetic drugs. Explain the mechanism of action and therapeutic uses of adrenaline.",
+noob:`Adrenaline is the body's "fire alarm" - it wakes up the heart, opens the airways, and sends blood to muscles. In anaphylaxis and cardiac arrest it is the life-saver shot.`,
+mnemonic:`Adrenaline = Emergency: Anaphylaxis, Cardiac arrest, Asthma (refractory), Local anaesthetic adjunct.`,
+a:`## Sympathomimetics - Classification
+## By site of action
+1. Direct-acting (stimulate receptors): Adrenaline, Noradrenaline, Isoprenaline, Phenylephrine, Salbutamol
+2. Indirect-acting (release NA): Amphetamine, Tyramine, Ephedrine (also direct)
+3. Mixed: Ephedrine, Dopamine
+## By receptor selectivity
+1. α1-agonist: Phenylephrine, Methoxamine
+2. α2-agonist: Clonidine (central)
+3. β1-agonist: Dobutamine
+4. β2-agonist: Salbutamol, Terbutaline, Formoterol
+5. Non-selective: Adrenaline (α+β), Isoprenaline (β1+β2), Noradrenaline (α>β1)
+## Adrenaline - Mechanism
+- Activates α and β adrenoceptors → vasoconstriction (α1), increased heart rate & contractility (β1), bronchodilation (β2), glycogenolysis (β2)
+## Uses of Adrenaline
+1. Anaphylactic shock - DOC (IM, 1:1000)
+2. Cardiac arrest (with CPR, via IV)
+3. Acute severe asthma (add-on, SC/IV)
+4. With local anaesthetics (prolongs action, reduces bleeding)
+5. Open-angle glaucoma (adjunct)
+6. Control of superficial bleeding (topical)
+7. Septic shock (low-dose infusion)
+## Adverse effects
+- Tremors, palpitation, anxiety, hypertension, arrhythmias, hyperglycaemia`},
+{id:"pha58",subj:"Pharmacology",chapter:"CNS",marks:5,tags:["benzodiazepines"],
+q:"Classify sedative-hypnotics. Describe the pharmacology of benzodiazepines with their uses and adverse effects.",
+noob:`Benzodiazepines are the "quiet switch" of the brain - they calm anxiety, put you to sleep, stop fits and relax muscles by boosting the brain's own brake chemical (GABA). The antidote that turns the switch back on is Flumazenil.`,
+mnemonic:`Benzodiazepine uses: A-S-S-S (Anxiety, Sleep, Seizures, Skeletal muscle relaxation).`,
+a:`## Sedative-hypnotics - Classification
+1. Benzodiazepines: Diazepam, Lorazepam, Alprazolam, Nitrazepam, Temazepam, Midazolam
+2. Barbiturates: Phenobarbitone, Thiopentone (historical - low safety margin)
+3. Z-drugs: Zolpidem, Zaleplon (hypnotics)
+4. Melatonin receptor agonist: Ramelteon
+5. Antihistamines: Promethazine, Diphenhydramine (mild sedation)
+## Benzodiazepines - Mechanism
+- Bind at BZD site on GABA-A receptor → potentiate GABA (Cl- influx) → neuronal inhibition → sedative, anxiolytic, hypnotic, anticonvulsant, muscle relaxant, amnesic
+## Pharmacokinetics
+- Well absorbed orally, metabolised in liver (CYP3A4), long t1/2 (diazepam, active metabolites)
+## Uses
+1. Anxiety disorders (Alprazolam, Lorazepam)
+2. Insomnia (Nitrazepam, Temazepam)
+3. Status epilepticus - Diazepam IV (DOC)
+4. Skeletal muscle spasm (Diazepam)
+5. Pre-anaesthetic medication & procedural sedation (Midazolam)
+6. Alcohol withdrawal, catatonia
+7. Night terrors, somnambulism
+## Adverse effects
+- Daytime drowsiness, ataxia, confusion, amnesia, dependence & tolerance, rebound insomnia, respiratory depression (with other depressants), teratogenic risk
+## Overdose treatment
+- Flumazenil (competitive BZD antagonist)`},
+{id:"pha59",subj:"Pharmacology",chapter:"CNS",marks:3,tags:["antiepileptic"],
+q:"Classify antiepileptic drugs with examples. Mention first-line drugs for major types of epilepsy.",
+noob:`Antiepileptics are "circuit-breakers" that stop the brain's electrical storm. Each type of fit has its favourite drug - focal fits like Carbamazepine, generalised ones like Valproate.`,
+mnemonic:`Sodium channel blockers: Phenytoin, Carbamazepine, Lamotrigine, Oxcarbazepine. GABA enhancers: Valproate, Gabapentin, Tiagabine, Vigabatrin.`,
+a:`## Antiepileptic Classification
+1. Sodium channel blockers: Phenytoin, Carbamazepine, Oxcarbazepine, Lamotrigine
+2. GABA-enhancing: Valproate, Gabapentin, Pregabalin, Tiagabine, Vigabatrin, Benzodiazepines
+3. Calcium channel (T-type) blockers: Ethosuximide
+4. Glutamate (NMDA) blockers: Topiramate (also Na channel)
+5. Others: Levetiracetam (SV2A), Lacosamide
+## Choice by seizure type
+- Generalised tonic-clonic (GTC): Valproate, Lamotrigine, Carbamazepine, Phenytoin
+- Absence seizures: Ethosuximide, Valproate
+- Myoclonic: Valproate, Levetiracetam
+- Focal (partial): Carbamazepine, Lamotrigine, Levetiracetam
+- Status epilepticus: IV Diazepam/Lorazepam → IV Phenytoin/Fosphenytoin
+## Adverse effects
+- Phenytoin: gum hyperplasia, hirsutism, nystagmus, megaloblastic anaemia (folate), teratogen
+- Carbamazepine: diplopia, SIADH, agranulocytosis
+- Valproate: hepatotoxicity, weight gain, tremor, neural tube defects
+- Therapeutic drug monitoring: Phenytoin, Carbamazepine, Valproate`},
+{id:"pha60",subj:"Pharmacology",chapter:"CNS",marks:5,tags:["parkinson"],
+q:"Describe the drug treatment of Parkinson's disease with mechanisms of action of major drug groups.",
+noob:`Parkinson's happens when the brain's "movement oil" (dopamine) runs low. Treatment either tops up dopamine (Levodopa), stops it being destroyed (Selegiline), or calms the opposing brake system (anticholinergics).`,
+mnemonic:`Dopamine (direct): Levodopa, Dopamine agonists, MAO-B inhibitors, COMT inhibitors, Amantadine. Anti-ACh: Trihexyphenidyl (best for tremor/young).`,
+a:`## Parkinson's Disease
+- Neurodegenerative loss of dopaminergic neurons in substantia nigra → dopamine/acetylcholine imbalance → bradykinesia, rigidity, resting tremor, postural instability
+## Treatment goals
+- Restore dopamine or reduce cholinergic overactivity
+## Drug groups
+1. Dopamine precursor: Levodopa (with Carbidopa - peripheral decarboxylase inhibitor, reduces side effects, ↑ brain L-dopa)
+2. Dopamine agonists: Bromocriptine, Ropinirole, Pramipexole (less motor fluctuation)
+3. MAO-B inhibitor: Selegiline, Rasagiline (prevents dopamine breakdown)
+4. COMT inhibitor: Entacapone (prolongs levodopa action)
+5. Anticholinergics: Trihexyphenidyl, Benztropine (best for tremor, younger patients)
+6. Amantadine (NMDA antagonist, early disease, dyskinesia)
+7. Apomorphine (rescue in on-off fluctuations)
+## Levodopa adverse effects
+- Nausea, postural hypotension, dyskinesias, on-off phenomenon, psychiatric effects
+## Non-pharmacological
+- Physiotherapy, speech therapy, surgery (deep brain stimulation) in selected cases`},
+{id:"pha61",subj:"Pharmacology",chapter:"CNS",marks:3,tags:["opioid","analgesic"],
+q:"Classify opioid analgesics. Explain the treatment of morphine poisoning.",
+noob:`Opioids (morphine, pethidine) are the strongest painkillers - they dull both the pain signal and the emotion behind it. Too much = breathing stops; Naloxone is the emergency key that unlocks the receptor.`,
+mnemonic:`Opioid triad of toxicity: Pin-point pupils, Respiratory depression, Coma. Antidote = Naloxone.`,
+a:`## Opioid Analgesics - Classification
+## Natural
+- Morphine, Codeine (weak), Papaverine
+## Semi-synthetic
+- Heroin (diamorphine, illegal), Oxycodone, Buprenorphine (partial), Hydromorphone
+## Synthetic
+- Pethidine (Meperidine), Fentanyl, Methadone, Tramadol (weak), Pentazocine (partial)
+## Mechanism
+- Act on μ, κ, δ opioid receptors (G-protein coupled) → ↓ cAMP, ↑ K+ efflux, ↓ Ca2+ influx → analgesia, sedation, euphoria, respiratory depression
+## Uses
+1. Severe pain (cancer, MI, trauma)
+2. Pre-anaesthetic medication, surgical analgesia
+3. Acute pulmonary oedema (morphine)
+4. Cough (codeine), diarrhoea (loperamide)
+5. Methadone in opioid dependence
+## Morphine poisoning - treatment
+1. ABC - maintain airway, ventilation, oxygen
+2. Antidote: Naloxone IV (competitive antagonist, repeat doses - shorter t1/2 than morphine)
+3. Supportive: fluids, vasopressors
+4. Gastric lavage if oral (within 2-4 hours)
+## Triad
+- Respiratory depression, coma, miosis (pin-point pupils)`},
+{id:"pha62",subj:"Pharmacology",chapter:"CVS",marks:5,tags:["antihypertensive"],
+q:"Classify antihypertensive drugs. Write the mechanism and uses of ACE inhibitors and calcium channel blockers.",
+noob:`High blood pressure is a "silent pressure cooker". Antihypertensives are different valves that relieve it: some relax the pipes (CCBs), some turn down the pump (beta-blockers), some drain the tank (diuretics), some block the tightening hormone (ACE inhibitors).`,
+mnemonic:`First-line HTN: A-C-D (ACEi/ARB, Calcium channel blocker, Diuretic). Thiazide diuretic + ACE inhibitor for elderly.`,
+a:`## Antihypertensives - Classification
+1. Diuretics: Thiazides (Hydrochlorothiazide), Loop (Furosemide), K+ sparing (Spironolactone)
+2. Renin-Angiotensin blockers: ACE inhibitors (Captopril, Enalapril, Ramipril, Lisinopril), ARBs (Losartan, Telmisartan)
+3. Calcium channel blockers: Dihydropyridines (Amlodipine, Nifedipine), Non-DHP (Verapamil, Diltiazem)
+4. Beta blockers: Atenolol, Metoprolol, Propranolol, Carvedilol, Labetalol
+5. Alpha blockers: Prazosin, Terazosin (also BPH)
+6. Centrally acting: Clonidine, Methyldopa (pregnancy)
+7. Vasodilators: Hydralazine, Sodium nitroprusside (hypertensive emergency)
+## ACE inhibitors
+- Mechanism: inhibit ACE → ↓ angiotensin II (vasoconstrictor) + ↑ bradykinin (vasodilator) → vasodilation, ↓ aldosterone, ↓ BP, cardioprotection
+- Uses: Hypertension, CHF, post-MI, diabetic nephropathy, proteinuria
+- Side effects: dry cough (bradykinin), hyperkalaemia, angioedema, first-dose hypotension, foetal toxicity
+## Calcium channel blockers
+- Mechanism: block L-type Ca2+ channels in vascular smooth muscle & myocardium → vasodilation, ↓ contractility, ↓ conduction (SA/AV node)
+- Amlodipine/Nifedipine: mainly vascular (safe in asthma, useful in elderly)
+- Verapamil/Diltiazem: cardiac (antiarrhythmic, negative inotrope)
+- Uses: Hypertension, angina, supraventricular tachycardia (verapamil), Raynaud's
+- Side effects: ankle oedema, flushing, headache, constipation (verapamil); avoid verapamil with beta-blockers`},
+{id:"pha63",subj:"Pharmacology",chapter:"CVS",marks:3,tags:["antianginal","nitrate"],
+q:"Classify antianginal drugs. Explain the mechanism of action of nitrates with their uses and adverse effects.",
+noob:`Angina = heart's "oxygen cry". Nitrates are pipe-widening drugs that lower the heart's workload by opening veins first (preload ↓) and then arteries (afterload ↓) - the heart needs less oxygen and the pain fades.`,
+mnemonic:`Nitrate = Veins first (preload), then arteries (afterload). Contraindication: sildenafil.`,
+a:`## Antianginals - Classification
+1. Nitrates: Nitroglycerin (GTN), Isosorbide dinitrate, Isosorbide mononitrate
+2. Beta blockers: Metoprolol, Propranolol, Atenolol (↓ rate & contractility → ↓ O2 demand)
+3. Calcium channel blockers: Amlodipine, Nifedipine, Verapamil, Diltiazem
+4. Potassium channel opener: Nicorandil
+5. Others: Ranolazine, Trimetazidine, Ivabradine (If channel)
+## Nitrates - Mechanism
+- Donate NO → activate guanylyl cyclase → ↑ cGMP → smooth muscle relaxation
+- Veins (capacitance) dilate → ↓ venous return → ↓ preload & wall tension
+- Arteries (resistance) dilate → ↓ afterload
+- Coronary vasodilation + redistribution to ischaemic zones
+→ Decreased O2 demand + increased supply
+## Uses
+1. Acute attack of angina - sublingual GTN
+2. Prophylaxis of effort angina (long-acting nitrates, patches)
+3. Unstable angina / ACS (IV nitrate)
+4. CHF / acute pulmonary oedema (preload reduction)
+5. Myocardial infarction
+## Adverse effects
+- Headache (most common), flushing, postural hypotension, reflex tachycardia, tolerance (with continuous use - nitrate-free interval)
+- Contraindication: sildenafil (phosphodiesterase-5 inhibitors) → severe hypotension`},
+{id:"pha64",subj:"Pharmacology",chapter:"Renal",marks:5,tags:["diuretics"],
+q:"Classify diuretics with site of action. Describe furosemide (loop diuretic) with its uses and adverse effects.",
+noob:`Diuretics are the body's drainage crew. Each type works on a different pipe station in the kidney tubule - loop diuretics at the deepest station (loop of Henle) are the strongest "high-ceiling" drainers.`,
+mnemonic:`Loop diuretic at thick ascending limb (Na-K-2Cl); Thiazide at early DCT (Na-Cl); K+-sparing at collecting duct; CA inhibitor at PCT.`,
+a:`## Diuretics - Classification & Site of action
+1. Carbonic anhydrase inhibitors: Acetazolamide - PCT (↓ NaHCO3 reabsorption)
+2. Osmotic diuretics: Mannitol - PCT & descending limb
+3. Loop (high ceiling) diuretics: Furosemide, Bumetanide, Torsemide - Thick ascending limb of loop of Henle (Na+-K+-2Cl- co-transporter)
+4. Thiazides: Hydrochlorothiazide, Chlorthalidone - Early distal convoluted tubule (Na+-Cl- co-transporter)
+5. Potassium-sparing: Spironolactone, Eplerenone (aldosterone antagonist) & Amiloride, Triamterene - Collecting duct
+## Furosemide
+- Most potent diuretic; inhibits Na+-K+-2Cl- symporter in thick ascending limb
+- ↑ excretion of Na, K, Cl, Ca, Mg; venodilation (early)
+## Uses
+1. Acute pulmonary oedema & CHF
+2. Oedema in nephrotic syndrome, cirrhosis, renal disease
+3. Hypertension (add-on)
+4. Hypercalcaemia
+5. Acute renal failure (maintain urine flow)
+6. Cerebral oedema (with mannitol)
+## Adverse effects
+- Hypokalaemia, hyponatraemia, hypomagnesaemia, metabolic alkalosis, hypocalcaemia
+- Ototoxicity, dehydration, hyperuricaemia (gout), hyperglycaemia, hyperlipidaemia
+- Drug interaction: digoxin toxicity (due to K+ loss)`},
+{id:"pha65",subj:"Pharmacology",chapter:"Endocrine",marks:5,tags:["insulin","antidiabetic"],
+q:"Classify insulin preparations. Describe the mechanism of action, uses and adverse effects of oral hypoglycaemic drugs.",
+noob:`Insulin comes in different speed classes - rapid (like a sprint), intermediate (a jog), and long-acting (a steady walk). Oral antidiabetics work by pushing the pancreas to release more insulin or making the body's cells more sensitive to it.`,
+mnemonic:`Rapid: Lispro/Aspart. Short: Regular. Intermediate: NPH. Long: Glargine (peakless). Oral: Biguanide = Metformin (first-line).`,
+a:`## Insulin preparations
+1. Rapid-acting analogues: Lispro, Aspart, Glulisine (onset 5-15 min, peak ~1 h)
+2. Short-acting: Regular/soluble insulin (onset 30 min, peak 2-3 h)
+3. Intermediate: NPH / Isophane (onset 1-2 h, peak 4-8 h)
+4. Long-acting analogues: Glargine, Detemir (peakless, once daily)
+5. Premixed: 30/70, 50/50 (rapid + NPH)
+## Oral hypoglycaemic drugs - Mechanism
+1. Biguanides (Metformin): ↓ hepatic glucose production, ↑ insulin sensitivity, ↓ gut glucose absorption; first-line in Type-2 DM; no hypoglycaemia, weight-neutral; caution in renal disease (lactic acidosis)
+2. Sulfonylureas (Glibenclamide, Glipizide, Gliclazide): stimulate insulin release via K-ATP channels on β-cells; risk of hypoglycaemia & weight gain
+3. Meglitinides (Repaglinide, Nateglinide): short-acting insulin secretagogues (postprandial)
+4. Thiazolidinediones (Pioglitazone): PPAR-γ agonist → insulin sensitizer; fluid retention, fractures
+5. Alpha-glucosidase inhibitors (Acarbose): ↓ carbohydrate absorption (postprandial)
+6. DPP-4 inhibitors (Sitagliptin): ↑ incretin (GLP-1), glucose-dependent insulin release
+7. GLP-1 receptor agonists (Liraglutide, Semaglutide): ↑ insulin, ↓ glucagon, weight loss
+8. SGLT2 inhibitors (Empagliflozin, Dapagliflozin): ↓ renal glucose reabsorption; cardioprotective
+## Uses & general
+- Type-2 DM: start Metformin + lifestyle; step up/add-on if uncontrolled
+- Type-1 DM: insulin mandatory
+## Adverse effects
+- Sulfonylureas: hypoglycaemia, weight gain, allergic reactions
+- Metformin: GI upset, B12 deficiency, lactic acidosis (rare), contraindicated in eGFR <30`},
+{id:"pha66",subj:"Pharmacology",chapter:"Endocrine",marks:3,tags:["thyroid"],
+q:"Classify antithyroid drugs. Describe carbimazole and the treatment of thyrotoxic crisis (thyroid storm).",
+noob:`Hyperthyroidism = metabolism on overdrive. Antithyroid drugs press the brake on hormone production; the final weapon for a life-threatening "thyroid storm" is the dose that blocks, then the iodine that dumps, then the beta-blocker that slows the racing heart.`,
+mnemonic:`Storm therapy: PTU/Carbimazole → Lugol's iodine → Propranolol → Hydrocortisone + supportive.`,
+a:`## Antithyroid drugs - Classification
+1. Thioamides (inhibit thyroid hormone synthesis): Carbimazole, Methimazole, Propylthiouracil (PTU)
+2. Iodine & iodides: Lugol's iodine, Potassium iodide (inhibit release, reduce vascularity)
+3. Radioactive iodine (I-131): destroys thyroid tissue
+4. Beta blockers: Propranolol (symptom control)
+5. Others: Perchlorate, Lithium (blocks release)
+## Carbimazole
+- Inhibits thyroid peroxidase → blocks iodination & coupling of tyrosine residues → ↓ T3, T4 synthesis
+- Metabolised to active methimazole
+- Uses: Graves' disease (medical therapy), pre-operative preparation, adjunct to radioiodine
+- Side effects: agranulocytosis (fever/sore throat - check WBC), rash, cholestatic jaundice, arthralgia; teratogenic (embryopathy)
+## Thyroid storm - treatment
+1. PTU (or Carbimazole) - block synthesis (give first, before iodide)
+2. Lugol's iodine / potassium iodide (1 hour after PTU) - block release
+3. Propranolol - control tachycardia/tremor
+4. Hydrocortisone - ↓ peripheral T4→T3 conversion, adrenal support
+5. Antipyretics, fluids, cooling, supportive ICU care
+6. Treat precipitating cause (infection)`},
+{id:"pha67",subj:"Pharmacology",chapter:"Chemotherapy",marks:5,tags:["antibiotics","penicillin"],
+q:"Classify penicillins. Describe the mechanism of action, uses and adverse effects of penicillin with its mechanism of resistance.",
+noob:`Penicillin is the granddaddy of antibiotics - it punches holes in the bacterial wall so the germ bursts. Some bacteria fight back by producing penicillinase, so we designed penicillinase-resistant cousins (Cloxacillin).`,
+mnemonic:`Penicillin classes: Natural (Pen G/V), Penicillinase-resistant (Cloxacillin), Aminopenicillins (Amoxicillin), Extended-spectrum (Piperacillin).`,
+a:`## Penicillins - Classification
+1. Natural: Penicillin G (IV, short-acting), Penicillin V (oral)
+2. Penicillinase-resistant (anti-staphylococcal): Cloxacillin, Oxacillin, Methicillin, Dicloxacillin
+3. Aminopenicillins (extended-spectrum): Ampicillin, Amoxicillin
+4. Carboxypenicillins: Carbenicillin, Ticarcillin
+5. Ureidopenicillins (anti-Pseudomonal): Piperacillin
+6. Amidinopenicillin: Mecillinam
+## Mechanism of action
+- Inhibit cell wall synthesis: bind penicillin-binding proteins (PBPs) → inhibit transpeptidase (cross-linking of peptidoglycan) → cell lysis (bactericidal)
+- Effective only on growing bacteria; safe because human cells lack cell wall
+## Uses
+1. Streptococcal, pneumococcal, meningococcal infections
+2. Syphilis (Pen G)
+3. Rheumatic fever prophylaxis (Pen V, Benzathine penicillin)
+4. Skin & soft tissue infections (Cloxacillin)
+5. Respiratory/urinary (Amoxicillin ± clavulanate)
+## Adverse effects
+- Hypersensitivity (rash, anaphylaxis - most common cause of drug allergy)
+- Diarrhoea, pseudomembranous colitis (C. difficile)
+- Superinfection, Jarisch-Herxheimer reaction (syphilis)
+- Na+ overload (Na penicillin), neurotoxicity (high dose, renal failure)
+## Resistance
+- Beta-lactamase (penicillinase) production (staphylococci, Gram negatives)
+- ↓ PBP affinity (MRSA - altered PBP2a)
+- Porin loss / efflux pumps (Gram negative)
+- Solution: combine with clavulanate/sulbactam (beta-lactamase inhibitors), use cloxacillin`},
+{id:"pha68",subj:"Pharmacology",chapter:"Chemotherapy",marks:5,tags:["antimalarial"],
+q:"Classify antimalarial drugs. Describe the treatment of complicated (severe) malaria and the choice of drugs in different stages of the parasite.",
+noob:`Malaria parasites have different "homes": blood cells and liver. Chloroquine and Artemisinin act on the blood stage; Primaquine chases the sleeping liver stage (hypnozoites). For severe malaria, the fastest killer is IV Artesunate.`,
+mnemonic:`Severe malaria: IV Artesunate (DOC) → switch oral ACT once stable. Vivax: Chloroquine + Primaquine.`,
+a:`## Antimalarials - Classification
+1. Tissue schizontocides (liver): Primaquine (hypnozoites - prevents relapse), Pyrimethamine
+2. Blood schizontocides: Chloroquine, Quinine, Artemisinin derivatives (Artesunate, Artemether), Mefloquine, Pyrimethamine-Sulfadoxine, Halofantrine
+3. Gametocides: Primaquine (all species), Artemisinin
+4. Sporontocides: Primaquine
+## Treatment by species
+- P. vivax & P. ovale: Chloroquine (blood) + Primaquine (liver, 14 days)
+- P. falciparum (uncomplicated): ACT (Artemisinin Combination Therapy) - Artemether+Lumefantrine, Artesunate+SP; or Quinine
+- Chloroquine-resistant falciparum: ACT, Quinine, Mefloquine
+## Complicated (severe) malaria - treatment
+1. IV Artesunate (2.4 mg/kg) - DOC (parenteral artemisinin)
+2. Alternative: IV Quinine (loading dose, ECG monitoring)
+3. Once patient can swallow → complete with oral ACT
+4. Supportive: fluids, monitor glucose (quinine-induced hypoglycaemia), treat complications (cerebral malaria, ARDS, renal failure, DIC, blackwater fever)
+## Adverse effects
+- Chloroquine: pruritus, retinopathy (chronic), cardiac conduction
+- Quinine: cinchonism (tinnitus, deafness, headache), hypoglycaemia, hypotension
+- Primaquine: haemolysis in G6PD deficiency (test before use), methaemoglobinaemia`},
+{id:"pha69",subj:"Pharmacology",chapter:"Chemotherapy",marks:3,tags:["antitubercular"],
+q:"Classify antitubercular drugs. Write short notes on RNTCP/revised guidelines for TB treatment.",
+noob:`TB needs a team of 4 drugs (the "HRZE squad") working together for months - never a single soldier. Miss doses and the germ builds a fortress (MDR-TB), so treatment is watched by a DOTS observer.`,
+mnemonic:`First-line: H R Z E (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol). Second-line reserve for MDR.`,
+a:`## First-line Antitubercular Drugs (bactericidal)
+1. Isoniazid (H): most potent, hepatotoxic, peripheral neuropathy (pyridoxine)
+2. Rifampicin (R): sterilising (kills persisters), CYP inducer, orange-red urine/sweat
+3. Pyrazinamide (Z): kills intracellular bacilli in acidic pH; hyperuricaemia
+4. Ethambutol (E): inhibits arabinosyl transferase; optic neuritis (check vision)
+## Second-line (MDR-TB)
+- Aminoglycosides (Streptomycin, Kanamycin), Fluoroquinolones (Levofloxacin, Moxifloxacin), Ethionamide, Cycloserine, PAS, Bedaquiline, Linezolid, Delamanid
+## Revised National TB Control Programme (RNTCP → NTEP)
+1. Cat I (new smear +ve / severe): 2 HRZE + 4 HR (daily/DOT)
+2. Fixed-dose combinations (FDCs) now used
+3. DOTS - Directly Observed Therapy Short-course (supervised swallowing)
+4. Daily (not intermittent) therapy now recommended
+5. MDR-TB: longer regimen with second-line drugs (BPaL for highly resistant)
+6. Counselling, contact tracing, HIV-TB co-management
+## Adverse effects (first-line)
+- Hepatotoxicity (H,R,Z), peripheral neuropathy (H), optic neuritis (E), reddish-orange body fluids (R), gout (Z), drug interactions (R - oral contraceptives, warfarin)`},
+{id:"pha70",subj:"Pharmacology",chapter:"GI & Respiratory",marks:5,tags:["antiulcer"],
+q:"Classify drugs used in peptic ulcer. Describe the mechanism of action and uses of proton pump inhibitors.",
+noob:`Stomach ulcers = acid burning the lining. Antiulcer drugs either neutralise the acid (antacids), close the acid tap (PPIs/H2 blockers), or protect the lining (sucralfate). PPIs are the "master taps" that block the final acid pump.`,
+mnemonic:`PPIs end in -prazole (Omeprazole, Pantoprazole, Rabeprazole, Esomeprazole). H2 blockers end in -tidine (Ranitidine, Famotidine).`,
+a:`## Antiulcer Drugs - Classification
+1. Acid suppressants:
+   - PPIs: Omeprazole, Pantoprazole, Esomeprazole, Lansoprazole, Rabeprazole
+   - H2 receptor blockers: Ranitidine, Famotidine, Cimetidine
+2. Antacids (neutralise): Magnesium hydroxide, Aluminium hydroxide, Calcium carbonate, Sodium bicarbonate (with antiflatulents)
+3. Cytoprotectives: Sucralfate (coats ulcer), Bismuth subcitrate, Misoprostol (PGE1 analogue, prevents NSAID ulcers)
+4. Anti-H. pylori regimens: PPI + Amoxicillin + Clarithromycin/Metronidazole (triple, 14 days)
+5. Anticholinergics (pirenzepine - rarely used)
+## PPIs - Mechanism
+- Irreversibly inhibit H+/K+-ATPase (proton pump) in gastric parietal cells → maximal acid suppression, 24 h
+- Prodrugs - activated in acid canaliculi of parietal cells
+## Uses
+1. Peptic ulcer (duodenal & gastric), GERD, erosive oesophagitis
+2. H. pylori eradication (with antibiotics)
+3. NSAID-induced ulcer prophylaxis
+4. Zollinger-Ellison syndrome
+5. Stress ulcer prophylaxis (ICU)
+6. Bleeding peptic ulcer (IV PPI)
+## Adverse effects
+- Headache, diarrhoea, hypomagnesaemia, B12 deficiency (long-term), increased risk of GI infections (C. difficile), osteoporosis risk (long-term), rebound acid hypersecretion on stopping`},
+{id:"pha71",subj:"Pharmacology",chapter:"GI & Respiratory",marks:5,tags:["asthma","bronchodilator"],
+q:"Classify drugs used in bronchial asthma. Describe salbutamol and inhaled corticosteroids with their role in asthma.",
+noob:`Asthma = narrow, swollen breathing tubes. Quick-relief inhalers (salbutamol) are the "rescue whistle" that opens the tubes in seconds; inhaled corticosteroids are the daily "fire-extinguisher" that stops the swelling so attacks don't happen.`,
+mnemonic:`Reliever: SABA Salbutamol. Controller: ICS (Beclomethasone, Budesonide, Fluticasone) ± LABA (Formoterol, Salmeterol) ± Montelukast.`,
+a:`## Bronchodilators (relievers)
+1. Short-acting beta2-agonists (SABA): Salbutamol, Terbutaline - acute relief
+2. Long-acting beta2-agonists (LABA): Salmeterol, Formoterol - maintenance (never alone)
+3. Methylxanthines: Theophylline, Aminophylline (IV in severe)
+4. Anticholinergics: Ipratropium, Tiotropium (LAMA - COPD more)
+5. Combination: Budesonide/Formoterol, Fluticasone/Salmeterol (SMART therapy)
+## Anti-inflammatory (controllers)
+1. Inhaled corticosteroids (ICS): Beclomethasone, Budesonide, Fluticasone - first-line controller
+2. Leukotriene receptor antagonist: Montelukast
+3. Mast cell stabiliser: Sodium cromoglycate (prophylaxis)
+4. Anti-IgE: Omalizumab; Anti-IL5: Mepolizumab (severe)
+5. Oral corticosteroids: Prednisolone (exacerbations)
+## Salbutamol
+- Selective β2-agonist → bronchodilation (also uterine relaxant)
+- Used: acute asthma, exercise-induced, pregnancy uterine relaxation (tocolysis)
+- Side effects: tremor, tachycardia, palpitation, hypokalaemia (high dose)
+## Inhaled corticosteroids
+- Mechanism: genomic anti-inflammatory effect (↓ cytokines, ↓ eosinophils, ↓ airway hyper-reactivity)
+- Role: FIRST-LINE daily controller in persistent asthma; reduces exacerbations & need for oral steroids
+- Side effects (inhaled): oral candidiasis, dysphonia (hoarseness) - rinse mouth after use; growth suppression (high dose in children)
+- LABA never used alone (masks inflammation → deaths); always combine with ICS`},
+{id:"pha72",subj:"Pharmacology",chapter:"Autacoids & NSAIDs",marks:5,tags:["nsaid","antihistamine"],
+q:"Classify NSAIDs and antihistamines. Describe the mechanism of action, uses and adverse effects of aspirin.",
+noob:`NSAIDs stop the body's pain-and-fever alarm (prostaglandins). Aspirin is the old master - it even thins the blood to prevent heart attacks. Antihistamines block the "allergy itching" signal (histamine).`,
+mnemonic:`Aspirin uses: PAIN-FEVER-INFLAMMATION + low dose for antiplatelet (irreversible COX-1).`,
+a:`## NSAIDs - Classification (by COX selectivity)
+1. Non-selective COX inhibitors: Aspirin, Ibuprofen, Diclofenac, Naproxen, Indomethacin, Piroxicam, Ketorolac, Paracetamol (weak anti-inflammatory)
+2. Preferentially COX-2: Meloxicam, Nimesulide
+3. Selective COX-2 inhibitors (coxibs): Celecoxib, Etoricoxib (GI-sparing but CV risk)
+## Mechanism
+- Inhibit cyclo-oxygenase (COX-1, COX-2) → ↓ prostaglandins & thromboxane → analgesia, antipyresis, anti-inflammatory
+- Aspirin irreversibly acetylates COX (platelet COX-1 → lifelong antiplatelet)
+## Uses of Aspirin
+1. Analgesic, antipyretic, anti-inflammatory (rheumatic disease)
+2. Low dose (75-150 mg): antiplatelet - MI, stroke prevention, post-stent
+3. Acute coronary syndrome (chewable loading dose)
+4. Rheumatic fever (anti-inflammatory doses)
+5. Kawasaki disease
+## Adverse effects of Aspirin
+- Gastritis, peptic ulcer, GI bleeding (COX-1)
+- Bleeding tendency (platelet dysfunction)
+- Reye's syndrome (children with viral infection - AVOID)
+- Bronchospasm (aspirin-sensitive asthma)
+- Renal impairment, tinnitus (salicylism, overdose - metabolic acidosis, hyperventilation)
+- Contraindicated: children <12 with fever, G6PD (high dose haemolysis)
+## Antihistamines - Classification
+1. First generation (CNS-penetrating): Diphenhydramine, Promethazine, Chlorpheniramine, Hydroxyzine (sedative, anticholinergic)
+2. Second generation (non-sedating): Cetirizine, Loratadine, Fexofenadine, Levocetirizine
+## Uses
+- Allergic rhinitis, urticaria, pruritus, insect bites, motion sickness (1st gen), sleep aid`},
+{id:"pha73",subj:"Pharmacology",chapter:"General Pharmacology",marks:3,tags:["steroids","corticosteroid"],
+q:"Classify corticosteroids. Write the therapeutic uses and adverse effects of glucocorticoids.",
+noob:`Corticosteroids are the body's "firefighter hormones" - they put out inflammation everywhere. But like a strong firefighter, overuse causes collateral damage: moon face, weak bones, high sugar.`,
+mnemonic:`Long-term steroid ADRs: CUSHING - Cushing face, Ulcers, Skin thinning, Hypertension, Infections, Na retention, Glucose up.`,
+a:`## Corticosteroids - Classification
+## Glucocorticoids (anti-inflammatory)
+- Short-acting: Hydrocortisone, Cortisone
+- Intermediate: Prednisolone, Prednisone, Methylprednisolone, Triamcinolone
+- Long-acting: Dexamethasone, Betamethasone
+## Mineralocorticoids (salt-water)
+- Fludrocortisone (Addison's disease)
+## Uses of Glucocorticoids
+1. Replacement therapy - Addison's disease, adrenal insufficiency
+2. Severe inflammation - RA, SLE, asthma exacerbation, COPD
+3. Allergic disorders - anaphylaxis (adjunct), angioedema
+4. Autoimmune - nephrotic syndrome, IBD, ITP, myasthenia gravis
+5. Organ transplant - immunosuppression
+6. Cerebral oedema (dexamethasone), spinal cord injury
+7. Haematological - leukaemia, lymphoma
+8. Eye - uveitis (topical)
+## Adverse effects (long-term/high-dose)
+- Cushing's syndrome: moon face, buffalo hump, central obesity, striae
+- Osteoporosis, avascular necrosis
+- Hyperglycaemia / diabetes, hypertension, Na+ & water retention
+- Immunosuppression → infections
+- Peptic ulcer, myopathy, cataract, glaucoma, growth suppression (children)
+- Adrenal suppression & crisis on abrupt withdrawal → TAPER the dose
+## Withdrawal
+- Always taper gradually; stress-dose cover during illness/surgery`}
+);
+S('pharmacology').quiz.push(
+{q:"Bioavailability of a drug given IV is:",opts:["50%","75%","100%","Depends on liver"],correct:2,explain:"IV administration gives 100% bioavailability (no absorption barrier, no first-pass)."},
+{q:"First-pass metabolism mainly reduces the bioavailability of:",opts:["IV drugs","Oral drugs","Sublingual drugs","Topical drugs"],correct:1,explain:"Hepatic first-pass metabolism lowers the bioavailability of orally administered drugs (e.g., propranolol, lidocaine)."},
+{q:"Flumazenil is the antidote for poisoning with:",opts:["Morphine","Benzodiazepines","Organophosphates","Paracetamol"],correct:1,explain:"Flumazenil is a competitive benzodiazepine-receptor antagonist (antidote for BZD overdose)."},
+{q:"Drug of choice for status epilepticus is:",opts:["Oral Phenytoin","IV Diazepam","Oral Valproate","Carbamazepine"],correct:1,explain:"IV Diazepam (or Lorazepam) is first-line for status epilepticus; Phenytoin is an alternative."},
+{q:"Which anticholinesterase crosses the blood-brain barrier?",opts:["Neostigmine","Pyridostigmine","Physostigmine","Edrophonium"],correct:2,explain:"Physostigmine is a tertiary amine and crosses the BBB (used in atropine poisoning); quaternary agents do not."},
+{q:"The most common adverse effect of ACE inhibitors is:",opts:["Hyperkalaemia","Dry cough","Angioedema","First-dose hypotension"],correct:1,explain:"Dry cough due to bradykinin accumulation is the classic troublesome ADR of ACE inhibitors."},
+{q:"The rate-limiting enzyme of glycolysis is:",opts:["Hexokinase","Aldolase","Phosphofructokinase-1 (PFK-1)","Pyruvate kinase"],correct:2,explain:"PFK-1 is the committed and rate-limiting step of glycolysis (activated by AMP, inhibited by ATP/citrate)."},
+{q:"Site of action of loop diuretics:",opts:["PCT","Early DCT","Thick ascending limb of loop of Henle","Collecting duct"],correct:2,explain:"Loop diuretics (furosemide) block Na+-K+-2Cl- in the thick ascending limb - most potent diuretics."},
+{q:"Which drug is contraindicated with sildenafil?",opts:["Aspirin","Nitroglycerin","Paracetamol","Metformin"],correct:1,explain:"Nitrates + sildenafil cause severe hypotension (both increase cGMP/vasodilation)."},
+{q:"First-line drug for Type-2 diabetes mellitus is:",opts:["Glibenclamide","Pioglitazone","Metformin","Acarbose"],correct:2,explain:"Metformin is first-line: reduces hepatic glucose output, no hypoglycaemia, weight-neutral."},
+{q:"Primaquine is used to:",opts:["Treat cerebral malaria","Eradicate hypnozoites of P. vivax","Treat chloroquine-resistant malaria","Prevent mosquito bites"],correct:1,explain:"Primaquine (8-aminoquinolone) kills liver hypnozoites → prevents relapse of P. vivax. Contraindicated in G6PD deficiency."},
+{q:"Aspirin in low dose (75-150 mg/day) is used for:",opts:["Analgesia","Antipyrexia","Antiplatelet effect","Anti-inflammatory effect"],correct:2,explain:"Low-dose aspirin irreversibly inhibits platelet COX-1 → antiplatelet for MI/stroke prevention."}
+);
+S('pharmacology').flashcards.push(
+{front:"First-pass metabolism + example drugs",back:"Liver metabolism before systemic circulation (oral route). **Propranolol, Lidocaine, Nitroglycerin, Verapamil** - low oral bioavailability."},
+{front:"Antidote chart: BZD / Morphine / OP / Heparin",back:"Benzodiazepines → **Flumazenil**; Morphine → **Naloxone**; Organophosphate → **Atropine + Pralidoxime**; Heparin → **Protamine sulphate**."},
+{front:"Benzodiazepine uses (ASS-S)",back:"**A**nxiety, **S**leep (insomnia), **S**eizures (status epilepticus), **S**keletal muscle relaxation, pre-anaesthetic sedation. Antidote: **Flumazenil**."},
+{front:"Penicillin resistance mechanisms",back:"**Beta-lactamase production**, altered **PBP affinity (MRSA)**, porin loss, efflux pumps. Overcome with **clavulanate/sulbactam**."},
+{front:"Insulin onset order (fastest first)",back:"**Lispro/Aspart (rapid) → Regular (short) → NPH (intermediate) → Glargine (long, peakless)**."},
+{front:"Thyroid storm therapy sequence",back:"**PTU/Carbimazole → Lugol's iodine (1 h later) → Propranolol → Hydrocortisone** + supportive care."},
+{front:"PPI vs H2 blocker suffixes",back:"PPIs = **-prazole** (Omeprazole, Pantoprazole). H2 blockers = **-tidine** (Ranitidine, Famotidine)."},
+{front:"Salbutamol = SABA; role of ICS",back:"**SABA** = rescue bronchodilator. **ICS (Beclomethasone/Budesonide)** = first-line daily controller; rinse mouth after use to avoid candidiasis."}
+);
+})();

@@ -1,0 +1,214 @@
+/* ============ ADDED: Biochemistry (ER-2020 likely Qs) ============ */
+(function(){
+var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+S('biochemistry').chapters=["Carbohydrates","Proteins & Amino Acids","Lipids","Vitamins & Enzymes","Clinical Biochemistry"];
+S('biochemistry').questions.push(
+{id:"bio7",subj:"Biochemistry",chapter:"Carbohydrates",marks:3,tags:["glycolysis","tca","gluconeogenesis"],
+q:"Compare glycolysis, TCA cycle and gluconeogenesis (site, purpose and end products).",
+noob:`Three sugar highways: glycolysis breaks glucose into pyruvate in the cytosol; the TCA cycle burns acetyl into CO2 in the mitochondria; gluconeogenesis is the reverse - making glucose when food is scarce.`,
+mnemonic:`Glycolysis: cytosol, glucose→pyruvate, 2ATP. TCA: mitochondria, acetyl→CO2, 12ATP. Gluconeogenesis: liver, pyruvate→glucose (needs energy).`,
+a:`## Glycolysis
+- Site: Cytoplasm (all cells)
+- Purpose: partial breakdown of glucose to pyruvate with ATP generation (anaerobic)
+- End product: 2 Pyruvate + 2 ATP + 2 NADH
+- Key enzymes: Hexokinase, Phosphofructokinase (rate-limiting), Pyruvate kinase
+- Significance: sole energy source for RBCs (no mitochondria); provides intermediates; final common pathway for glucose, fructose, galactose
+## TCA (Krebs/Citric acid) cycle
+- Site: Mitochondrial matrix
+- Purpose: complete oxidation of acetyl-CoA (from pyruvate, fatty acids, amino acids) to CO2 with energy
+- End products: per acetyl-CoA - 3 NADH + 1 FADH2 + 1 GTP + 2 CO2; total ~10-12 ATP
+- Key enzymes: Citrate synthase, Isocitrate dehydrogenase (rate-limiting), alpha-ketoglutarate dehydrogenase
+- Significance: final common oxidative pathway; provides NADH/FADH2 for ETC; amphibolic (both catabolic & anabolic)
+## Gluconeogenesis
+- Site: Mainly Liver (also kidney cortex, intestinal mucosa)
+- Purpose: synthesis of glucose from non-carbohydrate sources (lactate, glycerol, glucogenic amino acids) when glucose low (fasting, starvation, diabetes)
+- End product: Glucose (substrates → oxaloacetate → PEP → ... → glucose; needs 4 ATP + 2 GTP)
+- Key enzymes: Pyruvate carboxylase, PEP carboxykinase, Fructose 1,6-bisphosphatase, Glucose-6-phosphatase
+- Regulation: ↑ glucagon/cortisol, ↓ insulin; NOT the reverse of glycolysis (bypasses irreversible steps)
+- Significance: maintains blood glucose during fasting; Cori cycle (liver converts lactate→glucose)`},
+{id:"bio8",subj:"Biochemistry",chapter:"Proteins & Amino Acids",marks:3,tags:["urea","transamination","ammonia"],
+q:"Describe the urea cycle and transamination. Explain the fate of ammonia.",
+noob:`Ammonia is toxic, so the liver locks it into urea (via the urea cycle in mitochondria) and the kidneys flush it out. Transamination simply swaps amino groups between molecules to build and break amino acids.`,
+mnemonic:`Urea cycle = Ornithine → Citrulline → Argininosuccinate → Arginine → Urea. Transaminases: ALT (alanine) & AST (aspartate) need vitamin B6.`,
+a:`## Transamination
+- Definition: Transfer of an amino group (-NH2) from an amino acid to a keto acid, converting the amino acid to a keto acid and vice versa
+- Enzyme: Transaminases (aminotransferases) - require pyridoxal phosphate (Vitamin B6)
+- Main examples:
+  1. ALT (Alanine aminotransferase / SGPT): Alanine + alpha-ketoglutarate ⇌ Pyruvate + Glutamate (liver)
+  2. AST (Aspartate aminotransferase / SGOT): Aspartate + alpha-ketoglutarate ⇌ Oxaloacetate + Glutamate (liver, heart, muscle)
+- Significance: reversible; collects all amino groups as glutamate; clinical marker of liver/cardiac damage (elevated ALT/AST in hepatitis, MI)
+## Urea cycle (Krebs-Henseleit / Ornithine cycle)
+- Site: Liver - first step in mitochondria, rest in cytosol
+- Steps (enzymes): Carbamoyl phosphate synthetase-I (CPS-I) → Ornithine transcarbamylase → Argininosuccinate synthetase → Argininosuccinase → Arginase
+- End product: Urea (2 amino groups: one from NH3, one from aspartate)
+- Significance: detoxifies ammonia; urea is non-toxic, water-soluble, excreted in urine
+- Deficiency (urea cycle defects): ammonia accumulates → hyperammonaemia, encephalopathy
+## Fate of ammonia
+1. Sources: deamination of amino acids, gut bacteria (urease), purine metabolism (adenosine deaminase), renal glutaminase
+2. In liver: ammonia + CO2 + ATP → urea cycle → urea → urine
+3. Small amount: incorporated into glutamate/glutamine (glutamine synthetase)
+4. In kidney: glutaminase releases NH3 to buffer urinary H+ (acid-base)
+5. Toxicity: elevated ammonia (liver failure, portal-systemic shunt) → hepatic encephalopathy (tremor, coma); treated with lactulose + low-protein diet`},
+{id:"bio9",subj:"Biochemistry",chapter:"Lipids",marks:5,tags:["beta oxidation","ketone bodies","lipoproteins"],
+q:"Describe beta-oxidation of fatty acids, ketone bodies, and the functions of lipoproteins.",
+noob:`Fat is burned in the mitochondria's beta-oxidation treadmill - each round clips off 2 carbons as acetyl-CoA. When fat burns fast (starvation/diabetes), the liver squeezes out ketone bodies as a backup fuel. Lipoproteins are the delivery trucks that move fat through watery blood.`,
+mnemonic:`Beta-oxidation: 4 steps per round - oxidation→hydration→oxidation→thiolysis. Lipoproteins: Chylomicron→VLDL→LDL→HDL (big & fatty to small & protein-rich).`,
+a:`## Beta-oxidation of fatty acids
+- Site: Mitochondrial matrix (carnitine shuttle imports long-chain FA)
+- Each round (removes 2 carbons as acetyl-CoA) has 4 steps:
+  1. Oxidation (Acyl-CoA dehydrogenase → FADH2)
+  2. Hydration (Enoyl-CoA hydratase)
+  3. Oxidation (3-hydroxyacyl-CoA dehydrogenase → NADH)
+  4. Thiolysis (Thiolase → acetyl-CoA + shortened chain)
+- Energy: Palmitic acid (C16) → 8 acetyl-CoA + 7 FADH2 + 7 NADH ≈ 129 ATP (net)
+- Regulation: Malonyl-CoA inhibits carnitine palmitoyltransferase-I (favours FA synthesis when fed)
+- Significance: main energy source during fasting, exercise; defects → hypoglycaemia, cardiomyopathy
+## Ketone bodies (ketogenesis)
+- Produced in: Liver mitochondria (from excess acetyl-CoA when FA oxidation is high)
+- Members: Acetoacetate, Beta-hydroxybutyrate, Acetone (volatile, gives fruity odour)
+- Uses: during prolonged fasting/starvation & uncontrolled diabetes - heart, muscle, brain (as alternative fuel; spares glucose)
+- Ketogenesis is enhanced when: low carbohydrate, high FA, low oxaloacetate (fasting, diabetic ketoacidosis)
+- Ketosis vs ketoacidosis: ketoacidosis (high ketones + acidosis) occurs in DKA & starvation
+## Lipoproteins (transport lipids in blood)
+1. Chylomicron: transports dietary (exogenous) triglycerides - from intestine to tissues (largest, lowest density)
+2. VLDL: carries endogenous triglycerides from liver to tissues (precursor of LDL)
+3. LDL ("bad cholesterol"): delivers cholesterol to peripheral tissues; high level → atherosclerosis (oxidation → plaque)
+4. HDL ("good cholesterol"): reverse cholesterol transport - picks up cholesterol from tissues → liver for excretion; protective
+5. IDL: intermediate (VLDL remnant)
+- Apolipoproteins: Apo A-I (HDL), Apo B-100 (LDL/VLDL), Apo E (remnant clearance)
+- Dyslipidaemia: high LDL/triglyceride, low HDL → risk factor for CAD; treated with statins (HMG-CoA reductase inhibitors)`},
+{id:"bio10",subj:"Biochemistry",chapter:"Vitamins & Enzymes",marks:3,tags:["vitamins","coenzymes","deficiency"],
+q:"Classify vitamins. Write the water-soluble vitamins and their deficiency diseases.",
+noob:`Vitamins are the small spark plugs of metabolism. Fat-soluble ones (A, D, E, K) ride with fats; water-soluble ones (B-complex + C) work in water. Each has a classic deficiency disease - like B3→pellagra, C→scurvy.`,
+mnemonic:`Fat-soluble: ADEK. B-complex: B1 beriberi, B2 ariboflavinosis, B3 pellagra, B6 neuritis, B9/B12 anaemia, C scurvy.`,
+a:`## Classification of vitamins
+### Fat-soluble (stored in liver, absorbed with fat - excess can be toxic)
+1. Vitamin A (Retinol): deficiency → night blindness, xerophthalmia, keratomalacia
+2. Vitamin D (Calciferol): deficiency → rickets (children), osteomalacia (adults)
+3. Vitamin E (Tocopherol): antioxidant - deficiency → haemolytic anaemia (neonates), neuropathy
+4. Vitamin K: blood clotting - deficiency → bleeding (newborn, warfarin/liver disease)
+### Water-soluble (B-complex + C; not stored, excreted - deficiency common)
+1. Vitamin B1 (Thiamine): Beriberi (wet - heart failure; dry - polyneuropathy), Wernicke-Korsakoff syndrome (alcoholics)
+2. Vitamin B2 (Riboflavin): Ariboflavinosis - cheilosis (cracked lips), glossitis, angular stomatitis, photophobia
+3. Vitamin B3 (Niacin): Pellagra - 4 Ds: Dermatitis, Diarrhoea, Dementia, Death
+4. Vitamin B5 (Pantothenic acid): part of CoA - "burning feet" syndrome (rare)
+5. Vitamin B6 (Pyridoxine): coenzyme for transamination - peripheral neuritis, sideroblastic anaemia; antagonist: INH
+6. Vitamin B7 (Biotin): carboxylation cofactor - dermatitis, alopecia
+7. Vitamin B9 (Folic acid): Megaloblastic anaemia (esp. pregnancy, neural tube defects - given preconception)
+8. Vitamin B12 (Cobalamin): Megaloblastic anaemia, subacute combined degeneration of cord (neuropathy)
+9. Vitamin C (Ascorbic acid): Scurvy - bleeding gums, poor wound healing, petechiae, anaemia; also enhances iron absorption & collagen formation
+## Coenzyme roles
+- B1 (TPP): pyruvate dehydrogenase; B2 (FAD), B3 (NAD+), B5 (CoA), B6 (PLP), B7 (biotin - carboxylase), B9/B12 (one-carbon metabolism)`},
+{id:"bio11",subj:"Biochemistry",chapter:"Clinical Biochemistry",marks:3,tags:["liver function","bilirubin","jaundice"],
+q:"Explain the liver function tests (LFT) and the biochemical findings in different types of jaundice.",
+noob:`LFTs are a liver report card: enzymes tell if liver cells are injured (ALT/AST), bilirubin tells if waste is piling up, and albumin/prothrombin tell if the liver is still building. Jaundice happens when bilirubin rises.`,
+mnemonic:`Pre-hepatic = unconjugated ↑ (haemolysis); Hepatic = both ↑; Post-hepatic = conjugated ↑ (obstruction) + dark urine + pale stool.`,
+a:`## Liver function tests (LFT)
+### 1. Markers of hepatocellular damage
+- ALT (SGPT): mainly liver - rises in hepatitis, drug injury
+- AST (SGOT): liver, heart, muscle - ALT>AST in viral hepatitis; AST>ALT in cirrhosis/alcohol
+- AST:ALT ratio <1 in acute hepatitis; >2 in alcoholic liver disease
+### 2. Markers of cholestasis
+- ALP (Alkaline phosphatase): ↑ in biliary obstruction, cholestasis, bone disease
+- GGT: ↑ in alcohol, cholestasis (confirms liver origin of ALP)
+### 3. Markers of synthetic function
+- Serum albumin (low in chronic liver disease)
+- Prothrombin time / INR (prolonged - Vitamin K dependent factors II, VII, IX, X)
+### 4. Bilirubin metabolism
+- Unconjugated (indirect) bilirubin: from haemoglobin breakdown - bound to albumin, water-insoluble
+- Conjugated (direct) bilirubin: conjugated with glucuronic acid in liver - water-soluble
+- Normal total bilirubin: <1 mg/dL
+## Types of jaundice - biochemistry
+### 1. Pre-hepatic (haemolytic)
+- Cause: excessive RBC destruction (haemolysis, malaria)
+- Findings: ↑ unconjugated bilirubin, normal conjugated, urine normal/pale (no bilirubin - water-insoluble), ↑ reticulocytes, stool dark (↑ urobilinogen)
+### 2. Hepatic (hepatocellular)
+- Cause: hepatitis, cirrhosis, drug toxicity
+- Findings: both unconjugated & conjugated ↑; urine dark (bilirubinuria); stool normal; ALT/AST ↑↑; albumin & PT abnormal in chronic
+### 3. Post-hepatic (obstructive)
+- Cause: gallstones, biliary stricture, pancreatic tumour
+- Findings: ↑ conjugated bilirubin mainly; urine dark yellow (bilirubinuria); stool pale/acholic (clay-coloured - ↓ stercobilin); ALP & GGT ↑↑; pruritus
+## Summary table
+| Type | Direct | Indirect | Urine | Stool | Enzymes |
+| Pre | N | ↑ | No bili | Dark | - |
+| Hepatic | ↑ | ↑ | Bili + | Normal | ALT/AST ↑ |
+| Post | ↑↑ | N | Bili + | Pale | ALP/GGT ↑`},
+{id:"bio12",subj:"Biochemistry",chapter:"Clinical Biochemistry",marks:3,tags:["urine analysis","renal function"],
+q:"Write the normal values of urine analysis and renal function tests (RFT). What do abnormalities indicate?",
+noob:`Urine and blood tests are the kidneys' report card - protein or blood in urine, or a climbing creatinine, mean the filters are leaking. Normal values are your baseline to compare against.`,
+mnemonic:`Normal: blood urea 15-40 mg/dL, creatinine 0.6-1.2 mg/dL, urine pH 4.5-8, specific gravity 1.003-1.030, no protein/glucose.`,
+a:`## Urine analysis - normal values
+1. Colour: pale yellow/amber; Turbidity: clear
+2. pH: 4.5-8.0 (average ~6)
+3. Specific gravity: 1.003-1.030
+4. Protein: NIL (or trace) - proteinuria suggests nephrotic syndrome, glomerulonephritis
+5. Glucose: NIL - glycosuria in diabetes, renal glycosuria
+6. Ketones: NIL - ketonuria in DKA, starvation
+7. Blood: NIL - haematuria in UTI, stones, glomerulonephritis
+8. Pus cells: 0-5/hpf - >5 = UTI/pyuria
+9. RBC: 0-2/hpf
+10. Casts: absent (hyaline casts can be normal; cellular casts = renal disease)
+11. Urobilinogen: normal small amount (biliary/liver disease changes)
+12. Volume: 1-2 L/day (polyuria <2.5 L - diabetes; oliguria <400 mL)
+## Renal function tests (RFT) - normal values
+1. Blood urea: 15-40 mg/dL (↑ in renal failure, dehydration, high-protein diet, GI bleed)
+2. Serum creatinine: 0.6-1.2 mg/dL (men), 0.5-1.1 (women) - most reliable; ↑ only when significant nephron loss (glomerular filtration drops)
+3. Creatinine clearance: 90-140 mL/min (Cockcroft-Gault); estimates GFR; <60 = CKD
+4. eGFR: >90 normal; 60-89 mild; <60 CKD; <15 kidney failure
+5. Serum uric acid: 2.5-7.0 mg/dL (↑ gout, renal failure)
+6. Serum sodium: 135-145 mEq/L; Potassium: 3.5-5.0 mEq/L
+7. BUN:Creatinine ratio: normal 10:1-20:1 (>20 = pre-renal, <10 = renal)
+## What abnormalities indicate
+- ↑Urea + ↑Creatinine = azotaemia/renal impairment (acute or chronic kidney disease)
+- Pre-renal: dehydration, shock, heart failure (urea rises more than creatinine)
+- Renal: glomerulonephritis, diabetic nephropathy, drugs (NSAIDs, aminoglycosides)
+- Post-renal: obstruction (stones, prostatic hypertrophy)
+- Proteinuria + hypoalbuminaemia = nephrotic syndrome`},
+{id:"bio13",subj:"Biochemistry",chapter:"Carbohydrates",marks:3,tags:["glycemic index","sugar substitutes"],
+q:"Explain the Glycemic Index (GI) and write the commonly used sugar substitutes.",
+noob:`Glycemic index ranks carbs by how fast they spike blood sugar - low GI releases slowly and keeps you full. Sugar substitutes give the sweet without the calories.`,
+mnemonic:`Low GI <55 (oats, lentils), medium 55-69, high >70 (sugar, white bread). Substitutes: Aspartame, Saccharin, Sucralose, Xylitol.`,
+a:`## Glycemic Index (GI)
+- Definition: A measure of how quickly a carbohydrate-containing food raises blood glucose compared to a reference (glucose or white bread = 100)
+- Ranking:
+  - Low GI (<55): whole grains (oats, barley), legumes (lentils, beans), most vegetables, apples, milk
+  - Medium GI (55-69): basmati rice, sweet corn, whole wheat bread
+  - High GI (>70): white bread, sugar, potatoes, cornflakes, watermelon
+- Factors affecting GI: fibre content, cooking method, fat/protein content, ripeness, processing
+- Uses:
+  1. Dietary management of diabetes (prefer low GI → smoother glucose control)
+  2. Weight management & satiety (low GI = fuller longer)
+  3. Sports nutrition (high GI for quick energy before/after exercise)
+- Limitation: GI doesn't consider portion size - use with Glycemic Load (GL = GI × carbs per serving/100)
+## Sugar substitutes (artificial sweeteners)
+1. Aspartame: 200× sweeter than sugar; not heat-stable (loses sweetness when heated); caution in phenylketonuria (contains phenylalanine)
+2. Saccharin: 300-500× sweeter; heat-stable; has bitter aftertaste; used in baking
+3. Sucralose: 600× sweeter; heat-stable (good for cooking); from sucrose
+4. Acesulfame-K: 200× sweeter; heat-stable; often blended
+5. Xylitol (sugar alcohol): ~same sweetness, tooth-friendly (prevents caries), low GI
+6. Sorbitol/Mannitol: sugar alcohols - laxative effect in excess
+- Uses: sugar-free drinks, diabetic foods, chewing gums; diabetics should still limit total intake`}
+);
+S('biochemistry').quiz.push(
+{q:"Site of the TCA cycle:",opts:["Cytoplasm","Mitochondrial matrix","Ribosome","Golgi body"],correct:1,explain:"TCA (Krebs) cycle occurs in the mitochondrial matrix."},
+{q:"Beta-oxidation of fatty acids mainly occurs in:",opts:["Cytosol","Mitochondrial matrix","ER","Lysosome"],correct:1,explain:"Fatty acid beta-oxidation occurs in the mitochondrial matrix (after carnitine shuttle)."},
+{q:"Enzyme deficient in urea cycle leads to:",opts:["Uraemia","Hyperammonaemia","Hypoglycaemia","Ketosis"],correct:1,explain:"Urea cycle defects block ammonia detoxification → hyperammonaemia with encephalopathy."},
+{q:"Pellagra (4 Ds) is caused by deficiency of:",opts:["Vitamin B1","Vitamin B3 (Niacin)","Vitamin C","Vitamin B12"],correct:1,explain:"Niacin deficiency → dermatitis, diarrhoea, dementia, death."},
+{q:"Which lipoprotein is called 'bad cholesterol'?",opts:["HDL","LDL","VLDL","Chylomicron"],correct:1,explain:"LDL delivers cholesterol to tissues and promotes atherosclerosis; HDL is protective."},
+{q:"In obstructive jaundice, the stool becomes:",opts:["Dark black","Pale/clay coloured","Green","Bloody"],correct:1,explain:"Obstruction stops bilirubin reaching gut → no stercobilin → pale stools."},
+{q:"Normal serum creatinine range:",opts:["0.1-0.5 mg/dL","0.6-1.2 mg/dL","2-5 mg/dL","5-10 mg/dL"],correct:1,explain:"Normal creatinine ~0.6-1.2 mg/dL (rises in renal failure)."},
+{q:"Vitamin K deficiency leads to:",opts:["Night blindness","Bleeding tendency","Anaemia","Rickets"],correct:1,explain:"Vitamin K is required for clotting factors II, VII, IX, X."},
+{q:"A 14-day old syrup kept at room temp without expiry date printing is prohibited if listed in:",opts:["Schedule H","Schedule P","Schedule Y","Schedule X"],correct:1,explain:"Schedule P drugs must print mfg/expiry dates on labels."},
+{q:"Which sweetener must be avoided in phenylketonuria?",opts:["Sucralose","Aspartame","Saccharin","Xylitol"],correct:1,explain:"Aspartame contains phenylalanine - contraindicated in PKU."}
+);
+S('biochemistry').flashcards.push(
+{front:"Glycolysis vs TCA vs Gluconeogenesis",back:"Glycolysis: cytosol, glucose→pyruvate, 2ATP. TCA: mitochondria, acetyl→CO2. Gluconeogenesis: liver, pyruvate→glucose (4ATP+2GTP)."},
+{front:"Urea cycle sites",back:"First step in **mitochondria**, rest in **cytosol** (liver). Final: urea excreted in urine."},
+{front:"Water-soluble B-vitamin deficiencies",back:"B1 beriberi, B2 cheilosis, **B3 pellagra (4D)**, B6 neuritis, B9/B12 megaloblastic anaemia, C scurvy."},
+{front:"Beta-oxidation 4 steps",back:"Oxidation → Hydration → Oxidation → Thiolysis (FADH2, H2O, NADH, acetyl-CoA each round)."},
+{front:"Lipoproteins big picture",back:"**Chylomicron** (diet fat), **VLDL** (liver TG), **LDL** (bad), **HDL** (good - reverse cholesterol)."},
+{front:"Jaundice findings",back:"Pre-hepatic: indirect ↑, urine normal. Hepatic: both ↑, ALT/AST ↑. Post-hepatic: direct ↑, ALP/GGT ↑, pale stool."},
+{front:"RFT normal values",back:"Urea **15-40 mg/dL**, creatinine **0.6-1.2 mg/dL**, CrCl **90-140 mL/min**, uric acid 2.5-7.0."},
+{front:"Glycemic index ranges",back:"Low <55, medium 55-69, high >70. Diabetics prefer **low GI** foods (oats, lentils, vegetables)."}
+);
+})();

@@ -1,0 +1,308 @@
+/* ============ ADDED: Law & Ethics (ER-2020 likely Qs) ============ */
+(function(){
+var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+S('law_ethics').chapters=["Pharmacy Act 1948","Drugs & Cosmetics Act 1940","NDPS Act","Drugs & Magic Remedies Act","Ethics & Professional Conduct","Miscellaneous Acts"];
+S('law_ethics').questions.push(
+{id:"law23",subj:"Law & Ethics",chapter:"Pharmacy Act 1948",marks:2,tags:["pharmacy act","registration"],
+q:"Who is a Pharmacist as per the Pharmacy Act 1948? Write the qualifications required for registration.",
+noob:`A pharmacist is a registered professional - a person on the State Pharmacy Register holding the certificate. Without registration you can't practice, but unregistered persons can still "dispense" for the registered pharmacist.`,
+mnemonic:`Registration = Degree/Diploma/Certificate in pharmacy from a recognised institution + passed the qualifying exam + no disqualification.`,
+a:`## Definition (Section 2 of Pharmacy Act 1948)
+- A "pharmacist" means a person who is registered as a pharmacist under the Act
+- Only a registered pharmacist can compound/dispense, supervise sale of drugs, or use the title "pharmacist"
+- A registered pharmacist can employ "dispensers" (unregistered) to actually dispense - the pharmacist is still responsible
+## Qualifications for registration (Sec 31-32)
+1. Has attained the age of 18 years
+2. Has passed (any one):
+   - An examination recognised by the Pharmacy Council of India (PCI) for a Degree/Diploma in Pharmacy, OR
+   - A qualification in a foreign country approved by PCI
+3. Is of good character (no conviction of an offence involving moral turpitude)
+4. Not under any disqualification by the Council
+## Effect of registration
+- Title "Pharmacist" protected; unregistered practice prohibited (offence punishable with fine)
+- Name is entered in the State Register maintained by State Pharmacy Council
+- Renewal of certificate as prescribed; removal for misconduct/conviction after due enquiry`},
+{id:"law24",subj:"Law & Ethics",chapter:"Pharmacy Act 1948",marks:5,tags:["pharmacy act","state council","pci","joint council"],
+q:"Describe the constitution, powers and functions of the Pharmacy Council of India (PCI).",
+noob:`PCI is the national regulator of pharmacy education - it keeps a Central Register of pharmacists and approves the institutions that train them. The State Councils register individual pharmacists.`,
+mnemonic:`PCI = Education + Central Register + Minimum standards + Recognised qualifications.`,
+a:`## Pharmacy Council of India (PCI) - Central Council (Sec 3-10)
+### Constitution (Sec 3)
+- Members (not exceeding 20):
+  1. Six members elected by the State Pharmacy Councils among themselves
+  2. Six members nominated by the Central Government (at least 4 practising pharmacists)
+  3. One member from each university (maximum 5) teaching pharmacy
+  4. Three members nominated by the Central Government among persons having special knowledge in pharmacy, pharmaceuticals or allied sciences
+- President and Vice-President elected by members
+- Executive Committee: 5 members - President, Vice-President, 3 members elected by the Council (at least one a pharmacist and one a university teacher)
+### Powers & Functions (Sec 10, 12, 18)
+1. To fix the minimum standard of education required for qualification as pharmacist (with approval of Central Govt)
+2. To recognise qualifications for registration (approved institutions & examinations)
+3. To inspect approved institutions/universities (inspectors) to ensure minimum standards
+4. To maintain the Central Register of Pharmacists (names, addresses, qualifications, employment)
+5. To provide information to State Councils from the Central Register
+6. To make regulations (with Central Govt approval) for:
+   - course of study, exam standards
+   - mode of inspection
+   - conditions of registration, fees, removal from register
+## Other constitution features
+- Withdrawal/approval of qualification if standards not maintained (after due notice)
+- Decisions binding on State Councils; Central Register consulted when State Registers are framed`},
+{id:"law25",subj:"Law & Ethics",chapter:"Pharmacy Act 1948",marks:3,tags:["pharmacy act","state council","registration"],
+q:"Describe the State Pharmacy Council and the State Register of Pharmacists.",
+noob:`Each state runs its own pharmacy register and council that actually registers pharmacists and inspects institutions within the state. PCI sets national standards, State Councils do the ground work.`,
+mnemonic:`State Council = Registration + State Register + State inspections + disciplinary control.`,
+a:`## State Pharmacy Council (Sec 19)
+- Constituted by each State Government for its state
+### Composition
+- President & Vice-President (elected/selected as prescribed)
+- Members: elected pharmacists, university members, State Govt nominees
+- Registrar (Secretary) appointed by the Council with approval of State Govt
+- State Govt can supersede the Council if it fails to perform duties (fresh election)
+## Functions & Powers (Sec 26, 29)
+1. Maintain the State Register of Pharmacists (names, qualifications, registration dates, employment details)
+2. Inspect approved institutions/universities within the state
+3. Recognise/sign certificates of registration, maintain renewal system
+4. Remove/restore names on grounds of misconduct, conviction, breach of conditions (with due enquiry)
+5. Provide information to the Central Register / PCI
+## State Register (Sec 29-31)
+- Register maintained in prescribed form containing: full name, date & place of birth, residential address, qualification & date, employment details, date of first registration
+- Entry only after verification of qualification & good character; certificates open to inspection
+- Changes in address/employment must be notified by the pharmacist
+- Register copy sent to PCI & Joint State Council (if formed)
+## Joint State Council
+- Two or more states may form a Joint State Pharmacy Council & a Joint Register (on request of state governments to PCI)`},
+{id:"law26",subj:"Law & Ethics",chapter:"Drugs & Cosmetics Act 1940",marks:5,tags:["d&c act","import","misbranded","adulterated","spurious"],
+q:"Write the definitions of misbranded, adulterated and spurious drugs under the Drugs & Cosmetics Act, with examples.",
+noob:`These three words are the legal "crime labels" for bad drugs: misbranded = wrong label, adulterated = bad contents, spurious = fake imitation. Pharmacists must know them to avoid stocking such products.`,
+mnemonic:`Misbranded = wrong NAME/LABEL; Adulterated = wrong CONTENTS; Spurious = FAKE (imitates another product).`,
+a:`## Misbranded drug (Sec 17)
+- A drug is misbranded if it is so coloured/coated/powdered/processed that damage is concealed or it is made to appear better/other than it is
+- OR if it is sold without a label/declaration or contains a false/misleading claim on the label (name, contents, manufacturer, batch, etc.)
+- Example: syrup labelled "paracetamol BP 500 mg" but the label claims "cures COVID"; powder coloured to look like expensive antibiotic
+## Adulterated drug (Sec 17A)
+- A drug is adulterated if it contains:
+  1. Any poisonous/toxic/harmful substance rendering it injurious to health, OR
+  2. Consists in whole or part of any filthy, putrid or decomposed substance, OR
+  3. Is prepared/packed under insanitary conditions, OR
+  4. Contains a colouring matter not prescribed/above limit, OR
+  5. Any other substance to increase bulk/weight/reduce quality/strength (e.g., chalk in tablets, water in syrups), OR
+  6. Differs from the standard claimed on the label
+- Example: tablets containing less than labelled API; injection solution diluted with contaminated water
+## Spurious drug (Sec 17B)
+- A drug is spurious if it is manufactured under a name which belongs to another drug (fakes an existing brand), or is an imitation/substitute for another drug, or resembles another drug in a manner likely to deceive, or is wrongly labelled with another product's name
+- Example: fake "Corex" syrup made in a basement; counterfeit "Crocin" strips
+## Legal consequence
+- Import/sale/storage/manufacture of misbranded, adulterated or spurious drugs is prohibited (Sec 18); offences punished with imprisonment and fine (Sec 27 - spurious attracts higher penalties)`},
+{id:"law27",subj:"Law & Ethics",chapter:"Drugs & Cosmetics Act 1940",marks:5,tags:["drug inspector","d&c act"],
+q:"Write the qualifications, powers and duties of a Drug Inspector under the Drugs & Cosmetics Act.",
+noob:`Drug Inspector is the law-enforcement officer who checks that drugs are made, sold and stored legally. They can raid shops, take samples, and launch prosecutions - but they can't manufacture, import or recommend for a schedule.`,
+mnemonic:`DI powers: Inspect + Take samples + Seize + Investigate + Prosecute. Cannot: manufacture, import, or recommend drug approval.`,
+a:`## Qualifications (Sec 21 - appointed by Central/State Govt)
+- Pharmacist + degree in Pharmacy/Pharmaceutical Sciences/Medicine/Medicine & Surgery
+- OR a degree in science followed by 2 years' experience in the manufacture of biological products or pharmaceutical drugs in a concern approved by the Central Government
+- Adequate training in the duties under the Act
+- No disqualification: should not have been removed from any government service for misconduct
+## Powers (Sec 21 + Rules)
+1. To inspect premises where drugs/cosmetics are manufactured, sold or stocked
+2. To take samples of drugs/cosmetics for test & analysis (pay for the sample; send to Government Analyst)
+3. To seize the drugs/cosmetics and documents if offence suspected
+4. To inspect books/records; search any place/vehicle/vessel for drugs (with search warrant or as authorised)
+5. To require production of documents, licences, registers
+6. To make such inquiry and take such action (prosecution) as may be necessary
+7. To exercise powers of a Drugs Controller for the purposes of manufacture/distribution licences in respect of certain schedules
+## Duties
+- To ensure compliance of drugs manufactured/sold/stored with standards
+- To inspect licensed premises periodically, collect samples, check records & registers
+- To initiate prosecution against offenders under the Act
+- To perform any other duty as may be assigned by the Licensing Authority
+## Restrictions
+- Cannot manufacture, import or recommend for licence a drug; only prosecution & sampling role`},
+{id:"law28",subj:"Law & Ethics",chapter:"Drugs & Cosmetics Act 1940",marks:3,tags:["government analyst","labelling","schedules"],
+q:"Write a note on Government Analyst and the labelling requirements of drugs.",
+noob:`Government Analyst is the official "fingerprint lab" for drugs - the report they issue decides whether a sample is standard or substandard. Labelling keeps the patient informed and honest - drug name, strength, batch, mfg/expiry and price all on the pack.`,
+mnemonic:`Label must show: Name, Strength, Batch, Mfg date, Expiry, MRP, Licence No., Manufacturer, Reg. No. of formulation.`,
+a:`## Government Analyst (Sec 20)
+- Appointed by the Central or State Government
+- Qualification: degree in Pharmacy/Medicine/Science with adequate experience in analysis of drugs/cosmetics; not involved in manufacture/sale of drugs
+- Duties: analysis of samples sent by Drug Inspectors/courts; report the result to the authority in prescribed form
+- Report is used as evidence in prosecution; government analyst can be cross-examined in court
+## Labelling requirements (Rules 95-96, Sch P etc.)
+1. Name of the drug (and strength/quantity)
+2. Name & address of manufacturer and licence number (RL/ML)
+3. Batch number & manufacturing licence number
+4. Manufacturing date (MFG) and Expiry date (EXP) - mandatory for all drugs
+5. Maximum Retail Price (MRP) with "incl. of all taxes"
+6. Drug registration number (for imported/allopathic formulations)
+7. For injections: storage conditions, "not to be used if solution is turbid"
+8. For tablets/capsules: number of units, storage instructions (Sch G - "Prescription Drug - Caution")
+9. Special warnings: e.g., schedule drugs "Schedule H - Prescription drug", narcotics, schedule X
+10. In case of vaccines/sera: expiry is mandatory & critical
+- Every label must be legible and on the carton and/or strip
+- Violation → misbranded drug (Section 17)`},
+{id:"law29",subj:"Law & Ethics",chapter:"NDPS Act",marks:3,tags:["ndps","narcotic"],
+q:"Write a short note on the NDPS Act 1985 and the offences and penalties under it.",
+noob:`NDPS is the anti-drug law - it bans possession, use, and trade of narcotics and psychotropics, while still allowing the medical use of morphine and its cousins through strict licences.`,
+mnemonic:`NDPS = Narcotic Drugs + Psychotropic Substances - possession/sale banned; opium/morphine medical use only by licence.`,
+a:`## NDPS Act 1985 (Narcotic Drugs & Psychotropic Substances Act)
+- Object: to consolidate and amend the law relating to narcotic drugs & psychotropic substances; to make stringent provisions for control & regulation of operations; to curb drug abuse & trafficking
+- Repealed the Opium Act 1857, Opium Act 1878, Dangerous Drugs Act 1930
+- Bans cultivation, production, manufacture, possession, sale, purchase, transport, import, export, use of narcotic drugs & psychotropic substances (except for medical/scientific purposes under licence)
+## Substances covered
+- Narcotic drugs: opium, morphine, heroin, codeine, cannabis (charas/ganja)
+- Psychotropic substances: Amphetamine, LSD, MDMA (ecstasy), diazepam (as listed), barbiturates (as listed)
+## Offences & penalties (Sec 8-31)
+1. Possession, sale, purchase, transport, use of narcotic drugs: rigorous imprisonment 1-10 years + fine 1-2 lakh (quantity-based - small/medium/commercial)
+2. Commercial quantity: RI 10-20 years + fine 1-2 lakh (also with death penalty in certain repeated cases)
+3. Production/manufacture/cultivation: RI 10-20 years + fine 1-2 lakh
+4. Financing illicit traffic / harbouring offenders: RI 10-20 years + fine 1-2 lakh
+5. Repeat offenders: double the punishment for 2nd offence
+6. Death penalty: for financing/commercial trafficking involving children (specific cases)
+- Separate provisions for addicts: treatment & rehabilitation
+## Role of pharmacist
+- Store & dispense scheduled narcotics (morphine, codeine, etc.) only on valid prescription; maintain registers (e.g., in hospitals); controlled custody & double-lock
+- Never sell OTC narcotics - strong criminal offence`},
+{id:"law30",subj:"Law & Ethics",chapter:"Drugs & Magic Remedies Act",marks:3,tags:["dmr act","magic remedies"],
+q:"Write a note on the Drugs & Magic Remedies (Objectionable Advertisements) Act 1954.",
+noob:`This Act stops quacks from advertising miracle cures. Drugs for certain diseases (cancer, TB, diabetes, heart disease...) simply cannot be advertised, and "magic remedies" promising to do anything can't be advertised at all.`,
+mnemonic:`No ads for: cancer, TB, epilepsy, diabetes, heart disease, venereal disease, kidney, paralysis, sterility - + NO magic remedy ads.`,
+a:`## DMR Act 1954 - Objects
+- To control the advertisement of drugs in certain cases
+- To prohibit advertisements of drugs/magic remedies with objectionable claims (to protect public health & prevent misleading ads)
+## Key provisions
+1. Prohibition of misleading advertisements relating to drugs (Sec 3)
+2. Prohibition of advertisement of certain drugs for treatment of specified diseases (Sec 4) - the "scheduled diseases":
+   - Cancer, tuberculosis, diabetes, leprosy, epilepsy, heart disease, venereal diseases, kidney/bladder diseases, impotence/sterility in women, paralysis
+3. Prohibition of advertisement of magic remedies to cure scheduled diseases/conditions (Sec 5)
+4. Prohibition of import into/export from India of such advertisements (Sec 6)
+5. Penalty: imprisonment up to 6 months (first offence) or fine, or both; subsequent offences up to 1 year imprisonment + fine (Sec 7)
+## "Magic remedy"
+- A talisman, mantra, kavacha, charm, or any article/substance claimed to possess magic powers for diagnosis, cure, mitigation, treatment or prevention of disease (Sec 2)
+## Exceptions
+- Ads for Govt-approved publications, trade journals (non-public)
+- Advertising an approved drug's price
+## Relevance to pharmacist
+- Do not make false/fancy claims in drug promotion; only advertise within the law (no disease-cure ads)
+- Drug promotion must be ethical and evidence-based`},
+{id:"law31",subj:"Law & Ethics",chapter:"Miscellaneous Acts",marks:3,tags:["poison act","shops act","anatomy act"],
+q:"Write short notes on the Poisons Act 1919 and the Shops & Establishments Act.",
+noob:`The Poisons Act says you need a licence to sell listed poisons, and buyers' details must be written in a register. The Shops Act sets the rules for shop working conditions - hours, leaves, and record keeping.`,
+mnemonic:`Poisons = Licence + Register of buyers; Shops Act = Working hours + Weekly holiday + Leave records.`,
+a:`## Poisons Act 1919
+- Object: control the possession for sale, and the sale, of any specified poison
+- Central/State Governments declare which substances are poisons under the Act
+- Provisions:
+  1. No person can possess for sale or sell any poison except under a licence granted by the District Magistrate/authorised officer
+  2. Buyer/seller must record the transaction in a register - name, quantity, date, purpose
+  3. The register must be preserved & open to inspection
+  4. Penalty: imprisonment up to 3 months or fine, or both (for unlicensed sale/possession)
+- Relevance: retail pharmacy stocking poisons (e.g., certain acids, insecticides) needs the licence + register
+## Shops & Establishments Act (State Act)
+- Object: regulate conditions of work in shops, commercial establishments, restaurants, hotels, theatres, amusement places
+- Provisions:
+  1. Working hours: max 9 hours/day (48/week) with interval of rest
+  2. Weekly holiday (one day off)
+  3. Annual leave with wages; sick leave as prescribed
+  4. Opening & closing hours of shops
+  5. Employment of children prohibited (below 14 years); restriction on young persons
+  6. Maintenance of registers: attendance, leave, wages
+  7. Notice of employment/termination to the inspectorate
+- Pharmacy shops must register under the local Shops & Establishments Act (registration certificate displayed)`},
+{id:"law32",subj:"Law & Ethics",chapter:"Ethics & Professional Conduct",marks:5,tags:["pharmacist","ethics","code of ethics"],
+q:"Describe the code of ethics for pharmacists in relation to their duty to the patient, physician and society.",
+noob:`Ethics is the pharmacist's moral compass: never compromise patient safety, never break the doctor's trust, never hoard or mislead society. A short guide on how a pharmacist should behave professionally.`,
+mnemonic:`Patient: confidentiality + safe dispensing; Physician: no substitution of a written drug / no interference; Society: don't stock illegal or substandard drugs.`,
+a:`## Code of Ethics for Pharmacists
+### 1. Duties to the Patient
+- Dispense accurate, safe and effective medication with clear instructions
+- Maintain confidentiality of patient information (professional secret)
+- Refuse to dispense an unsafe or habit-forming dose; caution against self-medication & drug dependence
+- Counsel on dose, storage, side effects, expiry
+- Follow the prescription as written - never modify the prescriber's intent
+### 2. Duties to the Physician / Prescriber
+- Do not substitute a drug mentioned in a prescription without consulting the prescriber (except as legally allowed / generic substitution policy)
+- Do not criticize or influence the prescriber; report adverse reactions & interactions professionally
+- Maintain a healthy professional relationship - do not canvass or induce prescriptions
+- Refer doubtful or complex cases to the prescriber
+### 3. Duties to the Society / Public
+- Never store, sell or dispense misbranded, substandard, adulterated or spurious drugs
+- Avoid indiscriminate sale of habit-forming / narcotic drugs; ensure proper records
+- Promote rational drug use, discourage drug abuse, support public health campaigns
+- Maintain the dignity of the profession - no false claims, no unfair competition, no discreditable conduct
+- Charge honest prices; display drug prices (MRP)
+### 4. Duties to the Profession
+- Uphold the prestige of pharmacy; cooperate with pharmacy councils
+- Continuous education - keep updated with new drugs & regulations
+- Do not allow your name/qualification to be used for illegal practice or sale`},
+{id:"law33",subj:"Law & Ethics",chapter:"Drugs & Cosmetics Act 1940",marks:5,tags:["schedules","d&c act"],
+q:"Explain the important Schedules of the Drugs & Cosmetics Act & Rules (Schedule H, G, X, P, N, S, Y).",
+noob:`Schedules are the classified filing cabinets of the drug law - each letter holds a rule: H = prescription-only drugs, G = drugs with warnings, X = controlled narcotics, N = schedule of poisons, etc.`,
+mnemonic:`H=Prescription drugs (Rx), X=Narcotic/controlled, G="Caution" drugs, P=Expiry drugs, N=Poisons, S=Standards, Y=Clinical trials.`,
+a:`## Important Schedules - D&C Act & Rules
+### Schedule H
+- Drugs that can be sold ONLY on the prescription of a Registered Medical Practitioner
+- Label: "Schedule H - Prescription drug"; retail sale only against prescription; record in a register
+- Examples: most antibiotics, sedatives, antihypertensives
+### Schedule X
+- Controlled drugs (psychotropics/narcotics in medicine) - very strict: separate register, special order form, keep in locked cupboard, sale only on prescription
+- Examples: Buprenorphine, Ketamine, Amphetamine preparations
+### Schedule G
+- Drugs requiring "Caution - it is dangerous to take this except under medical supervision" on label
+- Examples: Anti-diabetics (metformin), antithyroid drugs, some antihypertensives
+### Schedule P
+- List of drugs whose expiry date (validity period) must be printed on the label (with recommended storage)
+- Examples: antibiotics, vitamins, insulin, vaccines (mfg & expiry mandatory)
+### Schedule N
+- List of minimum equipment required for the premises of a retail pharmacy/drug store
+- Examples: refrigerator (for vaccines/sera), balance & weights, dispensing area, containers, reference books
+### Schedule S
+- Standards (specifications) for drugs/cosmetics not covered by Indian Pharmacopoeia (test parameters & limits)
+### Schedule Y
+- Requirements and guidelines for clinical trials (permission, ethics committee, informed consent, data, safety reporting) - clinical trial approval & good clinical practice in India
+## Other schedules
+- Schedule C/C1: biological products; Schedule F: vaccines & sera (manufacture/storage); Schedule U: registers & records to be maintained (e.g., stock registers); Schedule V: standards for patent/proprietary medicines`},
+{id:"law34",subj:"Law & Ethics",chapter:"Miscellaneous Acts",marks:3,tags:["dtab","drugs technical advisory board"],
+q:"Write a short note on the Drugs Technical Advisory Board (DTAB) and the Drugs Consultative Committee (DCC).",
+noob:`DTAB is the Act's scientific brain trust - doctors and drug experts who advise the government on technical matters. The DCC is the states' representatives who help uniform enforcement across India.`,
+mnemonic:`DTAB = technical experts (Centre) - advises on drug standards & control; DCC = state representatives - uniformity of enforcement.`,
+a:`## Drugs Technical Advisory Board (DTAB) - Sec 5
+- Constitution (members):
+  1. Chairman: Director General of Health Services (or nominee)
+  2. Drugs Controller General of India (DCGI) as member
+  3. Director of Central Drugs Laboratory (CDL)
+  4. One person from each: medical colleges (nominated by Central Govt - pharmacology)
+  5. Directors of State drug control organisations (elected/selected, maximum 5)
+  6. Three persons - one pharmacist, one analyst, one to represent commerce/industry (nominated)
+- Functions: to advise the Central & State Governments on technical matters arising under the Act; to carry out other functions assigned
+- Term: members hold office as prescribed; decisions by majority
+## Drugs Consultative Committee (DCC) - Sec 7
+- Constitution: nominated representatives (2-3) of Central Govt + one representative of each State Govt
+- Functions: to advise the Central & State Governments and DTAB on any matter tending to secure uniformity throughout India in the administration of the Act
+- Meets as often as necessary; advises on uniform enforcement
+## Difference
+- DTAB = technical/scientific advice (Centre-dominated experts)
+- DCC = administrative uniformity advice (State representatives)`}
+);
+S('law_ethics').quiz.push(
+{q:"The central body that maintains minimum education standards for pharmacists:",opts:["State Pharmacy Council","Pharmacy Council of India","Drugs Controller","Government Analyst"],correct:1,explain:"PCI fixes minimum standards of education, recognises institutions & keeps the Central Register."},
+{q:"A drug that imitates another product's name to deceive is:",opts:["Misbranded","Adulterated","Spurious","Banned"],correct:2,explain:"Spurious drug = manufactured under a name belonging to another drug / imitation (fake)."},
+{q:"Can a Drug Inspector manufacture or import drugs?",opts:["Yes, with licence","Yes, always","No, only sampling/inspection/prosecution","Only imported drugs"],correct:2,explain:"A Drug Inspector cannot manufacture, import or recommend a licence - only inspect, sample, seize and prosecute."},
+{q:"Under NDPS Act, medical use of morphine requires:",opts:["No permission","A licence for medical/scientific purpose","Hospital head's letter","Magistrate's oral order"],correct:1,explain:"Narcotics can be possessed/used only for medical/scientific purposes under strict licence."},
+{q:"Which schedule lists drugs sold only on prescription?",opts:["Schedule G","Schedule H","Schedule N","Schedule Y"],correct:1,explain:"Schedule H = prescription-only drugs; Schedule X is stricter (controlled drugs)."},
+{q:"DTAB advises on:",opts:["Clinical trials only","Technical matters under the D&C Act","Pharmacy education","Drug prices"],correct:1,explain:"DTAB (Drugs Technical Advisory Board) advises Central & State Governments on technical matters under the Act."},
+{q:"Advertisement of a drug for diabetes cure is prohibited under:",opts:["Pharmacy Act","D&C Act","DMR Act","NDPS Act"],correct:2,explain:"DMR Act 1954 prohibits advertising drugs for scheduled diseases including diabetes."},
+{q:"Expiry date printing is mandatory for drugs listed in:",opts:["Schedule P","Schedule G","Schedule S","Schedule N"],correct:0,explain:"Schedule P lists drugs whose expiry date must be printed on the label."},
+{q:"A pharmacist's duty towards the patient includes:",opts:["Advertising freely","Maintaining confidentiality","Ignoring prescriber","Hoarding stock"],correct:1,explain:"Confidentiality and safe, accurate dispensing are core ethical duties to the patient."},
+{q:"The Poisons Act requires:",opts:["No registration","Licence to sell poisons + buyer register","Only expiry printing","Prescription of all poisons"],correct:1,explain:"Poisons Act 1919 requires a licence for selling listed poisons and a register of transactions."}
+);
+S('law_ethics').flashcards.push(
+{front:"Misbranded vs Adulterated vs Spurious",back:"**Misbranded** = wrong label/claim; **Adulterated** = wrong contents (chalk in tablet); **Spurious** = fake imitation of another product."},
+{front:"Drug Inspector - can & cannot",back:"Can: **inspect, sample, seize, investigate, prosecute**. Cannot: **manufacture, import, recommend a licence**."},
+{front:"Drug schedules at a glance",back:"**H** = Rx only, **X** = controlled (locked cupboard), **G** = Caution label, **P** = expiry printing, **N** = shop equipment, **Y** = clinical trials."},
+{front:"NDPS quick facts",back:"Bans possession/sale of narcotics & psychotropics (opium, morphine, cannabis, LSD). Medical use **only by licence**; heavy RI + fine penalties."},
+{front:"DMR Act banned ads",back:"No ads for cures of: cancer, TB, diabetes, epilepsy, heart disease, venereal disease, kidney, paralysis, sterility. No 'magic remedy' ads at all."},
+{front:"PCI functions",back:"**Minimum education standards + recognises qualifications + inspects institutions + Central Register** of pharmacists."},
+{front:"Pharmacist ethics - 3 duties",back:"Patient: **confidentiality & safe dispensing**; Physician: **no substitution without consultation**; Society: **no substandard/illegal drug stock**."},
+{front:"State vs Central register",back:"**State Pharmacy Council** keeps State Register & registers pharmacists; **PCI** keeps Central Register & sets education standards."}
+);
+})();

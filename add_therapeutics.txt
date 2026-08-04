@@ -1,0 +1,263 @@
+/* ============ ADDED: Pharmacotherapeutics (ER-2020 likely Qs) ============ */
+(function(){
+var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+S('pharma_therapeutics').chapters=["RUM · EML · STGs","Cardiovascular","Endocrine","Respiratory","CNS","Gastrointestinal","Infectious Diseases","Haematology & Others"];
+S('pharma_therapeutics').questions.push(
+{id:"the34",subj:"Therapeutics",chapter:"RUM · EML · STGs",marks:3,tags:["rum","eml","stg"],
+q:"Define Rational Use of Medicines (RUM). What is an Essential Medicines List (EML) and Standard Treatment Guidelines (STG)?",
+noob:`RUM means the right medicine, in the right dose, for the right patient, at the right price. EML is the government's "must-have" medicine shopping list; STGs are the doctor's ready-made treatment recipes.`,
+mnemonic:`RUM = Right drug, Right patient, Right dose, Right duration, Right cost.`,
+a:`## Rational Use of Medicines (RUM)
+- Definition (WHO): Patients receive medications appropriate to their clinical needs, in doses that meet their own individual requirements, for an adequate period of time, at the lowest cost to them and the community.
+## Principles of RUM
+1. Appropriate indication (drug must match diagnosis)
+2. Appropriate drug (effective, safe, cost-effective)
+3. Appropriate dose, route, duration
+4. Appropriate patient (no contraindications)
+5. Correct dispensing & counselling
+6. Correct information & compliance
+## Essential Medicines List (EML)
+- List of medicines that satisfy the priority health-care needs of a population, selected based on: efficacy, safety, comparative cost, availability, ease of use (WHO model list; National List of Essential Medicines - India)
+- Helps rational procurement, availability, affordability
+## Standard Treatment Guidelines (STG)
+- Evidence-based clinical protocols for common diseases (first-line, second-line, referral)
+- Ensure uniform, quality, rational treatment; basis for prescribing audits`},
+{id:"the35",subj:"Therapeutics",chapter:"Cardiovascular",marks:5,tags:["hypertension"],
+q:"Describe the pharmacological management of hypertension with the stepwise approach and monitoring.",
+noob:`Hypertension treatment is a step-ladder: start lifestyle + one drug, add a second class if needed, then a third. Most patients need 2-3 drugs with different actions to tame the pressure.`,
+mnemonic:`Step approach: Lifestyle → single drug (ACEi/ARB, CCB, diuretic) → two-drug combo → three-drug → specialist.`,
+a:`## Goal BP
+- <140/90 mmHg (most); <130/80 in diabetes, CKD, high CV risk
+## Lifestyle modification (all patients)
+- Salt restriction (<5 g/day), DASH diet, weight loss, exercise (150 min/week), stop smoking & alcohol, stress reduction
+## Stepwise pharmacological approach
+### Step 1 - monotherapy
+- Choose one first-line class:
+  1. ACE inhibitor / ARB (young, diabetic, CKD, proteinuria)
+  2. Calcium channel blocker - Amlodipine (elderly, isolated systolic HTN)
+  3. Thiazide diuretic (elderly, salt-sensitive)
+  4. Beta blocker (if IHD, post-MI, CHF, tachycardia)
+### Step 2 - two-drug combination
+- ACEi/ARB + CCB or ACEi/ARB + thiazide (or CCB + thiazide)
+### Step 3 - three drugs
+- ACEi/ARB + CCB + thiazide
+### Step 4 - resistant HTN
+- Add spironolactone, alpha blocker, beta blocker, or refer
+## Hypertensive emergencies
+- IV drugs: Sodium nitroprusside, Labetalol, Nitroglycerin, Esmolol (titrate, controlled reduction)
+## Monitoring
+- BP at each visit, electrolytes & renal function (ACEi), K+ (diuretics), adherence, home BP diary, annual CV risk assessment, screen end-organ damage (ECG, echo, urine albumin, fundus)`},
+{id:"the36",subj:"Therapeutics",chapter:"Cardiovascular",marks:5,tags:["chf","digoxin"],
+q:"Describe the pharmacological management of congestive heart failure (CHF). Explain the role of digoxin.",
+noob:`Heart failure = pump running out of power. We lighten the load (diuretics drain fluid, ACEi/ARB relax vessels, beta-blockers slow the worn-out pump) and digoxin gives an extra squeeze when needed.`,
+mnemonic:`CHF toolkit: F-D-A-B-B = Furosemide, Digoxin (if AF/refractory), ACEi/ARB, Beta-blocker, Spironolactone.`,
+a:`## CHF - Definition
+- Heart unable to pump enough blood to meet body needs (Systolic EF<40% / diastolic)
+## Pharmacological management
+### 1. Diuretics (symptom relief first)
+- Loop (Furosemide) for congestion, oedema, dyspnoea; thiazide add-on; K+ monitoring
+### 2. ACE inhibitors / ARBs (cornerstone, mortality benefit)
+- Reduce afterload, prevent remodelling (Ramipril, Enalapril; Losartan/Valsartan)
+### 3. Beta blockers (carvedilol, metoprolol, bisoprolol)
+- Reduce sympathetic overdrive, improve survival (start low, titrate slowly)
+### 4. Mineralocorticoid antagonist (Spironolactone/Eplerenone)
+- Reduces mortality in NYHA class II-IV; monitor K+
+### 5. SGLT2 inhibitors (Empagliflozin, Dapagliflozin)
+- Newer HFrEF therapy, reduces hospitalisation & death
+### 6. Digoxin
+- Positive inotrope (inhibits Na+/K+-ATPase → ↑ intracellular Ca2+)
+- Used: CHF with atrial fibrillation (rate control) or refractory symptoms despite standard therapy
+- Narrow therapeutic index - monitor levels (0.8-2 ng/mL)
+- Toxicity: nausea, visual yellow-green halos, arrhythmias; ↑ risk with hypokalaemia; antidote: Digoxin Fab antibodies
+## Non-pharmacological
+- Salt & fluid restriction, daily weight, exercise, cardiac rehab, device therapy (ICD/CRT), transplant`},
+{id:"the37",subj:"Therapeutics",chapter:"Endocrine",marks:5,tags:["diabetes","dka"],
+q:"Describe the management of Diabetes Mellitus and the treatment of diabetic ketoacidosis (DKA).",
+noob:`Diabetes = sugar can't enter cells. Type 1 needs insulin shots (no insulin made); Type 2 responds to lifestyle + tablets. DKA is a sugar-fire emergency: insulin to put out the fire, fluids to rehydrate, and potassium watch to avoid heart trouble.`,
+mnemonic:`DKA: Insulin (IV) + Fluids + Potassium + monitor glucose/ketones + treat cause.`,
+a:`## Diabetes Mellitus
+### Type 1 DM
+- Insulin mandatory (basal + prandial regimen: Glargine + Lispro/Aspart)
+### Type 2 DM
+1. Lifestyle: diet, exercise, weight loss
+2. First-line: Metformin
+3. Add-on: Sulfonylureas, DPP-4 inhibitors, SGLT2 inhibitors (cardio/renal protection), GLP-1 receptor agonists, Pioglitazone, insulin (basal) when tablets fail
+### Targets
+- FPG 80-130, HbA1c <7%, postprandial <180 mg/dL; annual eye, renal, foot, lipid screening
+### Complications prevention
+- Statins, ACEi/ARB (nephropathy), aspirin (CV risk), foot care, influenza/vaccines
+## Diabetic Ketoacidosis (DKA) - Emergency
+### Diagnostic
+- Hyperglycaemia (>250 mg/dL), ketonaemia/ketonuria, metabolic acidosis (pH<7.3, HCO3<15)
+### Treatment
+1. IV fluids - 0.9% saline (rapid rehydration)
+2. IV Insulin - regular insulin infusion (0.1 U/kg/h) or hourly SC rapid analogue
+3. Potassium - add K+ once serum K<5.5 (insulin drives K+ into cells → hypokalaemia risk)
+4. Bicarbonate only if pH<6.9/severe
+5. Monitor: glucose hourly, electrolytes, ketones, urine output
+6. Treat precipitant (infection, MI, missed insulin)
+7. Switch to SC insulin once patient eats & acidosis resolves (overlap infusion 1-2 h)`},
+{id:"the38",subj:"Therapeutics",chapter:"Respiratory",marks:5,tags:["asthma","copd","pefr"],
+q:"Compare the drug management of bronchial asthma and COPD. Explain the role of PEFR monitoring.",
+noob:`Asthma = reversible airway narrowing (attack now, fine later); COPD = permanent airway damage (slowly gets worse). Both use inhalers, but COPD leans on long-acting bronchodilators and helps with oxygen in later stages.`,
+mnemonic:`Asthma: SABA rescue + ICS controller (stepwise). COPD: LAMA/LABA first, ICS if frequent exacerbations, long-term oxygen if SpO2<88%.`,
+a:`## Bronchial Asthma - Stepwise management
+1. Mild intermittent: SABA (Salbutamol) as needed only
+2. Step 2 (mild persistent): low-dose ICS (Beclomethasone/Budesonide)
+3. Step 3: low-dose ICS + LABA (Formoterol/Salmeterol) or ICS + Montelukast
+4. Step 4: medium-dose ICS+LABA
+5. Step 5: high-dose ICS+LABA + oral prednisolone, anti-IgE (Omalizumab), anti-IL5
+- Always: SABA rescue, inhaler technique, trigger avoidance, smoking cessation
+## COPD - Management
+1. Bronchodilators: LAMA (Tiotropium) + LABA (first-line); SABA/SAMA rescue
+2. Add ICS for frequent exacerbations / eosinophilia (ICS+LABA combos)
+3. Theophylline (adjunct)
+4. Long-term oxygen therapy (LTOT) if PaO2 <55 mmHg - improves survival (15 h/day)
+5. Pulmonary rehabilitation, influenza/pneumococcal vaccines, smoking cessation
+6. Exacerbation: SABA + systemic corticosteroids + antibiotics (if purulent sputum) + oxygen
+## PEFR (Peak Expiratory Flow Rate)
+- Simple bedside measure of large airway obstruction (L/min)
+- Device: peak flow meter; best of 3 readings; personal best + 20% variability supports asthma
+- Uses: diagnosis monitoring, assess severity & response to treatment, early warning of deterioration, green (80-100%) / yellow (50-80%) / red (<50%) zones`},
+{id:"the39",subj:"Therapeutics",chapter:"CNS",marks:3,tags:["epilepsy","parkinson","depression"],
+q:"Write the drug treatment of epilepsy, Parkinson's disease and depression (short notes).",
+noob:`Each brain disease has a preferred drug squad: fits → Carbamazepine/Valproate, Parkinson → Levodopa, depression → SSRIs (with a serotonin boost). Start low, go slow, taper carefully.`,
+mnemonic:`Epilepsy: GTC=Valproate, Absence=Ethosuximide, Focal=Carbamazepine, Status=Diazepam IV. Depression: SSRI first-line (Fluoxetine).`,
+a:`## Epilepsy - treatment
+1. GTC seizures: Valproate, Lamotrigine, Carbamazepine, Phenytoin
+2. Absence: Ethosuximide, Valproate
+3. Myoclonic: Valproate, Levetiracetam
+4. Focal seizures: Carbamazepine, Lamotrigine, Levetiracetam
+5. Status epilepticus: IV Lorazepam/Diazepam → IV Phenytoin/Fosphenytoin → general anaesthesia
+- Principles: single drug (monotherapy) first; start low, titrate; TDM for phenytoin/carbamazepine; never stop abruptly
+## Parkinson's disease
+- Levodopa + Carbidopa (most effective), dopamine agonists (Ropinirole/Pramipexole), MAO-B inhibitor (Selegiline), COMT inhibitor (Entacapone), anticholinergics (Trihexyphenidyl - tremor), Amantadine
+## Depression
+- First-line: SSRIs (Fluoxetine, Sertraline, Escitalopram) - safer than TCAs
+- Alternatives: SNRIs (Venlafaxine, Duloxetine), mirtazapine, bupropion
+- TCAs (Amitriptyline) - effective but cardiotoxic in overdose
+- Treatment course: 6-12 months (relapse prevention); monitor suicidal ideation in early phase; combine with psychotherapy (CBT)`},
+{id:"the40",subj:"Therapeutics",chapter:"Gastrointestinal",marks:5,tags:["peptic ulcer","gerd"],
+q:"Describe the drug therapy of peptic ulcer and gastro-oesophageal reflux disease (GERD).",
+noob:`Ulcer = acid eating the stomach lining; GERD = acid leaking up the food pipe. Both are treated by shutting off the acid tap (PPIs), killing H. pylori (triple therapy) and protecting the lining.`,
+mnemonic:`H. pylori triple: PPI + Amoxicillin + Clarithromycin/Metronidazole ×14 days.`,
+a:`## Peptic Ulcer Disease
+### Causes
+- H. pylori infection (most common), NSAIDs, smoking, alcohol, stress
+### Treatment
+1. Eradicate H. pylori (if positive): Triple therapy - PPI + Amoxicillin + Clarithromycin (or Metronidazole) for 14 days; quadruple (add Bismuth) in resistance
+2. Acid suppression: PPI (Omeprazole/Pantoprazole 4-8 weeks) or H2 blockers (Ranitidine)
+3. Cytoprotection: Sucralfate, Bismuth subcitrate
+4. Stop NSAIDs; if needed, switch to COX-2 + PPI cover
+5. Antacids for symptom relief
+### Bleeding ulcer
+- IV PPI, endoscopic therapy, IV fluids/blood, H. pylori eradication
+## GERD
+### Pathogenesis
+- Lower oesophageal sphincter (LOS) relaxation → acid reflux
+### Management
+1. Lifestyle: weight loss, head-end elevation, avoid late meals, caffeine, alcohol, fatty/spicy food, tobacco
+2. Drugs:
+   - PPI (first-line, 4-8 weeks) - heal oesophagitis
+   - H2 blockers (maintenance/on-demand)
+   - Prokinetics (Metoclopramide, Domperidone - improve emptying)
+   - Antacids + alginate (post-meal reflux)
+3. Refractory: increase PPI dose, add prokinetic, Nissen fundoplication (surgery)
+### Long-term
+- PPI maintenance for erosive oesophagitis; surveillance for Barrett's oesophagus`},
+{id:"the41",subj:"Therapeutics",chapter:"Infectious Diseases",marks:5,tags:["tb","dots"],
+q:"Describe the treatment of tuberculosis with the category-based regimen and adverse effects of first-line drugs.",
+noob:`TB is cured by a 4-drug team taken every day under a DOTS observer's watch. Rifampicin stains everything orange, Isoniazid may tingle the fingers, and the liver must be watched - but the reward is a full cure.`,
+mnemonic:`Regimen: 2HREZ + 4HR. ADRs: H-neuropathy, R-orange fluids, E-optic neuritis, Z-gout/liver.`,
+a:`## Tuberculosis - Standard regimen (NTEP/RNTCP, daily)
+- Intensive phase: 2 months of HRZE (Isoniazid 300 mg + Rifampicin 450/600 mg + Pyrazinamide 25 mg/kg + Ethambutol 15 mg/kg) daily
+- Continuation phase: 4 months of HR daily
+- Total: 6 months (2 HRZE + 4 HR); FDCs (fixed-dose combinations) preferred
+- DOTS: Directly Observed Treatment Short-course - observer watches the patient swallow every dose (adherence → prevents MDR)
+## Special situations
+- TB + HIV: start ART within 2-8 weeks; rifampicin interacts with ART (dose adjustment)
+- MDR-TB: second-line regimen 9-20 months (fluoroquinolones, injectables, bedaquiline, linezolid)
+- Latent TB (LTBI): Isoniazid 6-9 months
+- Extrapulmonary TB: longer therapy, add corticosteroids in meningitis/pericarditis
+## Adverse effects of first-line drugs
+1. Isoniazid: peripheral neuropathy (give pyridoxine 10 mg), hepatitis, lupus-like syndrome
+2. Rifampicin: hepatotoxicity, orange-red urine/sweat/tears, CYP enzyme inducer (interactions - contraceptives, warfarin), flu-like syndrome
+3. Pyrazinamide: hepatotoxicity, hyperuricaemia (gout), photosensitivity
+4. Ethambutol: optic neuritis (reduced visual acuity, colour blindness - test vision), hyperuricaemia
+## Monitoring
+- LFTs baseline & monthly, visual acuity (ethambutol), sputum smear/NAAT at 2 & 5 months, adherence counselling`},
+{id:"the42",subj:"Therapeutics",chapter:"Infectious Diseases",marks:5,tags:["malaria","hiv","uti"],
+q:"Write the treatment of malaria, HIV (ART) and urinary tract infection (UTI).",
+noob:`Malaria needs a blood-stage killer + liver-stage sweep; HIV needs lifelong combination antiretroviral therapy; UTI usually just needs a short antibiotic course. Each is a different war with a different weapon.`,
+mnemonic:`Malaria: ACT for falciparum, Chloroquine+Primaquine for vivax. HIV: 3-drug ART (2 NRTI + 1 INSTI/boosted PI). UTI: Nitrofurantoin/Trimethoprim.`,
+a:`## Malaria - Treatment
+1. Uncomplicated P. falciparum: ACT (Artemether-Lumefantrine, Artesunate-SP/amodiaquine)
+2. Uncomplicated P. vivax/ovale: Chloroquine + Primaquine (14 days; test G6PD)
+3. Chloroquine-resistant: ACT, Quinine + doxycycline
+4. Severe/complicated: IV Artesunate → oral ACT once improved
+5. Prevention in pregnancy: intermittent prophylaxis with SP; chemoprophylaxis for travellers (doxycycline/atovaquone-proguanil)
+## HIV - Antiretroviral Therapy (ART)
+- Goal: viral suppression (undetectable), immune recovery, prevent transmission
+- Standard: 3-drug regimen = 2 NRTIs (Tenofovir/ABC + Lamivudine) + 1 INSTI (Dolutegravir) or NNRTI (Efavirenz) or boosted PI (Lopinavir/r, Atazanavir/r)
+- Start ART for all HIV+ (regardless of CD4); treat/prevent opportunistic infections (TB, PCP - cotrimoxazole prophylaxis)
+- Monitoring: CD4 count, viral load (at 6 months then yearly), renal function, adherence counselling
+- Prevention: PrEP, PEP (within 72 h), prevention of mother-to-child transmission (ART during pregnancy)
+## Urinary Tract Infection (UTI)
+1. Uncomplicated cystitis: Nitrofurantoin, Trimethoprim-sulfamethoxazole, Fosfomycin (3-5 days)
+2. Pyelonephritis: Fluoroquinolones (Ciprofloxacin), Ceftriaxone (IV if severe), 7-14 days
+3. Complicated/recurrent: culture & sensitivity, treat underlying cause, prophylaxis
+4. Pregnancy UTI: treat aggressively (amoxicillin, nitrofurantoin) - avoid fluoroquinolones
+5. Advice: hydration, hygiene, avoid catheter-related infection`},
+{id:"the43",subj:"Therapeutics",chapter:"Haematology & Others",marks:5,tags:["anaemia"],
+q:"Classify anaemia. Describe the management of iron-deficiency anaemia and megaloblastic anaemia.",
+noob:`Anaemia = not enough oxygen-carrying red cells. Iron-deficiency = empty iron store (saw blades? no - build bricks), B12/folate deficiency = big immature cells. Treat the cause and refill the missing nutrient.`,
+mnemonic:`Microcytic = iron deficiency (low MCV); Macrocytic = B12/folate (high MCV); Normocytic = anaemia of chronic disease.`,
+a:`## Anaemia - Classification (by MCV/Morphology)
+1. Microcytic hypochromic (low MCV): Iron deficiency, Thalassaemia, Sideroblastic anaemia, Anaemia of chronic disease
+2. Macrocytic (high MCV): B12 (cobalamin) deficiency, Folate deficiency
+3. Normocytic: Acute blood loss, haemolysis, aplastic, renal anaemia, chronic disease
+## Iron-deficiency anaemia
+### Causes
+- Chronic blood loss (menorrhagia, GI bleed), poor intake, malabsorption, pregnancy
+### Diagnosis
+- Low Hb, MCV, serum ferritin, transferrin saturation; high TIBC
+### Management
+1. Treat cause (endoscopy for GI loss, gynaecology referral)
+2. Oral iron: Ferrous sulphate 200 mg TDS (with food; + vit C enhances absorption)
+3. Parenteral iron (IV iron sucrose/carboxymaltose): intolerance, severe, CKD, IBD, pregnancy (2nd/3rd trimester)
+4. Blood transfusion only if severe symptomatic
+5. Recheck Hb at 4 weeks, continue 3 months after normalisation (replete stores)
+### Side effects
+- GI upset, constipation, black stools (counsel); separate from antacids/milk/tea
+## Megaloblastic anaemia (B12/Folate)
+- B12 deficiency: pernicious anaemia (autoimmune), vegetarian diet, gastrectomy; NEUROLOGICAL risk (subacute combined degeneration)
+- Folate deficiency: poor diet, pregnancy, phenytoin, alcohol
+### Management
+- B12: IM Hydroxocobalamin (loading + maintenance); lifelong in pernicious anaemia
+- Folate: Oral folic acid 5 mg/day; give folate with B12 if both deficient (avoid masking)
+- NEVER give folate alone in untreated B12 deficiency (can worsen neurological damage)
+- Diet advice + treat cause`}
+);
+S('pharma_therapeutics').quiz.push(
+{q:"Cornerstone drugs for heart failure with mortality benefit are:",opts:["Digoxin + Furosemide","ACE inhibitors + Beta blockers","Calcium blockers + nitrates","Aspirin + clopidogrel"],correct:1,explain:"ACE inhibitors (ramipril, enalapril) and beta blockers (bisoprolol, carvedilol) reduce mortality in CHF."},
+{q:"First-line oral antidiabetic in Type-2 diabetes:",opts:["Glibenclamide","Metformin","Acarbose","Pioglitazone"],correct:1,explain:"Metformin is first-line (no hypoglycaemia, weight-neutral, safe profile)."},
+{q:"Drug of choice for severe/complicated malaria:",opts:["Chloroquine","Oral Artemether-Lumefantrine","IV Artesunate","Primaquine"],correct:2,explain:"IV Artesunate is DOC for severe malaria; switch to oral ACT once able to swallow."},
+{q:"In DKA, potassium is added because:",opts:["Insulin causes hyperkalaemia","Insulin drives K+ into cells (hypokalaemia risk)","DKA causes hypokalaemia initially","Patients always have low K+"],correct:1,explain:"Insulin shifts K+ intracellularly → dangerous hypokalaemia, so K+ is replaced (once K<5.5)."},
+{q:"PEFR is measured with:",opts:["Spirometer only","Peak flow meter","ECG","Blood gas analyser"],correct:1,explain:"Peak expiratory flow rate is measured with a simple handheld peak flow meter (best of 3)."},
+{q:"Standard TB regimen is:",opts:["2 HRZE + 4 HR","2 HR + 7 HR","6 RZE","4 HRZE + 2 HR"],correct:0,explain:"Intensive phase 2 months HRZE + continuation 4 months HR (total 6 months)."},
+{q:"First-line drugs for depression:",opts:["Tricyclic antidepressants","MAO inhibitors","SSRIs","Barbiturates"],correct:2,explain:"SSRIs (fluoxetine, sertraline, escitalopram) are first-line - safer and better tolerated."},
+{q:"H. pylori eradication triple therapy:",opts:["PPI + Amoxicillin + Clarithromycin","PPI + Aspirin + Metronidazole","Amoxicillin + Gentamicin + PPI","PPI + Doxycycline + Clindamycin"],correct:0,explain:"PPI + Amoxicillin + Clarithromycin (or metronidazole) for 14 days."},
+{q:"Megaloblastic anaemia is due to deficiency of:",opts:["Iron","Vitamin C","B12 / Folate","Vitamin K"],correct:2,explain:"B12 or folate deficiency causes megaloblastic (macrocytic) anaemia."},
+{q:"In COPD, the first-line bronchodilator is:",opts:["Short-acting beta2-agonist alone","Long-acting muscarinic antagonist (LAMA) / LABA","Oral corticosteroids","Theophylline alone"],correct:1,explain:"COPD is managed first with LAMA (tiotropium) and/or LABA; ICS added for frequent exacerbations."}
+);
+S('pharma_therapeutics').flashcards.push(
+{front:"RUM definition (WHO)",back:"Right medicine, right patient, right dose, right duration, **lowest cost** to patient and community."},
+{front:"CHF mortality-reducing drugs",back:"**ACE inhibitor/ARB + Beta blocker + Spironolactone** (and SGLT2i) reduce death; furosemide/digoxin relieve symptoms."},
+{front:"DKA management order",back:"**IV fluids → IV insulin → potassium** (once K<5.5) → monitor glucose/ketones → treat precipitant."},
+{front:"TB regimen + 4 drug ADRs",back:"**2HRZE + 4HR**. H-neuropathy (pyridoxine), R-orange urine/CYP inducer, Z-hyperuricaemia/liver, E-optic neuritis."},
+{front:"PEFR zones",back:"Green 80-100% (good), Yellow 50-80% (caution), Red <50% (emergency - act now)."},
+{front:"Anaemia morphology",back:"Low MCV = **iron deficiency**; High MCV = **B12/folate**; Normal MCV = chronic disease/haemolysis."},
+{front:"HIV standard ART",back:"2 NRTIs (Tenofovir/ABC + Lamivudine) + 1 INSTI (Dolutegravir) or NNRTI/PI. Goal: undetectable viral load."},
+{front:"Asthma stepwise core",back:"Step 1 SABA rescue; add **low-dose ICS** as first controller; escalate ICS+LABA; add Montelukast; oral steroids in severe."}
+);
+})();
