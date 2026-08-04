@@ -326,13 +326,9 @@ svg text { user-select: none; }
 </head>
 <body>
 <div id="root" class="min-h-screen"></div>
-<script type="text/babel" data-presets="react">
-const {useState,useEffect,useMemo,useRef}=React;
-
-/* ============ DATA (filled by modules) ============ */
+<script id="app-data">
 const DATA={subjects:[],diagrams:[],roadmap:[]};
 /*__DATA_SUBJECTS__*/
-
 DATA.subjects.push({
 id:"pharmacology",name:"Pharmacology",code:"ER20-21T",short:"Pharmacology",
 chapters:["ANS","CNS","CVS","Renal","Endocrine","Chemotherapy","GI & Respiratory"],
@@ -2209,10 +2205,224 @@ a:`## Inventory Management - Definition
 - S = Slow moving: low turnover
 - N = Non-moving: obsolete/expired - remove from stock`,}
 ]});
+/*__DATA_DIAGRAMS__*/
+/*__DATA_EXTRA__*/
+(function(){
+const sub=s=>DATA.subjects.find(x=>x.id===s);
+sub('biochemistry').quiz=[
+{q:"Which enzyme is rate-limiting in glycolysis?",opts:["Hexokinase","PFK-1","Pyruvate kinase","Aldolase"],correct:1,explain:"PFK-1 (phosphofructokinase-1) catalyses the committed step and is the main regulatory enzyme."},
+{q:"The term EMP in EMP pathway stands for?",opts:["Ehrlich-Meyer-Pasteur","Embden-Meyerhof-Parnas","Ester-Meynard-Pathway","Embden-Max-Parnas"],correct:1,explain:"Embden-Meyerhof-Parnas is the full name of glycolysis."},
+{q:"Net ATP yield of glycolysis per glucose (excluding NADH) is?",opts:["4","6","2","8"],correct:2,explain:"2 ATP invested, 4 produced, so net 2 ATP."},
+{q:"Glycolysis occurs in which part of the cell?",opts:["Mitochondria","Ribosomes","Cytoplasm","Nucleus"],correct:2,explain:"Glycolysis is a cytoplasmic (cytosolic) pathway."}
+];
+sub('biochemistry').flashcards=[
+{front:"Rate-limiting enzyme of glycolysis",back:"PFK-1 (phosphofructokinase-1)"},
+{front:"Net ATP per glucose in glycolysis",back:"2 ATP + 2 NADH"},
+{front:"Site of glycolysis",back:"Cytoplasm"},
+{front:"Full name of EMP",back:"Embden-Meyerhof-Parnas pathway"},
+{front:"Glycolysis product feeding TCA",back:"Pyruvate"}
+];
+sub('community_pharmacy').quiz=[
+{q:"Which analysis classifies stock by annual consumption value?",opts:["VED","ABC","FSN","XYZ"],correct:1,explain:"ABC (Always Better Control) is the cost-based classification."},
+{q:"In VED analysis V stands for?",opts:["Vet","Vital","Violin","Verbatim"],correct:1,explain:"VED = Vital, Essential, Desirable."},
+{q:"The Rx symbol on a prescription means?",opts:["Prescribe","Recipe - take thou","Return","Repeat"],correct:1,explain:"Rx is short for recipe, Latin for take thou."},
+{q:"Which group must never be out of stock (VED)?",opts:["Desirable","Essential","Vital","Glcoside"],correct:2,explain:"Vital items such as adrenaline and insulin are life-saving."}
+];
+sub('community_pharmacy').flashcards=[
+{front:"ABC analysis is based on",back:"Annual consumption value (cost)"},
+{front:"VED groups",back:"Vital, Essential, Desirable"},
+{front:"Parts of a prescription include",back:"Patient info, date, Rx, drug, dose, directions, signature"},
+{front:"Accurate dispensing requires",back:"Read, check, select, count, label, record, counsel"}
+];
+sub('hospital_pharmacy').quiz=[
+{q:"Which register tracks narcotics for legal compliance?",opts:["Purchase","Bin","Narcotic-drug register","Cart"],correct:2,explain:"The narcotic register is maintained under the NDPS Act."},
+{q:"Who performs therapeutic drug monitoring in a hospital?",opts:["Clinical pharmacist","Receptionist","Peon","Ward boy"],correct:0,explain:"Clinical pharmacists monitor drugs like digoxin and phenytoin."},
+{q:"Purpose of the expired-drug register?",opts:["Ethics","Control","Legal destruction record","Profit"],correct:2,explain:"It documents the safe destruction of expired or damaged medicines."},
+{q:"Where does sterile compounding happen?",opts:["Open shelf","Laminar flow hood","Store room","Garden"],correct:1,explain:"Laminar flow hoods provide a sterile environment for IV admixtures."}
+];
+sub('hospital_pharmacy').flashcards=[
+{front:"Role of clinical pharmacist - TDM",back:"Monitoring digoxin, phenytoin, aminoglycosides"},
+{front:"Main NDPS register is for",back:"Narcotic and psychotropic drugs"},
+{front:"Sterile compounding needs",back:"Laminar flow hood"},
+{front:"Ward stock is managed via",back:"Indent and issue registers"}
+];
+})();
+/*__DATA_EXTRA2__*/
+(function(){
+const sub=s=>DATA.subjects.find(x=>x.id===s);
+sub('biochemistry').questions.push(
+{id:"bio3",subj:"Biochemistry",chapter:"Lipids",marks:5,tags:["cholesterol","lipoproteins"],
+q:"Classify lipids. Write a note on cholesterol and the functions of lipoproteins.",
+noob:"Lipids are fats. Cholesterol is a waxy fat needed for cell walls and hormones. Too much bad cholesterol (LDL) clogs arteries, while good cholesterol (HDL) cleans it up.",
+mnemonic:"HDL = Happy (good), LDL = Lazy (bad).",
+a:`## Classification of Lipids
+1. Simple lipids - fats and oils (esters of fatty acids and glycerol)
+2. Compound lipids - phospholipids, glycolipids, lipoproteins
+3. Derived lipids - cholesterol, steroids, fatty acids
+## Cholesterol
+- A sterol (derived lipid) essential for cell membranes, bile acids, steroid hormones and vitamin D.
+- Transported as lipoproteins; high LDL raises heart risk, HDL protects.
+## Lipoprotein Functions
+- Chylomicrons: carry dietary triglycerides from gut to tissues
+- VLDL: carry endogenous triglycerides from liver
+- LDL: deliver cholesterol to tissues (bad cholesterol)
+- HDL: remove cholesterol from tissues to liver (good cholesterol)`,},
+{id:"bio4",subj:"Biochemistry",chapter:"Proteins",marks:5,tags:["amino acids","functions"],
+q:"Classify proteins and describe the functions and nutritional significance of proteins.",
+noob:"Proteins are the body's building blocks made of amino acids. They build muscle, enzymes, hormones and antibodies. Eating enough protein keeps you growing and healing.",
+mnemonic:"Protein jobs: Build, Boost, Balance (structure, enzymes, hormones, immunity, fluids).",
+a:`## Proteins - Definition
+- Large molecules made of amino acids joined by peptide bonds.
+## Classification of Proteins
+1. Simple proteins - albumin, globulin, histones
+2. Conjugated proteins - glycoproteins, lipoproteins, nucleoproteins (protein + non-protein)
+3. Derived proteins - proteoses, peptones, peptides
+## Functions of Proteins
+1. Growth and repair of tissues
+2. Formation of enzymes, hormones and antibodies
+3. Transport (albumin, haemoglobin)
+4. Maintenance of osmotic pressure and fluid balance
+5. Energy source (4 kcal/g)
+6. Blood clotting (fibrinogen)
+## Nutritional Significance
+- Essential amino acids cannot be made by the body and must come from diet (e.g., methionine, tryptophan).
+- Complete proteins (milk, egg) supply all essential amino acids; incomplete proteins (cereals, pulses) must be combined.`,},
+{id:"bio5",subj:"Biochemistry",chapter:"Abnormal Urine Constituents",marks:5,tags:["urine","diabetes","jaundice"],
+q:"Enumerate the abnormal constituents of urine and describe their clinical significance.",
+noob:"Normal urine has water and wastes. When sugar, protein or ketones appear in urine it is a warning sign - sugar means diabetes, protein may mean kidney disease, ketones can mean starvation or DKA.",
+mnemonic:"Abnormal urine: Sugar (glycosuria), Protein (albuminuria), Ketones (ketonuria), Blood (haematuria), Bile (bilirubinuria).",
+a:`## Abnormal Constituents of Urine
+1. Glucose - Glycosuria (diabetes mellitus, renal threshold exceeded)
+2. Protein - Albuminuria (nephrotic syndrome, kidney disease, fever, pregnancy)
+3. Ketone bodies - Ketonuria (DKA, starvation, fasting, high-fat diet)
+4. Blood - Haematuria (stones, UTI, trauma, tumours)
+5. Bile pigments - Bilirubinuria (obstructive jaundice, hepatitis)
+6. Pus cells - Pyuria (UTI, pyelonephritis)
+7. Casts - Tubular casts (renal disease)
+8. Calcium oxalate - Crystals (stone risk)
+## Clinical Significance
+- Simple tests (Benedict's test for sugar, heat test for albumin, Rothera's for ketones) guide diagnosis and monitoring.
+- Repeated glycosuria + fasting glucose confirms diabetes; albuminuria signals renal damage needing referral.`,},
+{id:"bio6",subj:"Biochemistry",chapter:"Enzymes",marks:3,tags:["diagnostic enzymes"],
+q:"Write a note on diagnostic enzymes (SGOT, SGPT, CPK, LDH) and their clinical use.",
+noob:"When organs are damaged they leak their enzymes into the blood. Measuring these enzymes tells the doctor which organ is hurt - liver enzymes for liver, CPK for heart, and so on.",
+mnemonic:"SGOT/SGPT up = liver; CPK-MB up = heart attack; LDH up = tissue damage.",
+a:`## Diagnostic Enzymes
+1. SGOT (AST) - liver, heart; raised in hepatitis, MI, muscle injury
+2. SGPT (ALT) - liver specific; raised in hepatitis and liver damage
+3. CPK (Creatine kinase) - CPK-MB raised in myocardial infarction; CPK-MM in muscle
+4. LDH (Lactate dehydrogenase) - raised in MI, haemolysis, cancer, liver disease
+5. ALP (Alkaline phosphatase) - raised in bone disease and biliary obstruction
+6. Amylase/Lipase - raised in acute pancreatitis
+## Use
+- Help localise the damaged organ and monitor disease progress (e.g., fall in SGPT with recovery from hepatitis).`,}
+);
+sub('community_pharmacy').questions.push(
+{id:"com4",subj:"Community Pharmacy",chapter:"Communication Skills",marks:5,tags:["communication"],
+q:"What are the effective communication skills required for a community pharmacist in patient counselling?",
+noob:"Talking to patients is a skill. A good pharmacist speaks simply, listens carefully, and checks that the patient understood - it prevents mistakes and builds trust.",
+mnemonic:"Good communication: Simple words, Listen first, Check understanding, Respect the patient.",
+a:`## Effective Communication Skills in Patient Counselling
+1. Clarity - use simple words, avoid medical jargon
+2. Active listening - give the patient time, show empathy
+3. Non-verbal cues - eye contact, friendly tone, open posture
+4. Two-way communication - encourage questions and confirm understanding
+5. Right environment - privacy, no noise or distraction
+6. Check-back - ask the patient to repeat the dose instructions
+7. Written instructions - clear label and counselling aids
+## Importance
+- Reduces medication errors, improves adherence, prevents interactions, and increases trust in the pharmacist.`,},
+{id:"com5",subj:"Community Pharmacy",chapter:"OTC Drugs",marks:5,tags:["OTC","self-medication"],
+q:"What are OTC drugs? Describe the role of the community pharmacist in advising OTC medications.",
+noob:"OTC means Over-The-Counter - medicines you can buy without a prescription, like paracetamol for fever. The pharmacist helps the patient choose the right one safely.",
+mnemonic:"OTC advice steps: Ask, Assess, Advise, Assist, Arrange follow-up.",
+a:`## OTC Drugs - Definition
+- Drugs that can be sold without a prescription for minor, self-limiting conditions (e.g., paracetamol, antihistamines, antacids, cough syrups, antiseptics).
+## Role of the Pharmacist in OTC Advice
+1. Ask about symptoms, duration, allergies and other medicines
+2. Assess whether the condition is suitable for self-care
+3. Advise the correct product, dose, duration and side effects
+4. Assist by explaining how to use the medicine
+5. Arrange follow-up - refer to a doctor if symptoms persist or worsen
+## Red Flags (Refer Immediately)
+- Chest pain, severe bleeding, breathing difficulty, high fever with rash, pregnancy, children and elderly with chronic disease`,},
+{id:"com6",subj:"Community Pharmacy",chapter:"Inventory Management",marks:3,tags:["reorder","EOQ"],
+q:"Explain the concept of economic order quantity (EOQ) and the reorder level in pharmacy inventory management.",
+noob:"A pharmacy buys medicines in batches. EOQ is the smart batch size that balances buying costs and storage costs. Reorder level is the stock point at which you must place a new order.",
+mnemonic:"Reorder point = minimum stock + usage during lead time.",
+a:`## Economic Order Quantity (EOQ)
+- The quantity that minimises the total cost of ordering and carrying stock.
+- Formula: EOQ = square root of (2DS/H), where D = annual demand, S = ordering cost per order, H = holding cost per unit per year.
+## Reorder Level
+- The stock level at which a fresh order should be placed.
+- Reorder level = (Average daily usage x lead time) + safety/buffer stock.
+## Lead Time
+- Time between placing an order and receiving the goods.
+## Importance
+- Prevents stock-out (no medicine missing) and overstocking (no money wasted, no expiry), keeping inventory costs low.`,}
+);
+sub('hospital_pharmacy').questions.push(
+{id:"hosp4",subj:"Hospital Pharmacy",chapter:"Drug Distribution",marks:5,tags:["ward","distribution"],
+q:"Describe the drug distribution systems used in a hospital (floor stock, individual prescription order and unit dose).",
+noob:"Hospitals get medicines to patients in three main ways: keep a small stock on the ward, dispense per prescription, or pack each patient's dose separately. Each has pros and cons.",
+mnemonic:"Distribution systems: Floor stock, Individual order, Unit dose (FIUD).",
+a:`## Drug Distribution Systems in Hospitals
+1. Floor Stock System
+- Medicines kept on the ward; nurse takes them as needed, records usage.
+- Good for emergencies and frequently used items (IV fluids, antiseptics).
+- Risk: pilferage, expiry, no direct pharmacist check.
+2. Individual Prescription Order System
+- Each patient's prescription is dispensed by the pharmacy for a specific period.
+- Better control, but more pharmacy work and possible delay.
+3. Unit Dose System
+- Each dose is prepacked and labelled with patient name, drug, dose and time.
+- Most accurate, reduces medication errors, but costly and space consuming.
+## Choice
+- Critical drugs - unit dose or strict individual order; ward stock only for emergency and fast-moving items.`,},
+{id:"hosp5",subj:"Hospital Pharmacy",chapter:"Sterile Compounding",marks:5,tags:["IV admixture","laminar flow"],
+q:"Explain sterile compounding in a hospital pharmacy and the precautions for IV admixture preparation.",
+noob:"Some medicines are given directly into the vein, so they must be perfectly clean. Sterile compounding mixes these in a special clean-air cabinet (laminar flow hood) to avoid infection.",
+mnemonic:"Sterile rules: Clean hands, Clean air, Clean surface, Aseptic technique.",
+a:`## Sterile Compounding - Definition
+- Preparation of medications that must be sterile (no microorganisms), such as IV admixtures, eye drops and injectable solutions.
+## Laminar Flow Hood (LFH)
+- Provides a unidirectional stream of filtered (HEPA) air, class 100 clean environment.
+- Types: horizontal flow and vertical flow hoods.
+## Precautions for IV Admixtures
+1. Work inside the laminar flow hood (at least 30 cm from the filter)
+2. Wash hands, wear gloves, mask and gown
+3. Disinfect work surface before and after use
+4. Use sterile syringes, needles and closed transfer sets
+5. Check drug, dose, diluent, volume, expiry, colour and clarity
+6. Label with drug, dose, patient, date, time and beyond-use date
+7. Aseptic technique - never touch the sterile parts
+8. Record preparation and store under correct conditions
+## Importance
+- Prevents contamination, infection and dosing errors in high-risk intravenous therapy.`,},
+{id:"hosp6",subj:"Hospital Pharmacy",chapter:"Clinical Pharmacy",marks:3,tags:["ADR"],
+q:"Define Adverse Drug Reaction (ADR) and explain the role of the clinical pharmacist in ADR reporting.",
+noob:"An ADR is an unwanted effect of a medicine. Pharmacists help spot and report these reactions so dangerous drugs can be flagged and patients can be kept safe.",
+mnemonic:"ADR types: Type A (predictable), Type B (allergic), Type C (chronic), Type D (delayed).",
+a:`## ADR - Definition
+- An unwanted, harmful or unpleasant reaction to a drug that occurs at normal doses used for treatment, prevention or diagnosis.
+## Types of ADRs
+1. Type A - dose-related, predictable (e.g., bleeding with warfarin)
+2. Type B - allergic/idiosyncratic (e.g., anaphylaxis with penicillin)
+3. Type C - chronic (e.g., steroid-induced diabetes)
+4. Type D - delayed (e.g., carcinogenesis)
+## Role of Clinical Pharmacist in ADR Reporting
+- Detect and assess suspected ADRs during rounds and dispensing
+- Fill the ADR reporting form with drug, dose, event and causality
+- Report to the pharmacovigilance cell / PvPI
+- Monitor patients for drug interactions and preventable reactions
+- Educate staff about high-risk drugs
+- Follow up on reported cases to confirm and prevent recurrence`,}
+);
+})();
 
 /* ============ ADDED: Pharmacology (ER-2020 likely Qs) ============ */
 (function(){
-var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+var S=function(id){return DATA.subjects.find(function(s){return s.id===id;});};
 S('pharmacology').chapters=["General Pharmacology","ANS","CNS","CVS","Renal","Endocrine","Chemotherapy","GI & Respiratory","Autacoids & NSAIDs"];
 S('pharmacology').questions.push(
 {id:"pha52",subj:"Pharmacology",chapter:"General Pharmacology",marks:5,tags:["routes","ADME"],
@@ -2763,7 +2973,7 @@ S('pharmacology').flashcards.push(
 
 /* ============ ADDED: Pharmacotherapeutics (ER-2020 likely Qs) ============ */
 (function(){
-var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+var S=function(id){return DATA.subjects.find(function(s){return s.id===id;});};
 S('pharma_therapeutics').chapters=["RUM · EML · STGs","Cardiovascular","Endocrine","Respiratory","CNS","Gastrointestinal","Infectious Diseases","Haematology & Others"];
 S('pharma_therapeutics').questions.push(
 {id:"the34",subj:"Therapeutics",chapter:"RUM · EML · STGs",marks:3,tags:["rum","eml","stg"],
@@ -3027,10 +3237,10 @@ S('pharma_therapeutics').flashcards.push(
 
 /* ============ ADDED: Law & Ethics (ER-2020 likely Qs) ============ */
 (function(){
-var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+var S=function(id){return DATA.subjects.find(function(s){return s.id===id;});};
 S('law_ethics').chapters=["Pharmacy Act 1948","Drugs & Cosmetics Act 1940","NDPS Act","Drugs & Magic Remedies Act","Ethics & Professional Conduct","Miscellaneous Acts"];
 S('law_ethics').questions.push(
-{id:"law23",subj:"Law & Ethics",chapter:"Pharmacy Act 1948",marks:2,tags:["pharmacy act","registration"],
+{id:"law23",subj:"Law & Ethics",chapter:"Pharmacy Act 1948",marks:3,tags:["pharmacy act","registration"],
 q:"Who is a Pharmacist as per the Pharmacy Act 1948? Write the qualifications required for registration.",
 noob:`A pharmacist is a registered professional - a person on the State Pharmacy Register holding the certificate. Without registration you can't practice, but unregistered persons can still "dispense" for the registered pharmacist.`,
 mnemonic:`Registration = Degree/Diploma/Certificate in pharmacy from a recognised institution + passed the qualifying exam + no disqualification.`,
@@ -3336,7 +3546,7 @@ S('law_ethics').flashcards.push(
 
 /* ============ ADDED: Biochemistry (ER-2020 likely Qs) ============ */
 (function(){
-var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+var S=function(id){return DATA.subjects.find(function(s){return s.id===id;});};
 S('biochemistry').chapters=["Carbohydrates","Proteins & Amino Acids","Lipids","Vitamins & Enzymes","Clinical Biochemistry"];
 S('biochemistry').questions.push(
 {id:"bio7",subj:"Biochemistry",chapter:"Carbohydrates",marks:3,tags:["glycolysis","tca","gluconeogenesis"],
@@ -3551,7 +3761,7 @@ S('biochemistry').flashcards.push(
 
 /* ============ ADDED: Hospital Pharmacy (ER-2020 likely Qs) ============ */
 (function(){
-var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+var S=function(id){return DATA.subjects.find(function(s){return s.id===id;});};
 S('hospital_pharmacy').chapters=["Organisation & Drug Distribution","Pharmacy & Therapeutics Committee","Sterile & Aseptic Compounding","Parenteral & I.V. Admixtures","Hosp. Services & Special Units","Narcotics & Controlled Substances","Budget & Inventory Control"];
 S('hospital_pharmacy').questions.push(
 {id:"hosp7",subj:"Hospital Pharmacy",chapter:"Organisation & Drug Distribution",marks:5,tags:["drug distribution","ward stock","unit dose"],
@@ -3860,7 +4070,7 @@ S('hospital_pharmacy').flashcards.push(
 
 /* ============ ADDED: Community Pharmacy (ER-2020 likely Qs) ============ */
 (function(){
-var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+var S=function(id){return DATA.subjects.find(function(s){return s.id===id;});};
 S('community_pharmacy').chapters=["Prescription Handling","Patient Counselling","OTC & Self-medication","Communication & Health Education","Inventory & Community Services"];
 S('community_pharmacy').questions.push(
 {id:"com7",subj:"Community Pharmacy",chapter:"Prescription Handling",marks:5,tags:["prescription","legality","parts"],
@@ -4177,7 +4387,7 @@ S('community_pharmacy').flashcards.push(
 
 /* ============ ADDED: Full ER-2020 chapter coverage + PYQ layer ============ */
 (function(){
-var S=function(id){var s=DATA.subjects.find(function(x){return x.id===id;});if(s){s.questions=s.questions||[];s.quiz=s.quiz||[];s.flashcards=s.flashcards||[];}return s;};
+var S=function(id){return DATA.subjects.find(function(s){return s.id===id;});};
 
 /* ---- Pharmacology: canonical chapter list + remap ---- */
 var pha=S('pharmacology');
@@ -4228,7 +4438,7 @@ a:`## Mechanisms of Drug Action
 - Agonist: binds and activates the receptor, producing an effect (e.g., salbutamol on beta-2 receptors).
 - Antagonist: binds but does not activate; blocks the agonist (e.g., atropine at muscarinic receptors).
 - Partial agonist: binds and produces a submaximal response even at full occupancy.
-- Inverse agonist: produces the opposite response (e.g., flumazenil).
+- Inverse agonist: produces the opposite response. Note: Flumazenil is a competitive antagonist, not an inverse agonist.
 2. Enzyme inhibition: drugs block enzymes - ACE inhibitors, NSAIDs (COX), MAO inhibitors.
 3. Ion channel modulation: calcium channel blockers, local anaesthetics (Na+ channels).
 4. Transporter inhibition: SSRIs (serotonin reuptake), digoxin (Na+/K+-ATPase).
@@ -4743,7 +4953,7 @@ a:`## Biologicals - Definition
 8. Allergens and diagnostic agents: Tuberculin (Mantoux test), Schick test toxin.
 ## Indications
 - Prevention of infectious diseases (immunisation schedule), post-exposure prophylaxis (rabies, tetanus, snake bite), treatment of bleeding disorders (factor VIII), hormone deficiency (insulin, GH), cancer therapy (mAbs, asparaginase), autoimmune diseases (anti-TNF agents), thrombolysis (streptokinase).`,},
-{id:"pha101",subj:"Pharmacology",chapter:"Drugs Acting on the Blood & Blood-Forming Organs",marks:3,tags:["antiplatelet","thrombolytic"],
+{id:"pha101",subj:"Pharmacology",chapter:"Drugs Acting on Blood & Blood-Forming Organs",marks:3,tags:["antiplatelet","thrombolytic"],
 q:"Write a note on antiplatelet drugs with examples and uses.",
 noob:`Antiplatelets stop platelets from clumping and forming clots inside arteries - aspirin is the tiny daily pill that prevents heart attacks and strokes.`,
 mnemonic:`Antiplatelets: COX-1 (aspirin), ADP (clopidogrel), GPIIb/IIIa (abciximab), PDE (dipyridamole), TXA2 (picotamide). "AADPG".`,
@@ -6760,8 +6970,8 @@ a:`- **Form 20** (retail sale licence); Wholesale = Form 21; Manufacture = Form 
 {id:"law56",subj:"Law & Ethics",chapter:"Drugs & Cosmetics Act 1940 & Rules 1945",marks:1,tags:["schedule X","drug"],
 q:"Name any two drugs listed under Schedule X.",
 noob:`One-marker schedule-X examples.`,
-mnemonic:`Schedule X = psychotropics/narcotics: Morphine, Diazepam, Ketamine, Amphetamine, Cocaine.`,
-a:`- **Morphine, Diazepam, Ketamine, Amphetamine, Cocaine** (Schedule X - most controlled, locked cupboard + special records).`},
+mnemonic:`Schedule X = psychotropics/narcotics: Diazepam, Ketamine, Amphetamine, Methylphenidate, Buprenorphine.`,
+a:`- **Diazepam, Ketamine, Amphetamine, Methylphenidate, Buprenorphine** (Schedule X - most controlled, locked cupboard + special records).`},
 {id:"law57",subj:"Law & Ethics",chapter:"Pharmacy Act 1948",marks:1,tags:["registration","act"],
 q:"Under which Act is the registration of pharmacists done?",
 noob:`One-marker Act name.`,
@@ -6776,11 +6986,46 @@ a:`- **Diabetes, tuberculosis, cancer, epilepsy, paralysis, impotence, asthma, v
 q:"What is the professional oath of a pharmacist?",
 noob:`One-marker ethics concept.`,
 mnemonic:`The pharmacist's oath = commitment to serve patients, uphold ethical and legal standards, and maintain professional conduct.`,
-a:`- The **Pharmacist's Oath** is a pledge to serve the sick, follow the code of ethics, maintain professional competence, respect patient confidentiality and uphold the laws of pharmacy practice.`}
+a:`- The **Pharmacist's Oath** is a pledge to serve the sick, follow the code of ethics, maintain professional competence, respect patient confidentiality and uphold the laws of pharmacy practice.`},
+{id:"law60",subj:"Law & Ethics",chapter:"Good Regulatory Practices",marks:1,tags:["regulatory","GRP"],
+q:"What is meant by Good Regulatory Practices (GRP)?",
+noob:`One-marker GRP concept.`,
+mnemonic:`GRP = regulators use the same discipline as Good Manufacturing Practice - consistent, transparent rules.`,
+a:`- **Good Regulatory Practices (GRP)** = internationally recognised standards (WHO, ICH) for developing, implementing and reviewing regulations - ensuring they are evidence-based, transparent, consistent, proportionate and harmonised with international norms.`},
+{id:"law61",subj:"Law & Ethics",chapter:"Clinical Establishment Act",marks:1,tags:["CEA","registration"],
+q:"What is the Clinical Establishments (Registration and Regulation) Act, 2010?",
+noob:`One-marker CEA definition.`,
+mnemonic:`CEA = every clinical establishment (hospitals, clinics, labs) must register and follow minimum standards.`,
+a:`- The **Clinical Establishments (Registration and Regulation) Act, 2010** requires all clinical establishments (hospitals, nursing homes, clinics, diagnostic labs) to register and maintain minimum standards of facilities and services - the pharmacy department comes under its purview.`},
+{id:"law62",subj:"Law & Ethics",chapter:"Bioethics",marks:1,tags:["bioethics","ethics"],
+q:"Define bioethics.",
+noob:`One-marker bioethics definition.`,
+mnemonic:`Bioethics = ethics of life sciences - research, informed consent, confidentiality, genetic privacy.`,
+a:`- **Bioethics** = the study of ethical issues arising in biology, medicine and health care - informed consent, patient autonomy, confidentiality, research ethics, genetic data privacy and equitable access to health care.`}
 );
 })();
 
-/*__DATA_DIAGRAMS__*/
+DATA.diagrams.push({id:"d1",icon:"🧬",title:"Glycolysis Flow",sub:"Step-by-step energy split",zones:[
+{name:"Glucose (C6)",desc:"Starting substrate, 6-carbon sugar, enters cell via GLUT transporters."},
+{name:"Investment phase",desc:"2 ATP spent here: hexokinase (G to G6P) and PFK-1 (F6P to F1,6BP). PFK-1 is the rate-limiting step."},
+{name:"Cleavage",desc:"Aldolase splits F1,6BP into DHAP + G3P. DHAP converts to G3P via triose phosphate isomerase."},
+{name:"Payoff phase",desc:"4 ATP + 2 NADH produced: GAPDH, phosphoglycerate kinase, pyruvate kinase steps."},
+{name:"Pyruvate (C3)",desc:"End product. Goes to TCA cycle (aerobic) or lactate (anaerobic). Net gain 2 ATP + 2 NADH."}
+],render:(z)=>(
+<div className="relative h-64 w-full">
+{[[0,"10%","Glucose (C6)",12,8],[1,"35%","2 ATP",12,8],[2,"60%","F1,6BP",14,10],[3,"82%","4 ATP + 2 NADH",14,10],[4,"50%","Pyruvate",12,8]].map((s,i)=>(<div key={i} data-zone={i} className={`absolute border-2 rounded-xl px-3 py-2 text-center text-sm font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200 scale-105":"border-sky-500/40 bg-slate-800/80 text-slate-100 hover:border-sky-300"}`} style={{left:"50%",top:s[1],transform:"translateX(-50%)"}}>{s[2]}</div>))}
+{[[1,12],[2,35],[3,60],[4,82]].map((p,i)=>(<div key={"a"+i} className="absolute w-0.5 h-16 bg-emerald-500/50" style={{left:"50%",top:p[1]+"%"}}/>))}
+</div>)});
+DATA.diagrams.push({id:"d2",icon:"🏥",title:"Hospital Pharmacy Zones",sub:"From store to patient",zones:[
+{name:"Store & Purchase",desc:"Procurement, stock registers, ABC analysis, bin cards, cold-chain storage."},
+{name:"Compounding & Repacking",desc:"Repackaging bulk into unit dose, labelling, checking before issue."},
+{name:"Dispensing Counter",desc:"Prescription check, drug selection, accurate counting, patient counselling."},
+{name:"Ward Distribution",desc:"Indent/issue registers, floor stocks, narcotic control, IV admixtures."}
+],render:(z)=>(
+<div className="relative h-56 w-full">
+{[["Store & Purchase",6],["Compounding",32],["Dispensing",58],["Ward Supply",84]].map((s,i)=>(<div key={i} data-zone={i} className={`absolute left-1/2 -translate-x-1/2 border-2 rounded-xl px-3 py-2 text-center text-sm font-bold transition cursor-pointer ${z===i?"border-amber-400 bg-amber-500/20 text-amber-200":"border-violet-500/40 bg-slate-800/80 text-slate-100 hover:border-violet-300"}`} style={{top:s[1]+"%"}}>{s[0]}</div>))}
+{[[6,26],[32,52],[58,78]].map((p,i)=>(<div key={"a"+i} className="absolute left-1/2 w-0.5 h-6 bg-emerald-500/50" style={{top:p[0]+"%",transform:"translateX(-50%)"}}/>))}
+</div>)});
 DATA.diagrams.push({id:"d3",icon:"💧",title:"Nephron - Diuretic Sites",sub:"Where each diuretic acts",zones:[
 {name:"PCT - Carbonic Anhydrase Inhibitors",desc:"Acetazolamide blocks HCO3 reabsorption at the proximal tubule - weak diuretic, causes metabolic acidosis."},
 {name:"Thick ascending limb - Loop diuretics",desc:"Furosemide/Bumetanide block Na-K-2Cl cotransporter - most powerful diuresis, hypokalaemia + ototoxicity."},
@@ -6856,7 +7101,6 @@ DATA.diagrams.push({id:"d8",icon:"🧪",title:"Sterile Compounding Flow",sub:"Ma
 {[[6,22],[26,42],[46,62],[66,82]].map((p,i)=>(<div key={"a"+i} className="absolute left-1/2 w-0.5 h-4 bg-emerald-500/40" style={{top:p[0]+"%",transform:"translateX(-50%)"}}/>))}
 </div>)});
 
-/*__DATA_ROADMAP__*/
 DATA.roadmap.push({week:1,label:"Week 1",theme:"Foundations - Pharmacology + Biochemistry",color:"from-sky-600 to-indigo-600",subs:["Pharmacology","Biochemistry"],days:[
 {d:1,dater:"Day 1",type:"new",focus:"General Pharmacology",items:["Routes of administration & ADME","Bioavailability, half-life, drug interactions","Dose-response & receptor theory"],links:[
 {label:"👉 Routes & ADME",s:"pharmacology",q:"pha52"},{label:"👉 Bioavailability",s:"pharmacology",q:"pha53"},{label:"👉 Half-life",s:"pharmacology",q:"pha54"},{label:"👉 Interactions",s:"pharmacology",q:"pha55"},{label:"👉 Receptors",s:"pharmacology",q:"pha73"}]},
@@ -6899,7 +7143,7 @@ DATA.roadmap.push({week:3,label:"Week 3",theme:"Community + Hospital Pharmacy",c
 {d:18,dater:"Day 18",type:"new",focus:"Hospital - Organisation & Distribution",items:["Hospital pharmacy layout & functions","Drug distribution methods (unit-dose etc.)","Registers & records"],links:[
 {label:"👉 Distribution methods",s:"hospital_pharmacy",q:"hosp7"},{label:"👉 Pharmacy layout",s:"hospital_pharmacy",q:"hosp14"},{label:"👉 Registers",s:"hospital_pharmacy",q:"hosp2"}]},
 {d:19,dater:"Day 19",type:"new",focus:"Hospital - PTC, Clinical Pharmacy & ADR",items:["Pharmacy & Therapeutics Committee","Clinical pharmacist role, TDM, ADR reporting"],links:[
-{label:"👉 PTC",s:"hospital_pharmacy",q:"hosp8"},{label:"👉 ADR reporting",s:"hospital_pharmacy",q:"hosp21"},{label:"👉 ICU/NICU role",s:"hospital_pharmacy",q:"hosp9"}]},
+{label:"👉 PTC",s:"hospital_pharmacy",q:"hosp8"},{label:"👉 ADR reporting",s:"hospital_pharmacy",q:"hosp6"},{label:"👉 ICU/NICU role",s:"hospital_pharmacy",q:"hosp9"}]},
 {d:20,dater:"Day 20",type:"new",focus:"Hospital - Sterile Compounding",items:["Aseptic technique & LAF hoods","IV admixtures, compatibility & TPN","Biomedical waste disposal"],links:[
 {label:"👉 Aseptic compounding",s:"hospital_pharmacy",q:"hosp11"},{label:"👉 TPN & compatibility",s:"hospital_pharmacy",q:"hosp12"},{label:"👉 BMW disposal",s:"hospital_pharmacy",q:"hosp16"}]},
 {d:21,dater:"Day 21",type:"revision",focus:"Special Units + Mixed Drill",items:["ICU/ICCU/NICU & oncology roles","Narcotics custody & ABC/VED quiz","50 mixed MCQs across 6 subjects"],links:[
@@ -6922,9 +7166,12 @@ DATA.roadmap.push({week:4,label:"Week 4",theme:"Grand Revision + Mock Tests",col
 {d:29,dater:"Day 29",type:"revision",focus:"Board Day 1",items:["Cram key diagrams & schedules","Stay calm, manage time in the 80-mark paper"]},
 {d:30,dater:"Day 30",type:"revision",focus:"Board Day 2",items:["Final confidence pass","Done! Now relax and celebrate"]}
 ]});
+/*__DATA_ROADMAP__*/
+</script>
+<script type="text/babel" data-presets="react">
+const {useState,useEffect,useMemo,useRef}=React;
 
-
-
+/* ============ DATA (filled by modules) ============ */
 /* ============ persistence ============ */
 const LS="dpharm-prep-v1";
 const loadAll=()=>{try{return JSON.parse(localStorage.getItem(LS))||{};}catch(e){return {};}};
@@ -7812,6 +8059,7 @@ function App(){
   );
 }
 ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+
 </script>
 </body>
 </html>
